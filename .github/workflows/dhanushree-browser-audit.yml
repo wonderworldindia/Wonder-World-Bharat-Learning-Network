@@ -52,11 +52,12 @@ jobs:
               await page.locator('.tab-btn').nth(1).click();
               await page.locator('#routineTime').fill('25:99');
               await page.locator('#routineTask').fill('Invalid time test');
-              await page.getByRole('button', {name:/Add Routine/}).click();
+              check('Routine tab remains active after prior log', await page.locator('#view-routine').evaluate(e=>e.classList.contains('active')));
+              await page.locator('#view-routine button[onclick="addRoutineSlot()"]:visible').click();
               check('Invalid routine time rejected', await page.locator('#toast').innerText().then(t => /valid time/i.test(t)));
               await page.locator('#routineTime').fill('08:45 AM');
               await page.locator('#routineTask').fill('Browser audit routine');
-              await page.getByRole('button', {name:/Add Routine/}).click();
+              await page.locator('#view-routine button[onclick="addRoutineSlot()"]:visible').click();
               check('Routine creation', await page.locator('#routineList').innerText().then(t => t.includes('Browser audit routine')));
               const routineCheck = page.locator('#routineList input[type=checkbox]').last();
               await routineCheck.check();

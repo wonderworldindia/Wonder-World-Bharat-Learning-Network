@@ -928,6 +928,7 @@
         <div class="card">
           <h2 class="sec-title">🌟 0–12 Months Developmental Milestones</h2>
           <div id="milestoneList"></div>
+          <div id="developmentTracker" style="margin-top:14px;"></div>
         </div>
       </div>
     </section>
@@ -1117,7 +1118,7 @@
       weight: state.weight ?? '', height: state.height ?? '', head: state.head ?? '',
       docName: state.docName || '', docPhone: state.docPhone || '', bloodGroup: state.bloodGroup || '',
       logs: Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [], vaccines: state.vaccines || {},
-      milestones: state.milestones || {}, kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [],
+      milestones: state.milestones || {}, developmentChecks: state.developmentChecks && typeof state.developmentChecks==='object' ? state.developmentChecks : {}, developmentNotes: Array.isArray(state.developmentNotes) ? state.developmentNotes.filter(x=>x && typeof x==='object') : [], kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [],
       routines: Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : [],
       growthHistory: Array.isArray(state.growthHistory) ? state.growthHistory.filter(x => x && typeof x === 'object') : [],
       remindersEnabled: !!state.remindersEnabled, reminderFired: state.reminderFired && typeof state.reminderFired === 'object' ? state.reminderFired : {}
@@ -1146,7 +1147,7 @@
       localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
     }
     function createEmptyChildState(name,dob,gender){
-      return {lang:state.lang || 'hi',night:!!state.night,babyName:name,dob,gender,weight:'',height:'',head:'',docName:'',docPhone:'',bloodGroup:'',logs:[],vaccines:{},milestones:{},kit:{},memories:[],growthHistory:[],routines:[],remindersEnabled:false,reminderFired:{}};
+      return {lang:state.lang || 'hi',night:!!state.night,babyName:name,dob,gender,weight:'',height:'',head:'',docName:'',docPhone:'',bloodGroup:'',logs:[],vaccines:{},milestones:{},developmentChecks:{},developmentNotes:[],kit:{},memories:[],growthHistory:[],routines:[],remindersEnabled:false,reminderFired:{}};
     }
     function renderProfileSelector(){
       const el=document.getElementById('profileSelect'); if(!el)return;
@@ -1196,6 +1197,14 @@
       { id: 'v6', age: '5–6 Years (5–6 वर्ष)', name: 'DPT Booster-2' },
       { id: 'v7', age: '10 Years (10 वर्ष)', name: 'Td (Tetanus और adult Diphtheria)' },
       { id: 'v8', age: '16 Years (16 वर्ष)', name: 'Td (Tetanus और adult Diphtheria)' }
+    ];
+
+    const DEVELOPMENT_CHECKPOINTS = [
+      { age:'2 Months (2 महीने)', items:[['d2_face','चेहरे को देखता/देखती है'],['d2_smile','बात करने या मुस्कुराने पर मुस्कुराता/मुस्कुराती है'],['d2_sound','रोने के अलावा आवाज़ें निकालता/निकालती है'],['d2_head','पेट के बल रहते हुए सिर ऊपर उठाता/उठाती है']]},
+      { age:'4 Months (4 महीने)', items:[['d4_coo','“ऊ”, “आह” जैसी कू-कू आवाज़ें निकालता/निकालती है'],['d4_reply','आपके बोलने पर आवाज़ से जवाब देता/देती है'],['d4_turn','आपकी आवाज़ की ओर सिर घुमाता/घुमाती है'],['d4_head','गोद में सहारे के साथ सिर स्थिर रखता/रखती है']]},
+      { age:'6 Months (6 महीने)', items:[['d6_people','परिचित लोगों को पहचानता/पहचानती है'],['d6_laugh','हँसता/हँसती है'],['d6_reach','मनचाहे खिलौने तक हाथ बढ़ाता/बढ़ाती है'],['d6_roll','पेट से पीठ की ओर पलटता/पलटती है']]},
+      { age:'9 Months (9 महीने)', items:[['d9_name','नाम पुकारने पर देखता/देखती है'],['d9_babble','“ममम”, “बबब” जैसी अलग-अलग ध्वनियाँ निकालता/निकालती है'],['d9_sit','बिना सहारे बैठता/बैठती है'],['d9_transfer','वस्तु एक हाथ से दूसरे हाथ में लेता/लेती है']]},
+      { age:'12 Months (12 महीने)', items:[['d12_game','ताली या हाथ हिलाने जैसे खेल खेलता/खेलती है'],['d12_mama','माता-पिता के लिए “मामा/दादा” जैसे नाम इस्तेमाल करता/करती है'],['d12_container','बड़ी वस्तु को कंटेनर में डालता/डालती है'],['d12_stand','खड़े होने के लिए सहारा पकड़कर ऊपर उठता/उठती है']]}
     ];
 
     const MILESTONES = [
@@ -1692,6 +1701,39 @@
     }
 
     function toggleVaccine(id) { state.vaccines[id] = !state.vaccines[id]; saveState(); }
+    function toggleDevelopmentCheck(id) {
+      state.developmentChecks = state.developmentChecks && typeof state.developmentChecks==='object' ? state.developmentChecks : {};
+      state.developmentChecks[id] = !state.developmentChecks[id];
+      saveState();
+    }
+    function addDevelopmentNote() {
+      const date=document.getElementById('developmentDate').value;
+      const area=document.getElementById('developmentArea').value;
+      const note=document.getElementById('developmentNote').value.trim();
+      if(!isValidISODate(date)){showToast('Please select a valid observation date.');return;}
+      if(!note){showToast('Please enter an observation note.');return;}
+      state.developmentNotes=Array.isArray(state.developmentNotes)?state.developmentNotes:[];
+      state.developmentNotes.unshift({id:Date.now(),date,area,note});
+      state.developmentNotes=state.developmentNotes.slice(0,100);
+      saveState();
+      document.getElementById('developmentNote').value='';
+      showToast('Development observation saved.');
+    }
+    function deleteDevelopmentNote(id) {
+      state.developmentNotes=(state.developmentNotes||[]).filter(x=>String(x.id)!==String(id));
+      saveState();
+    }
+    function renderDevelopmentTracker() {
+      const host=document.getElementById('developmentTracker');
+      if(!host)return;
+      state.developmentChecks=state.developmentChecks && typeof state.developmentChecks==='object'?state.developmentChecks:{};
+      state.developmentNotes=Array.isArray(state.developmentNotes)?state.developmentNotes:[];
+      const all=DEVELOPMENT_CHECKPOINTS.flatMap(g=>g.items);
+      const done=all.filter(([id])=>!!state.developmentChecks[id]).length;
+      const groups=DEVELOPMENT_CHECKPOINTS.map(g=>'<div class="stat-box" style="text-align:left;margin-bottom:10px;"><strong>'+escapeHTML(g.age)+'</strong>'+g.items.map(([id,label])=>'<label class="check-item"><input type="checkbox" '+(state.developmentChecks[id]?'checked':'')+' onchange="toggleDevelopmentCheck(\''+id+'\')"><span style="font-size:0.82rem;">'+escapeHTML(label)+'</span></label>').join('')+'</div>').join('');
+      const notes=state.developmentNotes.length?state.developmentNotes.map(n=>'<div class="log-item"><div><strong>'+escapeHTML(n.date)+'</strong> · '+escapeHTML(n.area)+'<div style="font-size:0.84rem;">'+escapeHTML(n.note)+'</div></div><button class="del-btn" onclick="deleteDevelopmentNote('+Number(n.id||0)+')">✕</button></div>').join(''):'<p class="muted-note">अभी कोई observation note सेव नहीं है।</p>';
+      host.innerHTML='<div class="card" style="padding:12px;margin-top:12px;"><h3 class="sec-title">📊 Age-wise Development Tracker (2–12 Months)</h3><p class="muted-note">Progress: '+done+' / '+all.length+' observations checked. यह घर पर निगरानी की सूची है, medical screening या diagnosis नहीं। हर बच्चा अपनी गति से विकसित होता है।</p><div class="stat-box" style="height:10px;padding:0;overflow:hidden;margin-bottom:12px;"><div style="height:100%;width:'+Math.round(done/all.length*100)+'%;background:var(--purple,#8b5cf6);"></div></div>'+groups+'<h3 class="sec-title">📝 Parent Observation Diary</h3><div class="form-row"><input type="date" id="developmentDate" aria-label="Observation date" value="'+new Date().toISOString().slice(0,10)+'"><select id="developmentArea" aria-label="Development area"><option>Social & Emotional</option><option>Communication & Language</option><option>Learning & Thinking</option><option>Movement & Physical</option><option>Parent concern / डॉक्टर से चर्चा</option></select></div><textarea id="developmentNote" rows="3" maxlength="500" placeholder="आज आपने बच्चे में क्या नया देखा? (अधिकतम 500 अक्षर)"></textarea><button class="action-btn mint" onclick="addDevelopmentNote()">💾 Save Observation</button><div style="margin-top:12px;"><strong>Saved observations / रिकॉर्ड</strong>'+notes+'</div><p class="muted-note">यदि बच्चा पहले सीखी हुई skill खो दे या आपको चिंता हो, डॉक्टर से जल्द चर्चा करें। समय से पहले जन्मे शिशु के लिए corrected age की जरूरत हो सकती है।</p><p class="muted-note">Reference: <a href="https://www.cdc.gov/act-early/milestones/" target="_blank" rel="noopener noreferrer">CDC Developmental Milestones</a>. यह checklist CDC की validated screening tool नहीं है।</p></div>';
+    }
     function toggleMilestone(id) { state.milestones[id] = !state.milestones[id]; saveState(); }
     function toggleKit(id) { state.kit[id] = !state.kit[id]; saveState(); }
 
@@ -1933,6 +1975,7 @@
           </div>
         </label>`).join('');
 
+      renderDevelopmentTracker();
       document.getElementById('kitList').innerHTML = BABY_KIT.map(k => `
         <label class="check-item">
           <input type="checkbox" ${state.kit && state.kit[k.id] ? 'checked' : ''} onchange="toggleKit('${k.id}')">

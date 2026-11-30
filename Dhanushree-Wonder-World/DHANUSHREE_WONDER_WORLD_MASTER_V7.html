@@ -500,7 +500,7 @@
       <div class="controls">
         <button class="btn-chip sos" onclick="switchTab('sos', document.querySelectorAll('.tab-btn')[8])">🚨 Doctor & SOS</button>
         <button class="btn-chip" onclick="toggleNightMode()" id="nightBtn">🌙 Night Mode</button>
-        <button class="btn-chip" onclick="toggleLang()" id="langBtn">🌐 हिन्दी / EN</button>
+        <button class="btn-chip" onclick="toggleLang()" id="langBtn">🌐 Hero हिन्दी / EN</button>
         <button class="btn-chip" onclick="exportData()">💾 Backup</button>
         <label class="btn-chip" style="cursor:pointer;">
           📂 Restore
@@ -644,7 +644,7 @@
             <button class="action-btn" onclick="quickAdd('🍼 Breastfeed (Right)', '15 mins')">🍼 Feed (Right)</button>
             <button class="action-btn sky" onclick="quickAdd('💧 Pee Diaper', 'Normal wet diaper')">💧 Pee Diaper</button>
             <button class="action-btn gold" onclick="quickAdd('💩 Poop Diaper', 'Healthy diaper')">💩 Poop Diaper</button>
-            <button class="action-btn mint" onclick="quickAdd('💊 Vitamin D3 Drops', 'Daily 400 IU dose')">💊 Vitamin D3 Drops</button>
+            <button class="action-btn mint" onclick="quickAdd('💊 Vitamin D Drops', 'Dose as prescribed by pediatrician; verify product concentration')">💊 Record prescribed Vitamin D drops</button>
             <button class="action-btn" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);" onclick="quickAdd('💆‍♀️ Oil Massage & Bath', 'Gentle coconut/almond oil')">💆‍♀️ Massage / Bath</button>
           </div>
           <div class="form-row">
@@ -781,8 +781,8 @@
     <section id="view-vaccine" class="view">
       <div class="grid-2">
         <div class="card">
-          <h2 class="sec-title">💉 National Immunization Schedule (टीकाकरण सूची)</h2>
-          <p style="font-size:0.82rem; color:var(--muted);">जो टीके लग जाएं उन पर टिक (✓) लगाएं:</p>
+          <h2 class="sec-title">💉 भारत का सरकारी टीकाकरण कार्यक्रम (UIP/NIS)</h2>
+          <p class="alert-box" style="font-size:0.82rem;">यह केवल रिकॉर्ड रखने की सूची है, prescription नहीं। टीका लगने के बाद ही tick करें। अपने MCP कार्ड और pediatrician की सलाह को अंतिम मानें। JE केवल निर्धारित endemic क्षेत्रों में दिया जाता है। निजी टीके अलग हो सकते हैं।</p>
           <div id="vaccineList"></div>
         </div>
 
@@ -800,7 +800,7 @@
           <h2 class="sec-title">🤱 प्रसूता माँ का पौष्टिक आहार (Postpartum Maa Diet)</h2>
           <div class="stat-box" style="text-align:left; margin-bottom:10px;">
             <strong>💧 हाइड्रेशन व दूध बढ़ाने वाले आहार:</strong>
-            <p style="font-size:0.84rem; color:var(--muted);">दिनभर में 3–4 लीटर गुनगुना पानी, जीरा-अजवाइन पानी, दूध, दलिया, हरी पत्तेदार सब्ज़ियाँ, मूंग दाल, बादाम, खजूर और शतावरी/गोंद के लड्डू (डॉक्टर की सलाह अनुसार)।</p>
+            <p style="font-size:0.84rem; color:var(--muted);">प्यास के अनुसार पर्याप्त तरल लें और संतुलित भोजन करें। कोई खास पेय या भोजन दूध बढ़ाने की गारंटी नहीं देता। स्तनपान में कठिनाई हो तो lactation counsellor/doctor से सहायता लें; supplement बिना सलाह न लें।</p>
           </div>
           <div class="stat-box" style="text-align:left;">
             <strong>🚫 क्या न खाएं:</strong>
@@ -812,11 +812,11 @@
           <h2 class="sec-title">🥣 6 महीने बाद ठोस आहार (6–12 Months Weaning Guide)</h2>
           <div class="stat-box" style="text-align:left; margin-bottom:10px;">
             <strong>6–8 Months (अन्नप्राशन शुरुआत):</strong>
-            <p style="font-size:0.84rem; color:var(--muted);">मूंग दाल का पानी, पतली सूजी/रागी खीर, मसला हुआ केला, उबला व मसला सेब/गाजर प्यूरी (बिना नमक और चीनी के)।</p>
+            <p style="font-size:0.84rem; color:var(--muted);">लगभग 6 महीने पर readiness होने पर गाढ़ा, नरम और पोषक mashed food छोटी मात्रा में शुरू करें; केवल दाल का पानी नहीं, अच्छी तरह पकी मसली दाल/अनाज/सब्ज़ियाँ दें। नमक-चीनी न मिलाएं।</p>
           </div>
           <div class="stat-box" style="text-align:left;">
             <strong>9–12 Months (नरम घरेलू भोजन):</strong>
-            <p style="font-size:0.84rem; color:var(--muted);">नरम दाल-चावल की खिचड़ी, दलिया, दही, मसली हुई सब्ज़ियाँ और छोटे नरम फल के टुकड़े। (1 साल तक शहद व गाय का सादा दूध न दें)।</p>
+            <p style="font-size:0.84rem; color:var(--muted);">नरम दाल-चावल, दही, अच्छी तरह पकी मसली सब्ज़ियाँ और सुरक्षित texture में फल दें। 12 महीने से पहले शहद न दें; गाय का दूध मुख्य पेय के रूप में 12 महीने से पहले न दें। choking hazards से बचें और खाते समय निगरानी रखें।</p>
           </div>
         </div>
       </div>
@@ -968,7 +968,7 @@
             ];
             merged.logs = Array.isArray(merged.logs) ? merged.logs : [];
             merged.memories = Array.isArray(merged.memories) ? merged.memories : [];
-            merged.vaccines = merged.vaccines || { v0: true };
+            merged.vaccines = merged.vaccines || {};
             merged.milestones = merged.milestones || {};
             merged.kit = merged.kit || {};
             return merged;
@@ -991,7 +991,7 @@
       logs: [
         { id: 1, type: '🎉 Birth & Welcome', note: 'Welcome to Manushree Wonder World!', time: '30 Nov 2026' }
       ],
-      vaccines: { v0: true },
+      vaccines: {},
       milestones: {},
       kit: { k1: true, k2: true },
       memories: [
@@ -1009,19 +1009,19 @@
       lang: state.lang || 'hi', night: !!state.night, dob: state.dob || '2026-11-30',
       weight: state.weight || '3.0 kg', height: state.height || '49 cm', head: state.head || '34 cm',
       docName: state.docName || '', docPhone: state.docPhone || '', bloodGroup: state.bloodGroup || '',
-      logs: Array.isArray(state.logs) ? state.logs : [], vaccines: state.vaccines || { v0: true },
-      milestones: state.milestones || {}, kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories : [],
-      routines: Array.isArray(state.routines) ? state.routines : []
+      logs: Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [], vaccines: state.vaccines || {},
+      milestones: state.milestones || {}, kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [],
+      routines: Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : []
     };
 
     const VACCINES = [
-      { id: 'v0', age: 'At Birth (जन्म पर)', name: 'BCG, OPV-0, Hepatitis-B1' },
-      { id: 'v1', age: '6 Weeks (1.5 महीने)', name: 'Pentavalent-1, OPV-1, Rotavirus-1, PCV-1' },
-      { id: 'v2', age: '10 Weeks (2.5 महीने)', name: 'Pentavalent-2, OPV-2, Rotavirus-2' },
-      { id: 'v3', age: '14 Weeks (3.5 महीने)', name: 'Pentavalent-3, OPV-3, Rotavirus-3, PCV-2, IPV' },
-      { id: 'v4', age: '6 Months (6 महीने)', name: 'Influenza-1, Solid Food Start (अन्नप्राशन)' },
-      { id: 'v5', age: '9 Months (9 महीने)', name: 'MMR-1 / MR-1, Vitamin-A (1st Dose), PCV Booster' },
-      { id: 'v6', age: '12 Months (1 साल)', name: 'Hepatitis-A1, Typhoid Conjugate Vaccine' }
+      { id: 'v0', age: 'At Birth (जन्म पर)', name: 'BCG, OPV-0, Hepatitis-B birth dose' },
+      { id: 'v1', age: '6 Weeks (6 सप्ताह)', name: 'OPV-1, Pentavalent-1, Rotavirus-1, fIPV-1, PCV-1' },
+      { id: 'v2', age: '10 Weeks (10 सप्ताह)', name: 'OPV-2, Pentavalent-2, Rotavirus-2' },
+      { id: 'v3', age: '14 Weeks (14 सप्ताह)', name: 'OPV-3, Pentavalent-3, Rotavirus-3, fIPV-2, PCV-2' },
+      { id: 'v4', age: '9–12 Months (9–12 महीने)', name: 'MR-1, PCV Booster, JE-1 (केवल JE endemic क्षेत्रों में); Vitamin A as per MCP card' },
+      { id: 'v5', age: '16–24 Months (16–24 महीने)', name: 'MR-2, OPV Booster, DPT Booster-1; JE-2 in eligible endemic areas' },
+      { id: 'v6', age: '5–6 Years (5–6 वर्ष)', name: 'DPT Booster-2' }
     ];
 
     const MILESTONES = [
@@ -1052,9 +1052,13 @@
     ];
     let sensoryIdx = 0;
 
+    function escapeHTML(value) {
+      return String(value ?? '').replace(/[&<>\"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[ch]));
+    }
+    function safeToken(value) { return String(value ?? '').replace(/[^a-zA-Z0-9_-]/g, ''); }
     function saveState() {
-      localStorage.setItem(STORE_KEY, JSON.stringify(state));
-      renderAll();
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); renderAll(); }
+      catch (err) { console.error('Could not save app data:', err); showToast('Storage unavailable/full. Please export a backup.'); }
     }
 
     function showToast(msg) {
@@ -1115,9 +1119,9 @@
       const box = document.getElementById('cryTipBox');
       const tips = {
         hunger: '<strong>🍼 भूख का संकेत:</strong> शिशु मुँह खोलकर हाथ चूसता है या सिर घुमाता है। तुरंत माँ का दूध पिलाएं (हर 2–3 घंटे में)।',
-        gas: '<strong>💨 गैस या पेट दर्द (Colic):</strong> शिशु को कंधे से लगाकर पीठ थपथपाएं (Burp), या पेट के बल लिटाकर हल्की मालिश करें व साइकिल चलाएं।',
+        gas: '<strong>💨 गैस या पेट दर्द:</strong> दूध के बाद शिशु को गोद में सीधा रखकर डकार दिलाएं। पैरों को धीरे bicycle motion में चलाएं। Tummy time केवल जागते समय और निगरानी में करें; सोते समय हमेशा पीठ के बल सुलाएं।',
         diaper: '<strong>🧷 गीला डायपर:</strong> डायपर चेक करें, गुनगुने पानी/वाइप्स से साफ कर सूती लंगोट या नया डायपर पहनाएं।',
-        sleep: '<strong>😴 नींद या थकान:</strong> कमरे की रोशनी कम करें, नरम कपड़े में लपेटें (Swaddle) और Raga Dhanushree या Heartbeat साउंड चलाएं।'
+        sleep: '<strong>😴 नींद या थकान:</strong> शांत वातावरण रखें। शिशु को हमेशा पीठ के बल, सपाट और सख्त अलग sleep surface पर सुलाएं; तकिया, ढीली चादर और खिलौने न रखें। पलटने के संकेत आते ही swaddle बंद करें।'
       };
       box.innerHTML = tips[type] || '';
     }
@@ -1350,16 +1354,16 @@
       const diffDays = Math.max(1, Math.floor((now - dob) / (1000 * 60 * 60 * 24)) + 1);
       document.getElementById('ageDisplay').textContent = `Age: Day ${diffDays} (Newborn)`;
 
-      const feeds = state.logs.filter(l => l.type.includes('feed') || l.type.includes('Bottle')).length;
-      const diapers = state.logs.filter(l => l.type.includes('Diaper')).length;
-      const drops = state.logs.filter(l => l.type.includes('Drops') || l.type.includes('Massage')).length;
-      const sleeps = state.logs.filter(l => l.type.includes('Sleep')).length;
+      const feeds = state.logs.filter(l => String(l.type || '').toLowerCase().includes('feed') || String(l.type || '').includes('Bottle')).length;
+      const diapers = state.logs.filter(l => String(l.type || '').includes('Diaper')).length;
+      const drops = state.logs.filter(l => String(l.type || '').includes('Drops') || String(l.type || '').includes('Massage')).length;
+      const sleeps = state.logs.filter(l => String(l.type || '').includes('Sleep')).length;
       const vDone = Object.values(state.vaccines).filter(Boolean).length;
 
-      const lastFeed = state.logs.find(l => l.type.includes('feed') || l.type.includes('Bottle'));
+      const lastFeed = state.logs.find(l => String(l.type || '').toLowerCase().includes('feed') || String(l.type || '').includes('Bottle'));
       document.getElementById('nextFeedAlert').textContent = lastFeed
-        ? `🍼 Last Feed: ${lastFeed.time} (Next in ~2.5 hrs)`
-        : '🍼 Next Feed Reminder: Every 2–3 Hours';
+        ? `🍼 Last Feed: ${escapeHTML(lastFeed.time)} • अगली feed बच्चे के संकेत/doctor advice से तय करें।`
+        : '🍼 Feed log only — hunger cues और pediatrician की सलाह का पालन करें।';
 
       document.getElementById('statFeeds').textContent = feeds;
       document.getElementById('statDiapers').textContent = diapers;
@@ -1370,9 +1374,9 @@
 
       if (state.docName || state.docPhone || state.bloodGroup) {
         document.getElementById('sosCardDisplay').innerHTML = `
-          👨‍⚕️ <strong>Pediatrician:</strong> ${state.docName || 'Not set'} &nbsp;|&nbsp;
-          📞 <strong>Phone:</strong> ${state.docPhone || 'Not set'} &nbsp;|&nbsp;
-          🩸 <strong>Blood Group:</strong> ${state.bloodGroup || 'TBD'} &nbsp;|&nbsp;
+          👨‍⚕️ <strong>Pediatrician:</strong> ${escapeHTML(state.docName || 'Not set')} &nbsp;|&nbsp;
+          📞 <strong>Phone:</strong> ${escapeHTML(state.docPhone || 'Not set')} &nbsp;|&nbsp;
+          🩸 <strong>Blood Group:</strong> ${escapeHTML(state.bloodGroup || 'TBD')} &nbsp;|&nbsp;
           🚑 <strong>Ambulance:</strong> 108 / 112`;
       }
 
@@ -1381,11 +1385,11 @@
       rList.innerHTML = (state.routines || []).map(r => `
         <div class="routine-slot">
           <label style="display:flex; align-items:center; gap:10px; cursor:pointer; flex:1;">
-            <input type="checkbox" ${r.done ? 'checked' : ''} onchange="toggleRoutine('${r.id}')" style="width:18px; height:18px; flex:none;" />
-            <span class="badge-tag">${r.time}</span>
-            <span style="font-weight:700; ${r.done ? 'text-decoration:line-through; opacity:0.6;' : ''}">${r.task}</span>
+            <input type="checkbox" ${r.done ? 'checked' : ''} onchange="toggleRoutine('${safeToken(r.id)}')" style="width:18px; height:18px; flex:none;" />
+            <span class="badge-tag">${escapeHTML(r.time)}</span>
+            <span style="font-weight:700; ${r.done ? 'text-decoration:line-through; opacity:0.6;' : ''}">${escapeHTML(r.task)}</span>
           </label>
-          <button class="del-btn" onclick="deleteRoutine('${r.id}')">✕</button>
+          <button class="del-btn" onclick="deleteRoutine('${safeToken(r.id)}')">✕</button>
         </div>`).join('');
 
       const maxVal = Math.max(4, feeds, diapers, sleeps, drops);
@@ -1409,8 +1413,8 @@
       listEl.innerHTML = state.logs.length
         ? state.logs.map(l => `
             <div class="log-item">
-              <div><strong>${l.type}</strong> — <span>${l.note}</span> <small style="color:var(--muted);">(${l.time})</small></div>
-              <button class="del-btn" onclick="deleteLog(${l.id})">✕</button>
+              <div><strong>${escapeHTML(l.type)}</strong> — <span>${escapeHTML(l.note)}</span> <small style="color:var(--muted);">(${escapeHTML(l.time)})</small></div>
+              <button class="del-btn" onclick="deleteLog(${Number(l.id) || 0})">✕</button>
             </div>`).join('')
         : '<p style="color:var(--muted); font-size:0.85rem;">No entries yet. Use the stopwatch or 1-tap buttons above!</p>';
 
@@ -1441,13 +1445,13 @@
       document.getElementById('memoryList').innerHTML = state.memories.map(m => `
         <div class="memory-card">
           <div style="display:flex; justify-content:space-between; align-items:center;">
-            <strong style="color:#d97706; font-size:0.98rem;">${m.title}</strong>
+            <strong style="color:#d97706; font-size:0.98rem;">${escapeHTML(m.title)}</strong>
             <div>
-              <span class="badge-tag">${m.date}</span>
-              <button class="del-btn" style="margin-left:6px;" onclick="deleteMemory(${m.id})">✕</button>
+              <span class="badge-tag">${escapeHTML(m.date)}</span>
+              <button class="del-btn" style="margin-left:6px;" onclick="deleteMemory(${Number(m.id) || 0})">✕</button>
             </div>
           </div>
-          <p style="margin:6px 0 0; font-size:0.88rem; opacity:0.9;">${m.desc}</p>
+          <p style="margin:6px 0 0; font-size:0.88rem; opacity:0.9;">${escapeHTML(m.desc)}</p>
         </div>`).join('');
     }
 

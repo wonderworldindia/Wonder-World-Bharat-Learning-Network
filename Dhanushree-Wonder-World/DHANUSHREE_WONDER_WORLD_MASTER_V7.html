@@ -73,8 +73,9 @@
       font-weight: 700;
       font-size: 0.78rem;
     }
-    .eco-pill.ecosystem-link { display:inline-flex; align-items:center; gap:5px; color:#fff; text-decoration:none; cursor:pointer; transition:transform .18s ease, background .18s ease; }
-    .eco-pill.ecosystem-link:hover,.eco-pill.ecosystem-link:focus-visible { background:rgba(255,255,255,.28); transform:translateY(-1px); outline:2px solid #ffd166; outline-offset:2px; }
+    .eco-pill.ecosystem-link { display:inline-flex; align-items:center; justify-content:center; gap:7px; color:#fff; text-decoration:none; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:rgba(255,209,102,.45); user-select:none; min-height:42px; padding:7px 14px; position:relative; z-index:2; pointer-events:auto; transition:transform .18s ease, background .18s ease; }
+    .eco-pill.ecosystem-link span { font-size:.72em; font-weight:900; color:#ffe082; }
+    .eco-pill.ecosystem-link:hover,.eco-pill.ecosystem-link:focus-visible,.eco-pill.ecosystem-link:active { background:rgba(255,255,255,.3); transform:translateY(-1px); outline:2px solid #ffd166; outline-offset:2px; }
     .eco-pill.active {
       background: #ffd166;
       color: #2b2440;
@@ -554,8 +555,8 @@
       <span class="eco-pill active">MASTER V8.0 • MERGED V1–V6 • SINGLE DATASET</span>
       <div>✨ <strong>Manushree Wonder World Ecosystem V6.0</strong> • Vishwa Tech Group</div>
       <div class="eco-badges">
-        <a class="eco-pill ecosystem-link" href="https://vishwendrasir.github.io/Home-page/wonderworld/v5/Manushree_Candy_Garden_V4_9_Complete.html" target="_blank" rel="noopener noreferrer" aria-label="Open Manushree Candy Garden in a new tab">🍬 Manushree Candy Garden ↗</a>
-        <a class="eco-pill ecosystem-link" href="https://vishwendrasir.github.io/Home-page/wonderworld/v5/Shree_Ocean_Discovery_Complete.html" target="_blank" rel="noopener noreferrer" aria-label="Open Shree Ocean Discovery in a new tab">🌊 Shree Ocean Discovery ↗</a>
+        <a class="eco-pill ecosystem-link" href="https://vishwendrasir.github.io/Home-page/wonderworld/v5/Manushree_Candy_Garden_V4_9_Complete.html" onclick="window.location.assign(this.href); return false;" aria-label="Open Manushree Candy Garden">🍬 Manushree Candy Garden <span aria-hidden="true">↗ OPEN</span></a>
+        <a class="eco-pill ecosystem-link" href="https://vishwendrasir.github.io/Home-page/wonderworld/v5/Shree_Ocean_Discovery_Complete.html" onclick="window.location.assign(this.href); return false;" aria-label="Open Shree Ocean Discovery">🌊 Shree Ocean Discovery <span aria-hidden="true">↗ OPEN</span></a>
         <span class="eco-pill active">👶🌸 Dhanushree Newborn Hub V14.0</span>
       </div>
     </div>

@@ -1,4 +1,4 @@
-name: Dhanushree V14 Browser Functional Audit — growth parser fix
+name: Dhanushree V14 Browser Functional Audit — growth and report validation fixes
 on:
   push:
     branches: [main]

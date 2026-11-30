@@ -782,7 +782,7 @@
       <div class="grid-2">
         <div class="card">
           <h2 class="sec-title">💉 भारत का सरकारी टीकाकरण कार्यक्रम (UIP/NIS)</h2>
-          <p class="alert-box" style="font-size:0.82rem;">यह केवल रिकॉर्ड रखने की सूची है, prescription नहीं। टीका लगने के बाद ही tick करें। अपने MCP कार्ड और pediatrician की सलाह को अंतिम मानें। JE केवल निर्धारित endemic क्षेत्रों में दिया जाता है। निजी टीके अलग हो सकते हैं।</p>
+          <p class="alert-box" style="font-size:0.82rem;">यह केवल रिकॉर्ड रखने की सूची है, prescription नहीं। टीका लगने के बाद ही tick करें। अपने MCP कार्ड और pediatrician की सलाह को अंतिम मानें। JE केवल निर्धारित endemic क्षेत्रों में दिया जाता है। निजी टीके अलग हो सकते हैं। पुराने versions से restore करने पर हर tick को MCP कार्ड से verify करें; पुरानी copy में जन्म वाली entry पहले से tick हो सकती थी। <a href="https://www.mohfw.gov.in/sites/default/files/Universal%20Immunization%20Programme.pdf" target="_blank" rel="noopener noreferrer">MoHFW official schedule</a>.</p>
           <div id="vaccineList"></div>
         </div>
 
@@ -1095,12 +1095,12 @@
     }
 
     function toggleRoutine(id) {
-      const item = (state.routines || []).find(r => r.id === id);
+      const item = (state.routines || []).find(r => String(r.id) === String(id));
       if (item) { item.done = !item.done; saveState(); }
     }
 
     function deleteRoutine(id) {
-      state.routines = (state.routines || []).filter(r => r.id !== id);
+      state.routines = (state.routines || []).filter(r => String(r.id) !== String(id));
       saveState();
     }
 
@@ -1175,7 +1175,7 @@
     }
 
     function deleteLog(id) {
-      state.logs = state.logs.filter(l => l.id !== id);
+      state.logs = state.logs.filter(l => String(l.id) !== String(id));
       saveState();
     }
 
@@ -1209,7 +1209,7 @@
     }
 
     function deleteMemory(id) {
-      state.memories = state.memories.filter(m => m.id !== id);
+      state.memories = state.memories.filter(m => String(m.id) !== String(id));
       saveState();
     }
 
@@ -1330,9 +1330,9 @@
           const incoming = parsed && parsed.data && parsed.app === 'Dhanushree Wonder World' ? parsed.data : parsed;
           if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) throw new Error('Backup structure is invalid');
           state = { ...state, ...incoming };
-          state.logs = Array.isArray(state.logs) ? state.logs : [];
-          state.memories = Array.isArray(state.memories) ? state.memories : [];
-          state.routines = Array.isArray(state.routines) ? state.routines : [];
+          state.logs = Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [];
+          state.memories = Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [];
+          state.routines = Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : [];
           state.vaccines = state.vaccines || {}; state.milestones = state.milestones || {}; state.kit = state.kit || {};
           saveState();
           showToast('Backup restored successfully! ✅');

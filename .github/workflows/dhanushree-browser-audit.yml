@@ -42,7 +42,7 @@ jobs:
               await page.waitForSelector('.tab-btn');
               check('Welcome photo gate renders', await page.locator('#welcomeGate').isVisible());
               await page.evaluate(() => openWelcomeHome());
-              check('Welcome photo gate opens the Home Page', await page.locator('#welcomeGate').isHidden() && !document.body.classList.contains('welcome-locked'));
+              check('Welcome photo gate opens the Home Page', await page.evaluate(() => document.getElementById('welcomeGate').hidden && !document.body.classList.contains('welcome-locked')));
               check('Wallpaper manager controls render', await page.locator('#welcomePhotoFiles').count()===1 && await page.locator('#wallpaperFormat option').count()===3);
               check('Wallpaper manager actions are callable', await page.evaluate(() => typeof addWelcomePhotos==='function' && typeof showNextWelcomePhoto==='function' && typeof downloadWelcomeWallpaper==='function'));
               await page.locator('#welcomePhotoFiles').setInputFiles({name:'audit.png',mimeType:'image/png',buffer:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jWZkAAAAASUVORK5CYII=','base64')});

@@ -1473,7 +1473,7 @@
       const month=current.getFullYear()+'-'+String(current.getMonth()+1).padStart(2,'0');
       const selected = prompt('Report month (YYYY-MM)', month);
       if (selected === null) return;
-      if (!/^\\d{4}-(0[1-9]|1[0-2])$/.test(selected)) { showToast('Please enter month as YYYY-MM'); return; }
+      if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(selected)) { showToast('Please enter month as YYYY-MM'); return; }
       const [year, mon] = selected.split('-').map(Number);
       const monthName = new Date(year, mon - 1, 1).toLocaleDateString('en-IN', {month:'long',year:'numeric'});
       const monthLogs = (state.logs || []).filter(l => {

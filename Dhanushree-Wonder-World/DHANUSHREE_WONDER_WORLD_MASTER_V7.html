@@ -997,4 +997,462 @@
       memories: [
         { id: 101, title: '🌸 जन्म दिवस (Arrival Day)', desc: '30 नवंबर 2026 — नन्ही परी धनुश्री का परिवार और Wonder World में आगमन!', date: '30 Nov 2026' }
       ],
-      routines: [
+      routines: [        { id: 'r1', time: '07:00 AM', task: '🍼 Morning Feed, Diaper Check & Gentle Wake-up', done: false },
+        { id: 'r2', time: '09:00 AM', task: '💆‍♀️ Warm Oil Massage & Sponge Bath', done: false },
+        { id: 'r3', time: '11:30 AM', task: '👁️ High-Contrast Sensory Flashcards & Tummy Time', done: false },
+        { id: 'r4', time: '08:30 PM', task: '🎶 Raga Dhanushree Lullaby & Night Sleep Prep', done: false }
+      ]
+    };
+
+    // Normalize all historical versions into one consistent master model.
+    state = {
+      lang: state.lang || 'hi', night: !!state.night, dob: state.dob || '2026-11-30',
+      weight: state.weight || '3.0 kg', height: state.height || '49 cm', head: state.head || '34 cm',
+      docName: state.docName || '', docPhone: state.docPhone || '', bloodGroup: state.bloodGroup || '',
+      logs: Array.isArray(state.logs) ? state.logs : [], vaccines: state.vaccines || { v0: true },
+      milestones: state.milestones || {}, kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories : [],
+      routines: Array.isArray(state.routines) ? state.routines : []
+    };
+
+    const VACCINES = [
+      { id: 'v0', age: 'At Birth (जन्म पर)', name: 'BCG, OPV-0, Hepatitis-B1' },
+      { id: 'v1', age: '6 Weeks (1.5 महीने)', name: 'Pentavalent-1, OPV-1, Rotavirus-1, PCV-1' },
+      { id: 'v2', age: '10 Weeks (2.5 महीने)', name: 'Pentavalent-2, OPV-2, Rotavirus-2' },
+      { id: 'v3', age: '14 Weeks (3.5 महीने)', name: 'Pentavalent-3, OPV-3, Rotavirus-3, PCV-2, IPV' },
+      { id: 'v4', age: '6 Months (6 महीने)', name: 'Influenza-1, Solid Food Start (अन्नप्राशन)' },
+      { id: 'v5', age: '9 Months (9 महीने)', name: 'MMR-1 / MR-1, Vitamin-A (1st Dose), PCV Booster' },
+      { id: 'v6', age: '12 Months (1 साल)', name: 'Hepatitis-A1, Typhoid Conjugate Vaccine' }
+    ];
+
+    const MILESTONES = [
+      { id: 'm1', age: '1 Month', text: 'आवाज़ सुनकर चौंकना, चेहरे की ओर देखना (8–12 इंच)' },
+      { id: 'm2', age: '2 Months', text: 'पहली सामाजिक मुस्कान (Social Smile) और कू-कू आवाज़ निकालना' },
+      { id: 'm3', age: '3–4 Months', text: 'गर्दन संभालना (Head Control) और खिलौने पकड़ने की कोशिश' },
+      { id: 'm4', age: '5–6 Months', text: 'करवट लेना / पलटना (Rolling Over) और सहारे से बैठना' },
+      { id: 'm5', age: '7–9 Months', text: 'बिना सहारे बैठना, रेंगना (Crawling) और मामा-पापा बोलना' },
+      { id: 'm6', age: '10–12 Months', text: 'सहारे से खड़े होना, ताली बजाना और पहला कदम चलना' }
+    ];
+
+    const BABY_KIT = [
+      { id: 'k1', text: 'नरम धुले हुए सूती झबले (Soft Cotton Jhablas - 8 से 10)' },
+      { id: 'k2', text: 'सूती लंगोट / डायपर, वाइप्स और रैश-फ्री क्रीम' },
+      { id: 'k3', text: 'शिशु की टोपी (Caps), मोज़े (Socks) और नरम कंबल (Swaddle)' },
+      { id: 'k4', text: 'नरम तौलिया, स्पंज बाथ कपड़ा और बेबी ऑयल' },
+      { id: 'k5', text: 'टीकाकरण कार्ड (MCP Card) और हॉस्पिटल डिस्चार्ज फाइल' },
+      { id: 'k6', text: 'माँ के लिए आरामदायक कपड़े, पौष्टिक आहार व पानी की बोतल' }
+    ];
+
+    const SENSORY_CARDS = [
+      { theme: 'sensory-black', graphic: '☯️', title: 'Yin-Yang High Contrast', sub: '0–3 Months • Visual Focus & Tracking' },
+      { theme: 'sensory-white', graphic: '🏁', title: 'Checkerboard Pattern', sub: '0–3 Months • Optic Nerve Stimulation' },
+      { theme: 'sensory-red', graphic: '❤️', title: 'Bold Red Heart', sub: '1–4 Months • First Color Recognition (Red)' },
+      { theme: 'sensory-black', graphic: '🌟', title: 'Bright Star Burst', sub: '0–4 Months • Light & Shape Contrast' },
+      { theme: 'sensory-white', graphic: '😊', title: 'Happy Smiling Face', sub: '0–6 Months • Facial Recognition & Bonding' },
+      { theme: 'sensory-black', graphic: '🦋', title: 'Geometric Butterfly', sub: '2–6 Months • Symmetry & Eye Movement' }
+    ];
+    let sensoryIdx = 0;
+
+    function saveState() {
+      localStorage.setItem(STORE_KEY, JSON.stringify(state));
+      renderAll();
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      setTimeout(() => t.style.display = 'none', 2300);
+    }
+
+    function toggleNightMode() {
+      state.night = !state.night;
+      document.body.classList.toggle('night-mode', state.night);
+      document.getElementById('nightBtn').textContent = state.night ? '☀️ Day Mode' : '🌙 Night Mode';
+      saveState();
+    }
+
+    function switchTab(id, btn) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('view-' + id).classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+
+    function addRoutineSlot() {
+      const time = document.getElementById('routineTime').value.trim() || 'Flexible';
+      const task = document.getElementById('routineTask').value.trim();
+      if (!task) return;
+      state.routines = state.routines || [];
+      state.routines.push({ id: 'r_' + Date.now(), time, task, done: false });
+      document.getElementById('routineTime').value = '';
+      document.getElementById('routineTask').value = '';
+      saveState();
+      showToast('Daily routine step added! 🗓️');
+    }
+
+    function toggleRoutine(id) {
+      const item = (state.routines || []).find(r => r.id === id);
+      if (item) { item.done = !item.done; saveState(); }
+    }
+
+    function deleteRoutine(id) {
+      state.routines = (state.routines || []).filter(r => r.id !== id);
+      saveState();
+    }
+
+    function saveDoctorInfo() {
+      const n = document.getElementById('docName').value.trim();
+      const p = document.getElementById('docPhone').value.trim();
+      const b = document.getElementById('bloodGroup').value.trim();
+      if (n) state.docName = n;
+      if (p) state.docPhone = p;
+      if (b) state.bloodGroup = b;
+      saveState();
+      showToast('Emergency SOS details saved! 🚨');
+    }
+
+    function showCryTip(type) {
+      const box = document.getElementById('cryTipBox');
+      const tips = {
+        hunger: '<strong>🍼 भूख का संकेत:</strong> शिशु मुँह खोलकर हाथ चूसता है या सिर घुमाता है। तुरंत माँ का दूध पिलाएं (हर 2–3 घंटे में)।',
+        gas: '<strong>💨 गैस या पेट दर्द (Colic):</strong> शिशु को कंधे से लगाकर पीठ थपथपाएं (Burp), या पेट के बल लिटाकर हल्की मालिश करें व साइकिल चलाएं।',
+        diaper: '<strong>🧷 गीला डायपर:</strong> डायपर चेक करें, गुनगुने पानी/वाइप्स से साफ कर सूती लंगोट या नया डायपर पहनाएं।',
+        sleep: '<strong>😴 नींद या थकान:</strong> कमरे की रोशनी कम करें, नरम कपड़े में लपेटें (Swaddle) और Raga Dhanushree या Heartbeat साउंड चलाएं।'
+      };
+      box.innerHTML = tips[type] || '';
+    }
+
+    // Live Stopwatch Logic
+    let timerSec = 0, timerInterval = null;
+    function updateTimerUI() {
+      const m = String(Math.floor(timerSec / 60)).padStart(2, '0');
+      const s = String(timerSec % 60).padStart(2, '0');
+      document.getElementById('timerDisplay').textContent = `${m}:${s}`;
+    }
+    function startCareTimer() {
+      if (timerInterval) return;
+      timerInterval = setInterval(() => { timerSec++; updateTimerUI(); }, 1000);
+      showToast('Timer started ⏱️');
+    }
+    function pauseCareTimer() {
+      clearInterval(timerInterval);
+      timerInterval = null;
+      showToast('Timer paused ⏸️');
+    }
+    function saveTimerLog() {
+      pauseCareTimer();
+      const act = document.getElementById('timerActivity').value;
+      const mins = Math.max(1, Math.round(timerSec / 60));
+      const note = timerSec < 60 ? `${timerSec} secs` : `${mins} mins`;
+      quickAdd(act, `Duration: ${note}`);
+      timerSec = 0;
+      updateTimerUI();
+    }
+
+    function quickAdd(type, note) {
+      const now = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      state.logs.unshift({ id: Date.now(), type, note, time: now });
+      saveState();
+      showToast(`${type} logged! 🌸`);
+    }
+
+    function logSiblingLove(msg) {
+      const date = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+      state.memories.unshift({ id: Date.now(), title: '💖 Sibling Bonding Moment', desc: msg, date });
+      saveState();
+      showToast('Added to Dhanushree Memory Diary! 📖');
+    }
+
+    function addCustomLog() {
+      const note = document.getElementById('customNote').value.trim();
+      if (!note) return;
+      quickAdd('📝 Care Note', note);
+      document.getElementById('customNote').value = '';
+    }
+
+    function deleteLog(id) {
+      state.logs = state.logs.filter(l => l.id !== id);
+      saveState();
+    }
+
+    function clearLogs() {
+      state.logs = [];
+      saveState();
+      showToast('Logs cleared');
+    }
+
+    function saveGrowth() {
+      const w = document.getElementById('babyWeight').value.trim();
+      const h = document.getElementById('babyHeight').value.trim();
+      const hd = document.getElementById('babyHead').value.trim();
+      if (w) state.weight = w;
+      if (h) state.height = h;
+      if (hd) state.head = hd;
+      saveState();
+      showToast('Growth record updated! 📏');
+    }
+
+    function addMemory() {
+      const title = document.getElementById('memTitle').value.trim();
+      const desc = document.getElementById('memDesc').value.trim();
+      if (!title) return;
+      const date = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+      state.memories.unshift({ id: Date.now(), title, desc: desc || 'Precious moment with Dhanushree', date });
+      document.getElementById('memTitle').value = '';
+      document.getElementById('memDesc').value = '';
+      saveState();
+      showToast('Memory saved in Dhanushree Diary! 📖');
+    }
+
+    function deleteMemory(id) {
+      state.memories = state.memories.filter(m => m.id !== id);
+      saveState();
+    }
+
+    function renderSensory() {
+      const c = SENSORY_CARDS[sensoryIdx];
+      const box = document.getElementById('sensoryCard');
+      box.className = 'sensory-stage ' + c.theme;
+      document.getElementById('sensoryGraphic').textContent = c.graphic;
+      document.getElementById('sensoryTitle').textContent = c.title;
+      document.getElementById('sensorySub').textContent = c.sub;
+    }
+    function nextSensory() { sensoryIdx = (sensoryIdx + 1) % SENSORY_CARDS.length; renderSensory(); }
+    function prevSensory() { sensoryIdx = (sensoryIdx - 1 + SENSORY_CARDS.length) % SENSORY_CARDS.length; renderSensory(); }
+    function speakSensory() {
+      if ('speechSynthesis' in window) {
+        const u = new SpeechSynthesisUtterance('Hello little Dhanushree! Look at this pretty shape. We love you so much!');
+        u.rate = 0.85; u.pitch = 1.15;
+        speechSynthesis.speak(u);
+      }
+    }
+
+    function speakBlessing() {
+      if ('speechSynthesis' in window) {
+        speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance('नन्ही परी धनुश्री का वंडर वर्ल्ड में स्वागत है। मनुश्री और श्री के साथ हमेशा खुश रहो।');
+        u.lang = 'hi-IN'; u.rate = 0.9;
+        speechSynthesis.speak(u);
+      }
+      showToast('Blessings spoken for Baby Dhanushree! 💖');
+    }
+
+    let audioCtx = null, oscTimer = null;
+    function stopAudio() {
+      if (oscTimer) { clearInterval(oscTimer); oscTimer = null; }
+      if (audioCtx) { audioCtx.close(); audioCtx = null; }
+      showToast('Sound stopped');
+    }
+    function playTone(freq, dur = 0.6, vol = 0.08) {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(); osc.stop(audioCtx.currentTime + dur);
+    }
+    function playLullaby(mode) {
+      stopAudio();
+      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (mode === 'twinkle') {
+        const notes = [261.6, 261.6, 392.0, 392.0, 440.0, 440.0, 392.0, 349.2, 349.2, 329.6, 329.6, 293.7, 293.7, 261.6];
+        let i = 0;
+        playTone(notes[0], 0.7);
+        oscTimer = setInterval(() => {
+          i = (i + 1) % notes.length;
+          playTone(notes[i], 0.7);
+        }, 750);
+        showToast('Playing Twinkle Lullaby 🎹');
+      } else if (mode === 'drone') {
+        playTone(130.8, 3.8, 0.06);
+        oscTimer = setInterval(() => playTone(130.8, 3.8, 0.06), 3500);
+        showToast('Playing Calm Tanpura Drone 🕉️');
+      } else if (mode === 'raga') {
+        const notes = [261.6, 311.1, 349.2, 392.0, 466.2, 523.2, 466.2, 392.0, 349.2, 311.1, 261.6];
+        let i = 0;
+        playTone(notes[0], 0.85, 0.07);
+        oscTimer = setInterval(() => {
+          i = (i + 1) % notes.length;
+          playTone(notes[i], 0.85, 0.07);
+        }, 900);
+        showToast('Playing Raga Dhanushree Notes 🌸');
+      } else if (mode === 'heartbeat') {
+        const beat = () => {
+          playTone(65, 0.14, 0.16);
+          setTimeout(() => playTone(55, 0.16, 0.12), 200);
+        };
+        beat();
+        oscTimer = setInterval(beat, 950);
+        showToast('Playing Soothing Heartbeat 💓');
+      }
+    }
+
+    function toggleVaccine(id) { state.vaccines[id] = !state.vaccines[id]; saveState(); }
+    function toggleMilestone(id) { state.milestones[id] = !state.milestones[id]; saveState(); }
+    function toggleKit(id) { state.kit[id] = !state.kit[id]; saveState(); }
+
+    function toggleLang() {
+      state.lang = state.lang === 'hi' ? 'en' : 'hi';
+      if (state.lang === 'en') {
+        document.getElementById('heroTitle').textContent = 'Heartiest Welcome to Little Angel Dhanushree! 🌸';
+        document.getElementById('heroDesc').textContent = 'Joined by Manushree & Shree, your family and Wonder World are now complete. V6.0 adds a Custom Daily Care Routine Planner, Live Stopwatch, Growth Chart, SOS Card, Cry Helper, and Sensory Lab.';
+      } else {
+        document.getElementById('heroTitle').textContent = 'नन्ही परी धनुश्री (Dhanushree) का हार्दिक स्वागत है! 🌸';
+        document.getElementById('heroDesc').textContent = 'मनुश्री और श्री के साथ आज धनुश्री के जुड़ने से परिवार और Wonder World दोनों संपूर्ण हो गए हैं। V6.0 में Custom Daily Routine Planner (सुबह-दोपहर-रात की दिनचर्या), Live Feed/Sleep Timer, Pediatrician SOS, Cry Soother Helper और Sensory Lab शामिल हैं।';
+      }
+      saveState();
+    }
+
+    function exportData() {
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 7, exportedAt: new Date().toISOString(), data: state };
+      const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Dhanushree_WonderWorld_Master_Backup.json';
+      a.click();
+      showToast('Backup JSON downloaded! 💾');
+    }
+
+    function importData(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          const incoming = parsed && parsed.data && parsed.app === 'Dhanushree Wonder World' ? parsed.data : parsed;
+          if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) throw new Error('Backup structure is invalid');
+          state = { ...state, ...incoming };
+          state.logs = Array.isArray(state.logs) ? state.logs : [];
+          state.memories = Array.isArray(state.memories) ? state.memories : [];
+          state.routines = Array.isArray(state.routines) ? state.routines : [];
+          state.vaccines = state.vaccines || {}; state.milestones = state.milestones || {}; state.kit = state.kit || {};
+          saveState();
+          showToast('Backup restored successfully! ✅');
+        } catch (err) {
+          showToast('Invalid JSON file');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function renderAll() {
+      document.body.classList.toggle('night-mode', !!state.night);
+      const formValues = { babyWeight: state.weight, babyHeight: state.height, babyHead: state.head, docName: state.docName, docPhone: state.docPhone, bloodGroup: state.bloodGroup };
+      Object.entries(formValues).forEach(([id, value]) => { const el = document.getElementById(id); if (el && value != null && document.activeElement !== el) el.value = value; });
+      document.getElementById('nightBtn').textContent = state.night ? '☀️ Day Mode' : '🌙 Night Mode';
+
+      const dob = new Date(state.dob);
+      const now = new Date();
+      const diffDays = Math.max(1, Math.floor((now - dob) / (1000 * 60 * 60 * 24)) + 1);
+      document.getElementById('ageDisplay').textContent = `Age: Day ${diffDays} (Newborn)`;
+
+      const feeds = state.logs.filter(l => l.type.includes('feed') || l.type.includes('Bottle')).length;
+      const diapers = state.logs.filter(l => l.type.includes('Diaper')).length;
+      const drops = state.logs.filter(l => l.type.includes('Drops') || l.type.includes('Massage')).length;
+      const sleeps = state.logs.filter(l => l.type.includes('Sleep')).length;
+      const vDone = Object.values(state.vaccines).filter(Boolean).length;
+
+      const lastFeed = state.logs.find(l => l.type.includes('feed') || l.type.includes('Bottle'));
+      document.getElementById('nextFeedAlert').textContent = lastFeed
+        ? `🍼 Last Feed: ${lastFeed.time} (Next in ~2.5 hrs)`
+        : '🍼 Next Feed Reminder: Every 2–3 Hours';
+
+      document.getElementById('statFeeds').textContent = feeds;
+      document.getElementById('statDiapers').textContent = diapers;
+      document.getElementById('statDrops').textContent = drops;
+      document.getElementById('statVaccines').textContent = `${vDone} / ${VACCINES.length}`;
+      document.getElementById('statMemories').textContent = state.memories.length;
+      document.getElementById('growthSummary').textContent = `Latest Record: Weight ${state.weight} • Length ${state.height} • Head ${state.head || '34 cm'}`;
+
+      if (state.docName || state.docPhone || state.bloodGroup) {
+        document.getElementById('sosCardDisplay').innerHTML = `
+          👨‍⚕️ <strong>Pediatrician:</strong> ${state.docName || 'Not set'} &nbsp;|&nbsp;
+          📞 <strong>Phone:</strong> ${state.docPhone || 'Not set'} &nbsp;|&nbsp;
+          🩸 <strong>Blood Group:</strong> ${state.bloodGroup || 'TBD'} &nbsp;|&nbsp;
+          🚑 <strong>Ambulance:</strong> 108 / 112`;
+      }
+
+      // Routine List
+      const rList = document.getElementById('routineList');
+      rList.innerHTML = (state.routines || []).map(r => `
+        <div class="routine-slot">
+          <label style="display:flex; align-items:center; gap:10px; cursor:pointer; flex:1;">
+            <input type="checkbox" ${r.done ? 'checked' : ''} onchange="toggleRoutine('${r.id}')" style="width:18px; height:18px; flex:none;" />
+            <span class="badge-tag">${r.time}</span>
+            <span style="font-weight:700; ${r.done ? 'text-decoration:line-through; opacity:0.6;' : ''}">${r.task}</span>
+          </label>
+          <button class="del-btn" onclick="deleteRoutine('${r.id}')">✕</button>
+        </div>`).join('');
+
+      const maxVal = Math.max(4, feeds, diapers, sleeps, drops);
+      const bars = [
+        { lbl: 'Feeds', val: feeds, color: '#ec4899' },
+        { lbl: 'Diapers', val: diapers, color: '#0284c7' },
+        { lbl: 'Sleep', val: sleeps, color: '#8b5cf6' },
+        { lbl: 'Drops/Care', val: drops, color: '#10b981' }
+      ];
+      document.getElementById('careChart').innerHTML = bars.map(b => {
+        const pct = Math.max(12, Math.round((b.val / maxVal) * 100));
+        return `
+          <div class="chart-col">
+            <div style="font-size:0.78rem; font-weight:800; margin-bottom:4px;">${b.val}</div>
+            <div class="chart-bar" style="height:${pct}%; background:${b.color};"></div>
+            <div style="font-size:0.75rem; font-weight:700; margin-top:6px; color:var(--muted);">${b.lbl}</div>
+          </div>`;
+      }).join('');
+
+      const listEl = document.getElementById('careLogList');
+      listEl.innerHTML = state.logs.length
+        ? state.logs.map(l => `
+            <div class="log-item">
+              <div><strong>${l.type}</strong> — <span>${l.note}</span> <small style="color:var(--muted);">(${l.time})</small></div>
+              <button class="del-btn" onclick="deleteLog(${l.id})">✕</button>
+            </div>`).join('')
+        : '<p style="color:var(--muted); font-size:0.85rem;">No entries yet. Use the stopwatch or 1-tap buttons above!</p>';
+
+      document.getElementById('vaccineList').innerHTML = VACCINES.map(v => `
+        <label class="check-item">
+          <input type="checkbox" ${state.vaccines[v.id] ? 'checked' : ''} onchange="toggleVaccine('${v.id}')">
+          <div>
+            <div style="font-weight:800; font-size:0.88rem;">${v.age}</div>
+            <div style="font-size:0.8rem; color:var(--muted);">${v.name}</div>
+          </div>
+        </label>`).join('');
+
+      document.getElementById('milestoneList').innerHTML = MILESTONES.map(m => `
+        <label class="check-item">
+          <input type="checkbox" ${state.milestones[m.id] ? 'checked' : ''} onchange="toggleMilestone('${m.id}')">
+          <div>
+            <div style="font-weight:800; font-size:0.88rem;">${m.age}</div>
+            <div style="font-size:0.8rem; color:var(--muted);">${m.text}</div>
+          </div>
+        </label>`).join('');
+
+      document.getElementById('kitList').innerHTML = BABY_KIT.map(k => `
+        <label class="check-item">
+          <input type="checkbox" ${state.kit && state.kit[k.id] ? 'checked' : ''} onchange="toggleKit('${k.id}')">
+          <div style="font-weight:700; font-size:0.86rem;">${k.text}</div>
+        </label>`).join('');
+
+      document.getElementById('memoryList').innerHTML = state.memories.map(m => `
+        <div class="memory-card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong style="color:#d97706; font-size:0.98rem;">${m.title}</strong>
+            <div>
+              <span class="badge-tag">${m.date}</span>
+              <button class="del-btn" style="margin-left:6px;" onclick="deleteMemory(${m.id})">✕</button>
+            </div>
+          </div>
+          <p style="margin:6px 0 0; font-size:0.88rem; opacity:0.9;">${m.desc}</p>
+        </div>`).join('');
+    }
+
+    renderSensory();
+    renderAll();
+  </script>
+</body>
+</html>

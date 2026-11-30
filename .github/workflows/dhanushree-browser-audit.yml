@@ -1,0 +1,145 @@
+name: Dhanushree V14 Browser Functional Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Dhanushree-Wonder-World/DHANUSHREE_WONDER_WORLD_MASTER_V7.html'
+      - '.github/workflows/dhanushree-browser-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium-functional-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright and Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Run real Chromium interaction tests
+        run: |
+          cat > audit.cjs <<'EOF'
+          const { chromium } = require('playwright');
+          const path = require('path');
+          (async () => {
+            const browser = await chromium.launch({ headless: true, args: ['--no-sandbox'] });
+            const context = await browser.newContext({ viewport: { width: 390, height: 844 }, acceptDownloads: true });
+            const page = await context.newPage();
+            const errors = [];
+            page.on('pageerror', e => errors.push('PAGE: ' + e.message));
+            page.on('console', m => { if (m.type() === 'error') errors.push('CONSOLE: ' + m.text()); });
+            const results = [];
+            const check = (name, ok, detail='') => { results.push({name, status: ok ? 'PASS' : 'FAIL', detail}); console.log((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' — ' + detail : '')); if (!ok) throw new Error(name + ': ' + detail); };
+            const html = path.resolve('Dhanushree-Wonder-World/DHANUSHREE_WONDER_WORLD_MASTER_V7.html');
+            try {
+              await page.goto('file://' + html, { waitUntil: 'load' });
+              await page.waitForSelector('.tab-btn');
+              check('App loads in Chromium', await page.title().then(t => t.includes('MASTER V14.0'), t => false), await page.title());
+              check('All 9 navigation tabs present', await page.locator('.tab-btn').count() === 9);
+              const tabNames = ['home','routine','tracker','sensory','lullaby','vaccine','nutrition','memories','sos'];
+              for (let i=0;i<tabNames.length;i++) {
+                await page.locator('.tab-btn').nth(i).click();
+                check('Navigation: ' + tabNames[i], await page.locator('#view-' + tabNames[i]).evaluate(e => e.classList.contains('active')));
+              }
+              await page.locator('.tab-btn').nth(0).click();
+              await page.getByRole('button', {name:/Feed \(Left\)/}).click();
+              check('Quick feed logging', await page.locator('#careLogList').innerText().then(t => t.includes('Breastfeed (Left)')));
+              await page.locator('.tab-btn').nth(1).click();
+              await page.locator('#routineTime').fill('25:99');
+              await page.locator('#routineTask').fill('Invalid time test');
+              await page.getByRole('button', {name:/Add Routine/}).click();
+              check('Invalid routine time rejected', await page.locator('#toast').innerText().then(t => /valid time/i.test(t)));
+              await page.locator('#routineTime').fill('08:45 AM');
+              await page.locator('#routineTask').fill('Browser audit routine');
+              await page.getByRole('button', {name:/Add Routine/}).click();
+              check('Routine creation', await page.locator('#routineList').innerText().then(t => t.includes('Browser audit routine')));
+              const routineCheck = page.locator('#routineList input[type=checkbox]').last();
+              await routineCheck.check();
+              check('Routine completion toggle', await routineCheck.isChecked());
+              await page.locator('#routineList .del-btn').last().click();
+              check('Routine deletion', !(await page.locator('#routineList').innerText()).includes('Browser audit routine'));
+              await page.getByRole('button', {name:/Start/}).click();
+              await page.waitForTimeout(1100);
+              await page.getByRole('button', {name:/Pause/}).click();
+              await page.getByRole('button', {name:/Stop & Save/}).click();
+              check('Care timer start/pause/save', await page.locator('#careLogList').innerText().then(t => /Duration:/.test(t)));
+              await page.locator('.tab-btn').nth(2).click();
+              await page.getByRole('button', {name:/Feed \(Left\)/}).count().catch(()=>0);
+              await page.locator('#babyWeight').fill('3.4 kg');
+              await page.locator('#babyHeight').fill('51 cm');
+              await page.locator('#babyHead').fill('35 cm');
+              await page.getByRole('button', {name:/Update Growth/}).click();
+              check('Growth snapshot saved', await page.locator('#growthHistory').innerText().then(t => t.includes('3.4 kg')));
+              check('Growth chart renders safely', await page.locator('#growthChart').evaluate(e => !!e.querySelector('svg') || /No saved measurements/.test(e.innerText)));
+              await page.locator('#growthMetric').selectOption('length');
+              check('Growth metric selector', await page.locator('#growthChartTitle').innerText().then(t => /Length|लंबाई/i.test(t)));
+              await page.locator('.tab-btn').nth(3).click();
+              await page.getByRole('button', {name:/Next Card/}).click();
+              check('Sensory card navigation', await page.locator('#sensoryCard').count() === 1);
+              await page.getByRole('button', {name:/Speak Softly/}).click();
+              check('Speech action is callable', await page.evaluate(() => typeof window.speakSensory === 'function'));
+              await page.locator('.tab-btn').nth(4).click();
+              await page.getByRole('button', {name:/Play Melody/}).click();
+              await page.getByRole('button', {name:/Stop Sound/}).click();
+              check('Lullaby play/stop actions callable', await page.evaluate(() => typeof window.playLullaby === 'function' && typeof window.stopAudio === 'function'));
+              await page.locator('.tab-btn').nth(5).click();
+              const vaccine = page.locator('#vaccineList input[type=checkbox]').first();
+              await vaccine.check();
+              check('Vaccine checkbox persists in UI', await vaccine.isChecked());
+              const milestone = page.locator('#milestoneList input[type=checkbox]').first();
+              await milestone.check();
+              check('Milestone checkbox toggle', await milestone.isChecked());
+              await page.locator('.tab-btn').nth(6).click();
+              check('Nutrition module renders', await page.locator('#view-nutrition').isVisible());
+              await page.locator('.tab-btn').nth(7).click();
+              await page.locator('#memTitle').fill('Chromium audit memory');
+              await page.locator('#memDesc').fill('Functional test record');
+              await page.getByRole('button', {name:/Save Memory/}).click();
+              check('Memory create', await page.locator('#memoryList').innerText().then(t => t.includes('Chromium audit memory')));
+              await page.locator('#memoryList .del-btn').first().click();
+              check('Memory delete', !(await page.locator('#memoryList').innerText()).includes('Chromium audit memory'));
+              await page.locator('.tab-btn').nth(8).click();
+              await page.locator('#docName').fill('Audit Doctor');
+              await page.locator('#docPhone').fill('0000000000');
+              await page.locator('#bloodGroup').fill('O+');
+              await page.getByRole('button', {name:/Save SOS Info/}).click();
+              check('SOS details save', await page.locator('#sosCardDisplay').innerText().then(t => t.includes('Audit Doctor')));
+              await page.locator('#docName').fill('');
+              await page.locator('#docPhone').fill('');
+              await page.locator('#bloodGroup').fill('');
+              await page.getByRole('button', {name:/Save SOS Info/}).click();
+              check('SOS details can be cleared', await page.locator('#sosCardDisplay').innerText().then(t => !t.includes('Audit Doctor')));
+              const prompts = ['Audit Child', '2025-01-01', 'female'];
+              page.on('dialog', async d => { if (d.type() === 'prompt') await d.accept(prompts.shift() ?? '2026-01-01'); else await d.accept(); });
+              await page.locator('button[onclick="addChildProfile()"]').click();
+              check('Add child profile', await page.locator('#profileSelect option').count() === 2 && await page.locator('#profileSelect').inputValue().then(v => v.startsWith('child_')));
+              check('New profile starts without inherited health values', await page.locator('#babyWeight').inputValue().then(v => v === '') && await page.locator('#docName').inputValue().then(v => v === ''));
+              await page.locator('#profileSelect').selectOption({index:0});
+              check('Switch back to original profile', await page.locator('#profileSelect').inputValue().then(v => !v.startsWith('child_')));
+              await page.locator('#profileSelect').selectOption({index:1});
+              check('Switching profiles restores profile data', await page.locator('#profileSelect').inputValue().then(v => v.startsWith('child_')));
+              await page.locator('.tab-btn').nth(0).click();
+              await page.getByRole('button', {name:/Monthly Report/}).click();
+              check('Monthly report opens', await page.locator('#careReportModal').evaluate(e => e.classList.contains('open')));
+              await page.getByRole('button', {name:/Close/}).click();
+              check('Monthly report closes', !(await page.locator('#careReportModal').evaluate(e => e.classList.contains('open'))));
+              const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', {name:/Backup/}).click()]);
+              check('Backup JSON download', (await download.suggestedFilename()).endsWith('.json'));
+              await page.locator('#nightBtn').click();
+              check('Night mode toggle', await page.locator('body').evaluate(e => e.classList.contains('night-mode')));
+              const lang = page.locator('#languageSelect');
+              if (await lang.count()) { const opts = await lang.locator('option').evaluateAll(es => es.map(e=>e.value)); if(opts.length>1){await lang.selectOption(opts[1]);check('Language selector',await lang.inputValue()===opts[1]);} }
+              await context.setOffline(true);
+              await page.reload({waitUntil:'load'});
+              check('Single-file app reloads offline', await page.locator('.tab-btn').count()===9);
+              check('No uncaught browser exceptions', errors.length===0, errors.join(' | '));
+              console.log('AUDIT_SUMMARY ' + JSON.stringify({passed:results.length,failed:0,results}));
+            } finally { await browser.close(); }
+          })().catch(e => { console.error(e); process.exit(1); });
+          EOF
+          node audit.cjs

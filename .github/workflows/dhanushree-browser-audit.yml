@@ -110,12 +110,12 @@ jobs:
               await page.locator('#docName').fill('Audit Doctor');
               await page.locator('#docPhone').fill('0000000000');
               await page.locator('#bloodGroup').fill('O+');
-              await page.getByRole('button', {name:/Save SOS Info/}).click();
+              await page.locator('#view-sos button[onclick="saveDoctorInfo()"]:visible').click();
               check('SOS details save', await page.locator('#sosCardDisplay').innerText().then(t => t.includes('Audit Doctor')));
               await page.locator('#docName').fill('');
               await page.locator('#docPhone').fill('');
               await page.locator('#bloodGroup').fill('');
-              await page.getByRole('button', {name:/Save SOS Info/}).click();
+              await page.locator('#view-sos button[onclick="saveDoctorInfo()"]:visible').click();
               check('SOS details can be cleared', await page.locator('#sosCardDisplay').innerText().then(t => !t.includes('Audit Doctor')));
               const prompts = ['Audit Child', '2025-01-01', 'female'];
               page.on('dialog', async d => { if (d.type() === 'prompt') await d.accept(prompts.shift() ?? '2026-01-01'); else await d.accept(); });

@@ -852,6 +852,7 @@
           <h2 class="sec-title">💉 भारत का सरकारी टीकाकरण कार्यक्रम (UIP/NIS)</h2>
           <p class="alert-box" style="font-size:0.82rem;">यह केवल रिकॉर्ड रखने की सूची है, prescription नहीं। टीका लगने के बाद ही tick करें। अपने MCP कार्ड और pediatrician की सलाह को अंतिम मानें। JE केवल निर्धारित endemic क्षेत्रों में दिया जाता है। निजी टीके अलग हो सकते हैं। पुराने versions से restore करने पर हर tick को MCP कार्ड से verify करें; पुरानी copy में जन्म वाली entry पहले से tick हो सकती थी। <a href="https://www.mohfw.gov.in/sites/default/files/Universal%20Immunization%20Programme.pdf" target="_blank" rel="noopener noreferrer">MoHFW official schedule</a>.</p>
           <div id="vaccineList"></div>
+          <p class="muted-note">Vitamin A की आगे की खुराकें तथा catch-up vaccination की तारीखें MCP कार्ड / ANM / pediatrician से verify करें। टीकाकरण का रिकॉर्ड ही यहाँ mark करें; यह reminder या prescription नहीं है।</p>
         </div>
 
         <div class="card">
@@ -880,12 +881,14 @@
           <h2 class="sec-title">🥣 6 महीने बाद ठोस आहार (6–12 Months Weaning Guide)</h2>
           <div class="stat-box" style="text-align:left; margin-bottom:10px;">
             <strong>6–8 Months (अन्नप्राशन शुरुआत):</strong>
-            <p style="font-size:0.84rem; color:var(--muted);">लगभग 6 महीने पर readiness होने पर गाढ़ा, नरम और पोषक mashed food छोटी मात्रा में शुरू करें; केवल दाल का पानी नहीं, अच्छी तरह पकी मसली दाल/अनाज/सब्ज़ियाँ दें। नमक-चीनी न मिलाएं।</p>
+            <p style="font-size:0.84rem; color:var(--muted);">लगभग 6 महीने पर readiness होने पर गाढ़ा, नरम और पोषक mashed food छोटी मात्रा में शुरू करें; केवल दाल का पानी नहीं, अच्छी तरह पकी मसली दाल/अनाज/सब्ज़ियाँ दें। धीरे-धीरे texture और variety बढ़ाएँ। WHO मार्गदर्शन: सामान्यतः 2–3 छोटे meals प्रतिदिन; माँ का दूध जारी रखें। बच्चे के hunger/fullness संकेतों का सम्मान करें।</p>
           </div>
           <div class="stat-box" style="text-align:left;">
             <strong>9–12 Months (नरम घरेलू भोजन):</strong>
-            <p style="font-size:0.84rem; color:var(--muted);">नरम दाल-चावल, दही, अच्छी तरह पकी मसली सब्ज़ियाँ और सुरक्षित texture में फल दें। 12 महीने से पहले शहद न दें; गाय का दूध मुख्य पेय के रूप में 12 महीने से पहले न दें। choking hazards से बचें और खाते समय निगरानी रखें।</p>
+            <p style="font-size:0.84rem; color:var(--muted);">नरम दाल-चावल, दही, अच्छी तरह पकी मसली सब्ज़ियाँ और सुरक्षित texture में फल दें। सामान्यतः 9–11 महीने में 3–4 छोटे meals की ओर बढ़ें। 12 महीने से पहले शहद न दें; गाय का दूध मुख्य पेय के रूप में 12 महीने से पहले न दें। साबुत मेवे, अंगूर के पूरे दाने, पॉपकॉर्न और कठोर/गोल टुकड़ों जैसे choking hazards से बचें; खाते समय बच्चे को सीधा बैठाकर लगातार निगरानी रखें।</p>
           </div>
+        </div>
+          <p class="muted-note">WHO guidance: 6–8 months में सामान्यतः 2–3 meals; 9–23 months में 3–4 meals प्रतिदिन। 12–23 months में जरूरत के अनुसार 1–2 nutritious snacks भी दिए जा सकते हैं। स्तनपान 2 वर्ष या उससे आगे तक जारी रखा जा सकता है। भोजन की मात्रा/texture बच्चे की readiness और स्वास्थ्य के अनुसार रखें।</p>
         </div>
       </div>
     </section>
@@ -1118,9 +1121,11 @@
       { id: 'v1', age: '6 Weeks (6 सप्ताह)', name: 'OPV-1, Pentavalent-1, Rotavirus-1, fIPV-1, PCV-1' },
       { id: 'v2', age: '10 Weeks (10 सप्ताह)', name: 'OPV-2, Pentavalent-2, Rotavirus-2' },
       { id: 'v3', age: '14 Weeks (14 सप्ताह)', name: 'OPV-3, Pentavalent-3, Rotavirus-3, fIPV-2, PCV-2' },
-      { id: 'v4', age: '9–12 Months (9–12 महीने)', name: 'MR-1, PCV Booster, JE-1 (केवल JE endemic क्षेत्रों में); Vitamin A as per MCP card' },
-      { id: 'v5', age: '16–24 Months (16–24 महीने)', name: 'MR-2, OPV Booster, DPT Booster-1; JE-2 in eligible endemic areas' },
-      { id: 'v6', age: '5–6 Years (5–6 वर्ष)', name: 'DPT Booster-2' }
+      { id: 'v4', age: '9–12 Months (9–12 महीने)', name: 'MR-1, PCV Booster, JE-1 (केवल JE endemic क्षेत्रों में); Vitamin A की पहली खुराक — MCP कार्ड के अनुसार' },
+      { id: 'v5', age: '16–24 Months (16–24 महीने)', name: 'MR-2, OPV Booster, DPT Booster-1; JE-2 (केवल eligible endemic areas); Vitamin A अगली खुराक MCP कार्ड के अनुसार' },
+      { id: 'v6', age: '5–6 Years (5–6 वर्ष)', name: 'DPT Booster-2' },
+      { id: 'v7', age: '10 Years (10 वर्ष)', name: 'Td (Tetanus और adult Diphtheria)' },
+      { id: 'v8', age: '16 Years (16 वर्ष)', name: 'Td (Tetanus और adult Diphtheria)' }
     ];
 
     const MILESTONES = [

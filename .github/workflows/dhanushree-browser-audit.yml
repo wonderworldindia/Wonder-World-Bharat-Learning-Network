@@ -64,10 +64,11 @@ jobs:
               check('Routine completion toggle', await routineCheck.isChecked());
               await page.locator('#routineList .del-btn').last().click();
               check('Routine deletion', !(await page.locator('#routineList').innerText()).includes('Browser audit routine'));
-              await page.getByRole('button', {name:/Start/}).click();
+              await page.locator('.tab-btn').nth(2).click();
+              await page.locator('#view-tracker button[onclick="startCareTimer()"]:visible').click();
               await page.waitForTimeout(1100);
-              await page.getByRole('button', {name:/Pause/}).click();
-              await page.getByRole('button', {name:/Stop & Save/}).click();
+              await page.locator('#view-tracker button[onclick="pauseCareTimer()"]:visible').click();
+              await page.locator('#view-tracker button[onclick="saveTimerLog()"]:visible').click();
               check('Care timer start/pause/save', await page.locator('#careLogList').innerText().then(t => /Duration:/.test(t)));
               await page.locator('.tab-btn').nth(2).click();
               await page.getByRole('button', {name:/Feed \(Left\)/}).count().catch(()=>0);

@@ -82,7 +82,7 @@ jobs:
               await page.locator('#growthMetric').selectOption('length');
               check('Growth metric selector', await page.locator('#growthChartTitle').innerText().then(t => /Length|लंबाई/i.test(t)));
               await page.locator('.tab-btn').nth(3).click();
-              await page.getByRole('button', {name:/Next Card/}).click();
+              await page.locator('#view-sensory button[onclick="nextSensory()"]:visible').click();
               check('Sensory card navigation', await page.locator('#sensoryCard').count() === 1);
               await page.getByRole('button', {name:/Speak Softly/}).click();
               check('Speech action is callable', await page.evaluate(() => typeof window.speakSensory === 'function'));

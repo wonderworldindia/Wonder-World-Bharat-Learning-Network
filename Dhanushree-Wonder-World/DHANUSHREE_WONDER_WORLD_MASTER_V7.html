@@ -1371,11 +1371,11 @@
     }
 
     function growthValue(raw, metric) {
-      const match = String(raw || '').replace(/,/g,'.').match(/-?\\d+(?:\\.\\d+)?/);
+      const match = String(raw || '').replace(/,/g,'.').match(/-?\d+(?:\.\d+)?/);
       if (!match) return null;
       let value = Number(match[0]);
       const unit = String(raw).toLowerCase();
-      if (metric === 'weight' && /\\bg\\b|gram/.test(unit) && !/kg/.test(unit)) value /= 1000;
+      if (metric === 'weight' && /\bg\b|gram/.test(unit) && !/kg/.test(unit)) value /= 1000;
       return Number.isFinite(value) && value > 0 ? value : null;
     }
     function growthAgeMonths(dateValue) {

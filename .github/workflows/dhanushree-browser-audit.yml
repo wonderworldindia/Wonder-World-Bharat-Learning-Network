@@ -46,7 +46,7 @@ jobs:
                 await page.locator('.tab-btn').nth(i).click();
                 check('Navigation: ' + tabNames[i], await page.locator('#view-' + tabNames[i]).evaluate(e => e.classList.contains('active')));
               }
-              await page.locator('.tab-btn').nth(0).click();
+              await page.locator('.tab-btn').nth(2).click();
               await page.getByRole('button', {name:/Feed \(Left\)/}).click();
               check('Quick feed logging', await page.locator('#careLogList').innerText().then(t => t.includes('Breastfeed (Left)')));
               await page.locator('.tab-btn').nth(1).click();

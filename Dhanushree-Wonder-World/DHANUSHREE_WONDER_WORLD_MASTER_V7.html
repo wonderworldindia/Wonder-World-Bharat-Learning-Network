@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#ff7eb6" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V8.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V9.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -521,7 +521,11 @@
       <div class="controls">
         <button class="btn-chip sos" onclick="switchTab('sos', document.querySelectorAll('.tab-btn')[8])">🚨 Doctor & SOS</button>
         <button class="btn-chip" onclick="toggleNightMode()" id="nightBtn">🌙 Night Mode</button>
-        <button class="btn-chip" onclick="toggleLang()" id="langBtn">🌐 Hero हिन्दी / EN</button>
+        <label class="btn-chip" style="display:flex;align-items:center;gap:6px;">🌐 Language
+          <select id="languageSelect" aria-label="Select language" onchange="setLanguage(this.value)" style="min-width:105px;padding:5px 8px;border-radius:9px;border:1px solid #d8b4fe;background:#fff;color:#4c1d95;font-weight:700;">
+            <option value="hi">हिन्दी</option><option value="en">English</option><option value="both">दोनों / Both</option>
+          </select>
+        </label>
         <button class="btn-chip" onclick="exportData()">💾 Backup</button>
         <label class="btn-chip" style="cursor:pointer;">
           📂 Restore
@@ -1401,20 +1405,86 @@
     function toggleMilestone(id) { state.milestones[id] = !state.milestones[id]; saveState(); }
     function toggleKit(id) { state.kit[id] = !state.kit[id]; saveState(); }
 
-    function toggleLang() {
-      state.lang = state.lang === 'hi' ? 'en' : 'hi';
-      if (state.lang === 'en') {
-        document.getElementById('heroTitle').textContent = 'Heartiest Welcome to Little Angel Dhanushree! 🌸';
-        document.getElementById('heroDesc').textContent = 'Joined by Manushree & Shree, your family and Wonder World are now complete. V7.0 includes a Custom Daily Care Routine Planner, Live Stopwatch, Growth Chart, SOS Card, Cry Helper, and Sensory Lab.';
-      } else {
-        document.getElementById('heroTitle').textContent = 'नन्ही परी धनुश्री (Dhanushree) का हार्दिक स्वागत है! 🌸';
-        document.getElementById('heroDesc').textContent = 'मनुश्री और श्री के साथ आज धनुश्री के जुड़ने से परिवार और Wonder World दोनों संपूर्ण हो गए हैं। V6.0 में Custom Daily Routine Planner (सुबह-दोपहर-रात की दिनचर्या), Live Feed/Sleep Timer, Pediatrician SOS, Cry Soother Helper और Sensory Lab शामिल हैं।';
-      }
+    const LANGUAGE_TEXT = {
+      nav: [
+        ['🏠 परिवार व डैशबोर्ड','🏠 Overview & Family'],
+        ['🗓️ दैनिक दिनचर्या','🗓️ Daily Routine Planner'],
+        ['⏱️ देखभाल टाइमर व ड्रॉप्स','⏱️ Care Timer & Drops'],
+        ['👁️ इंद्रिय व मस्तिष्क गतिविधियाँ','👁️ Sensory & Brain Lab'],
+        ['🎶 लोरी व नींद','🎶 Raga Dhanushree & Sleep'],
+        ['💉 टीकाकरण व विकास','💉 Vaccine & Milestones'],
+        ['🥣 माँ का आहार व 6 माह+ भोजन','🥣 Maa Diet & 6m+ Food'],
+        ['📖 यादों की डायरी','📖 Memory Diary'],
+        ['🚨 डॉक्टर, रोना सहायता व किट','🚨 Doctor, Cry Helper & Kit']
+      ],
+      headings: [
+        ['🗓️ धनुश्री की दैनिक देखभाल योजना (Daily Routine)','🗓️ Dhanushree Daily Care Routine Planner (दैनिक दिनचर्या)'],
+        ['⏱️ दूध / नींद का टाइमर','⏱️ Live Feed / Sleep Stopwatch'],
+        ['⚡ एक टैप में देखभाल व विटामिन ड्रॉप्स','⚡ Quick 1-Tap Care & Vitamin Drops'],
+        ['👁️ दृश्य गतिविधियाँ (नवजात मस्तिष्क विकास)','👁️ High-Contrast Visual Stimulation (नवजात मस्तिष्क विकास)'],
+        ['🗣️ उम्र के अनुसार शुरुआती सीखने की गतिविधियाँ (0–12 माह)','🗣️ Age-Wise Early Learning Activities (0–12 Months)'],
+        ['🎶 धनुश्री की मधुर धुनें व नींद','🎶 Raga Dhanushree & Soothing Sleep Sounds (मधुर लोरी व शांत धुन)'],
+        ['💉 भारत का टीकाकरण कार्यक्रम','💉 भारत का सरकारी टीकाकरण कार्यक्रम (UIP/NIS)'],
+        ['🌟 विकास के पड़ाव (0–12 माह)','🌟 0–12 Months Developmental Milestones'],
+        ['🤱 माँ का पौष्टिक आहार','🤱 प्रसूता माँ का पौष्टिक आहार (Postpartum Maa Diet)'],
+        ['🥣 6 महीने बाद ठोस आहार','🥣 6 महीने बाद ठोस आहार (6–12 Months Weaning Guide)'],
+        ['📖 धनुश्री की यादें व पहली उपलब्धियाँ','📖 Dhanushree\'s Sweet Memories & Firsts (यादगार पल)'],
+        ['🏥 बाल रोग विशेषज्ञ व आपातकालीन संपर्क','🏥 Pediatrician & Emergency Contact Card'],
+        ['😢 धनुश्री क्यों रो रही है?','😢 Why is Dhanushree Crying? (तुरंत समाधान)'],
+        ['🧳 नवजात शिशु की ज़रूरी वस्तुओं की सूची','🧳 Newborn Baby Essentials & Hospital Kit Checklist'],
+        ['🩺 नवजात शिशु की ज़रूरी देखभाल','🩺 Essential Newborn Care']
+      ],
+      buttons: [
+        ['➕ दिनचर्या जोड़ें','➕ Add Routine'],['🔔 रिमाइंडर चालू करें','🔔 Enable Routine Reminders'],
+        ['⬅️ पिछला कार्ड','⬅️ Previous Card'],['अगला कार्ड ➡️','Next Card ➡️'],
+        ['✨ याद सहेजें','✨ Save Memory'],['💾 SOS जानकारी सहेजें','💾 Save SOS Info'],
+        ['🖨️ प्रिंट / PDF सहेजें','🖨️ Print / Save PDF'],['बंद करें','Close']
+      ],
+      placeholders: [
+        ['routineTime','समय (जैसे 08:00 AM)','Time (e.g. 08:00 AM)'],
+        ['routineTask','देखभाल का कार्य लिखें','Care Task (e.g. Sun Bath & Oil Massage)'],
+        ['customNote','विशेष नोट / डॉक्टर की दवा की मात्रा...','Custom note / Doctor medicine dose...'],
+        ['memTitle','याद का शीर्षक (जैसे पहली मुस्कान)','Milestone Title (e.g. First smile)'],
+        ['memDesc','परिवार की विशेष बात या शुभकामना...','Special note or blessing from family...'],
+        ['docName','डॉक्टर का नाम','Doctor Name (e.g. Dr. Sharma)'],
+        ['docPhone','डॉक्टर / अस्पताल का फोन','Doctor / Hospital Phone'],
+        ['bloodGroup','बच्चे का ब्लड ग्रुप','Baby Blood Group (e.g. O+ / B+)']
+      ]
+    };
+    function languageLabel(hi, en) {
+      if (state.lang === 'en') return en;
+      if (state.lang === 'both') return hi + ' / ' + en;
+      return hi;
+    }
+    function setLanguage(mode) {
+      state.lang = ['hi','en','both'].includes(mode) ? mode : 'hi';
+      applyLanguage();
       saveState();
     }
+    function toggleLang() { setLanguage(state.lang === 'hi' ? 'en' : state.lang === 'en' ? 'both' : 'hi'); }
+    function applyLanguage() {
+      const nav = document.querySelectorAll('.nav-tabs .tab-btn');
+      LANGUAGE_TEXT.nav.forEach((pair,i) => { if (nav[i]) nav[i].textContent = languageLabel(pair[0],pair[1]); });
+      const headings = document.querySelectorAll('h2.sec-title');
+      const headingPairs = LANGUAGE_TEXT.headings;
+      const headingMap = new Map(headingPairs.map(p => [p[1],p[0]]));
+      headings.forEach(el => { const original = el.dataset.langOriginal || el.textContent.trim(); if (!el.dataset.langOriginal) el.dataset.langOriginal = original; const hi = headingMap.get(original); if (hi) el.textContent = languageLabel(hi,original); });
+      const buttons = document.querySelectorAll('button.action-btn, .report-actions button');
+      const buttonMap = new Map(LANGUAGE_TEXT.buttons.map(p => [p[1],p[0]]));
+      buttons.forEach(el => { const original = el.dataset.langOriginal || el.textContent.trim(); if (!el.dataset.langOriginal) el.dataset.langOriginal = original; const hi=buttonMap.get(original); if (hi) el.textContent=languageLabel(hi,original); });
+      LANGUAGE_TEXT.placeholders.forEach(([id,hi,en]) => { const el=document.getElementById(id); if(el) el.placeholder=languageLabel(hi,en); });
+      const title = document.getElementById('heroTitle');
+      const desc = document.getElementById('heroDesc');
+      if (title) title.textContent = languageLabel('नन्ही परी धनुश्री (Dhanushree) का हार्दिक स्वागत है! 🌸','Heartiest Welcome to Little Angel Dhanushree! 🌸');
+      if (desc) desc.textContent = languageLabel('मनुश्री और श्री के साथ आज धनुश्री के जुड़ने से परिवार और Wonder World दोनों संपूर्ण हो गए हैं। इस हब में दैनिक दिनचर्या, देखभाल टाइमर, विकास रिकॉर्ड, SOS और शुरुआती गतिविधियाँ शामिल हैं।','Joined by Manushree & Shree, your family and Wonder World are now complete. This hub includes daily routines, care timers, growth records, SOS information and early activities.','');
+      const selector=document.getElementById('languageSelect');
+      if(selector) selector.value=state.lang;
+      document.documentElement.lang=state.lang==='en'?'en':'hi';
+    }
+
 
     function exportData() {
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 8, exportedAt: new Date().toISOString(), data: state };
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 9, exportedAt: new Date().toISOString(), data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -1474,6 +1544,7 @@
       document.getElementById('statVaccines').textContent = `${vDone} / ${VACCINES.length}`;
       document.getElementById('statMemories').textContent = state.memories.length;
       renderGrowthHistory();
+      applyLanguage();
       const reminderStatus = document.getElementById('reminderStatus');
       if (reminderStatus) reminderStatus.textContent = state.remindersEnabled ? 'Reminders enabled (page must stay open)' : 'Reminders are off';
       document.getElementById('growthSummary').textContent = `Latest Record: Weight ${state.weight} • Length ${state.height} • Head ${state.head || '34 cm'}`;

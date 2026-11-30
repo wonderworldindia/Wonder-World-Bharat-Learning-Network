@@ -2072,15 +2072,15 @@
         reader.onload=()=>{
           const source=new Image();
           source.onload=()=>{
-            const max=1600, scale=Math.min(1,max/Math.max(source.width,source.height));
+            const max=1200, scale=Math.min(1,max/Math.max(source.width,source.height));
             const canvas=document.createElement('canvas');
             canvas.width=Math.round(source.width*scale); canvas.height=Math.round(source.height*scale);
             canvas.getContext('2d').drawImage(source,0,0,canvas.width,canvas.height);
-            const data=canvas.toDataURL('image/jpeg',.82);
+            const data=canvas.toDataURL('image/jpeg',.72);
             welcomePhotos.push({name:file.name,data});
             added++; pending--;
             if(pending===0) {
-              try { localStorage.setItem(WELCOME_PHOTO_KEY,JSON.stringify(welcomePhotos.slice(-12))); welcomePhotos=welcomePhotos.slice(-12); welcomePhotoIndex=welcomePhotos.length-1; updateWelcomePhotoView(); showToast('फोटो सेव हो गई'); }
+              try { localStorage.setItem(WELCOME_PHOTO_KEY,JSON.stringify(welcomePhotos.slice(-8))); welcomePhotos=welcomePhotos.slice(-8); welcomePhotoIndex=welcomePhotos.length-1; updateWelcomePhotoView(); showToast('फोटो सेव हो गई'); }
               catch(e) { showToast('Storage full: कुछ फोटो हटाकर फिर कोशिश करें'); }
             }
           };

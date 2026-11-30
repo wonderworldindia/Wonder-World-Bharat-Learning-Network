@@ -102,7 +102,7 @@ jobs:
               await page.locator('.tab-btn').nth(7).click();
               await page.locator('#memTitle').fill('Chromium audit memory');
               await page.locator('#memDesc').fill('Functional test record');
-              await page.getByRole('button', {name:/Save Memory/}).click();
+              await page.locator('#view-memories button[onclick="addMemory()"]:visible').click();
               check('Memory create', await page.locator('#memoryList').innerText().then(t => t.includes('Chromium audit memory')));
               await page.locator('#memoryList .del-btn').first().click();
               check('Memory delete', !(await page.locator('#memoryList').innerText()).includes('Chromium audit memory'));

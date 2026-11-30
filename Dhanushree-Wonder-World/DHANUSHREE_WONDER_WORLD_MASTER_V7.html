@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#ff7eb6" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V9.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V10.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -467,6 +467,15 @@
       body { background: #fff; color: #000; }
     }
   
+    .growth-chart-panel { margin-top:14px; padding:12px; border:1px solid #e9d5ff; border-radius:16px; background:rgba(250,245,255,.72); }
+    .growth-chart-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; color:var(--purple-deep); }
+    .growth-chart-head select { flex:0 1 190px; min-width:150px; }
+    #growthChart { width:100%; min-height:210px; overflow:hidden; margin-top:8px; }
+    #growthChart svg { width:100%; height:auto; display:block; }
+    .who-links { margin-top:12px; padding:12px; border-radius:14px; background:#f8fafc; border:1px solid #e2e8f0; display:grid; gap:7px; font-size:.82rem; }
+    .who-links a { color:#6d28d9; font-weight:700; text-decoration:underline; }
+    body.night-mode .growth-chart-panel, body.night-mode .who-links { background:#27272a; border-color:#3f3f46; }
+    @media print { .growth-chart-panel,.who-links { break-inside:avoid; } }
     .report-overlay { display:none; position:fixed; inset:0; z-index:120; overflow:auto; background:rgba(15,23,42,.72); padding:16px; }
     .report-overlay.open { display:block; }
     .report-sheet { max-width:900px; min-height:70vh; margin:0 auto; background:#fff; color:#172033; border-radius:18px; padding:22px; }
@@ -700,9 +709,25 @@
             Latest Record: Birth Day — Ready to update!
           </div>
           <div id="growthHistory" style="margin-top:12px;"></div>
-          <p style="font-size:0.78rem; color:var(--muted); margin-top:6px;">
-            ℹ️ WHO Reference (Girls): Birth ~2.8–3.4 kg | 3 Months ~5.2–6.2 kg | 6 Months ~6.8–7.8 kg | 12 Months ~8.5–9.6 kg
-          </p>
+          <div class="growth-chart-panel">
+            <div class="growth-chart-head">
+              <strong id="growthChartTitle">📈 Growth trend / विकास ग्राफ</strong>
+              <select id="growthMetric" onchange="renderGrowthChart()" aria-label="Growth metric">
+                <option value="weight">Weight (kg)</option>
+                <option value="length">Length (cm)</option>
+                <option value="head">Head circumference (cm)</option>
+              </select>
+            </div>
+            <div id="growthChart" role="img" aria-label="Recorded growth measurements over time"></div>
+            <p class="muted-note" id="growthChartNote">यह ग्राफ केवल आपके सेव किए गए माप दिखाता है; यह WHO percentile या diagnosis नहीं है।</p>
+          </div>
+          <div class="who-links">
+            <strong>WHO Child Growth Standards — Girls (official references)</strong>
+            <a href="https://www.who.int/tools/child-growth-standards/standards/weight-for-age" target="_blank" rel="noopener noreferrer">Weight-for-age charts</a>
+            <a href="https://www.who.int/tools/child-growth-standards/standards/length-height-for-age" target="_blank" rel="noopener noreferrer">Length-for-age charts</a>
+            <a href="https://www.who.int/tools/child-growth-standards/standards/head-circumference-for-age" target="_blank" rel="noopener noreferrer">Head circumference-for-age charts</a>
+            <p class="muted-note">WHO charts को सही उम्र, लिंग और सटीक माप के साथ healthcare professional द्वारा interpret करना चाहिए। यह ऐप अभी percentile/z-score calculate नहीं करता।</p>
+          </div>
         </div>
       </div>
 
@@ -1215,6 +1240,56 @@
       el.innerHTML = '<strong style="font-size:0.86rem;">📈 Growth history / विकास रिकॉर्ड</strong>' + (rows.length ? rows.map(g => `<div class="log-item"><span><strong>${escapeHTML(new Date(g.date).toLocaleDateString('en-IN'))}</strong> — ${g.weight ? '⚖️ '+escapeHTML(g.weight) : ''} ${g.length ? '📏 '+escapeHTML(g.length) : ''} ${g.head ? '🧠 '+escapeHTML(g.head) : ''}</span></div>`).join('') : '<p style="font-size:0.8rem;color:var(--muted);">No snapshots yet. Save a measurement to start the history.</p>');
     }
 
+    function growthValue(raw, metric) {
+      const match = String(raw || '').replace(/,/g,'.').match(/-?\\d+(?:\\.\\d+)?/);
+      if (!match) return null;
+      let value = Number(match[0]);
+      const unit = String(raw).toLowerCase();
+      if (metric === 'weight' && /\\bg\\b|gram/.test(unit) && !/kg/.test(unit)) value /= 1000;
+      return Number.isFinite(value) && value > 0 ? value : null;
+    }
+    function growthAgeMonths(dateValue) {
+      const dob = new Date((state.dob || '2026-11-30') + 'T12:00:00');
+      const date = new Date(dateValue);
+      if (Number.isNaN(dob.getTime()) || Number.isNaN(date.getTime()) || date < dob) return null;
+      let months = (date.getFullYear()-dob.getFullYear())*12 + date.getMonth()-dob.getMonth();
+      if (date.getDate() < dob.getDate()) months -= 1;
+      return Math.max(0, months);
+    }
+    function renderGrowthChart() {
+      const host = document.getElementById('growthChart');
+      const select = document.getElementById('growthMetric');
+      if (!host || !select) return;
+      const metric = select.value || 'weight';
+      const config = {
+        weight:{key:'weight',label:'Weight',unit:'kg',hi:'वजन',en:'Weight'},
+        length:{key:'length',label:'Length',unit:'cm',hi:'लंबाई',en:'Length'},
+        head:{key:'head',label:'Head circumference',unit:'cm',hi:'सिर की परिधि',en:'Head circumference'}
+      }[metric];
+      const points = (state.growthHistory || []).map(g => ({age:growthAgeMonths(g.date), value:growthValue(g[config.key],metric), date:g.date})).filter(p => p.age !== null && p.age <= 24 && p.value !== null).sort((a,b)=>a.age-b.age);
+      const title = document.getElementById('growthChartTitle');
+      if(title) title.textContent = languageLabel('📈 '+config.hi+' का रिकॉर्डेड ग्राफ','📈 Recorded '+config.en+' trend');
+      const note = document.getElementById('growthChartNote');
+      if(note) note.textContent = languageLabel('यह ग्राफ केवल सेव किए गए माप दिखाता है; यह WHO percentile या diagnosis नहीं है।','This graph plots saved measurements only; it is not a WHO percentile chart or diagnosis.');
+      if (!points.length) {
+        host.innerHTML = '<p class="muted-note">'+escapeHTML(languageLabel('इस माप का कोई रिकॉर्ड नहीं है। ऊपर माप भरकर Update Growth दबाएं।','No saved measurements for this metric yet. Enter a measurement above and select Update Growth.'))+'</p>';
+        return;
+      }
+      const values=points.map(p=>p.value), min=Math.min(...values), max=Math.max(...values);
+      const pad=Math.max((max-min)*.25, max*.06, metric==='weight'?.15:.5);
+      const yMin=Math.max(0,min-pad), yMax=max+pad;
+      const W=720,H=250,L=62,R=18,T=18,B=48, plotW=W-L-R, plotH=H-T-B;
+      const x=v=>L+(v/24)*plotW, y=v=>T+(1-(v-yMin)/(yMax-yMin||1))*plotH;
+      let svg='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+escapeHTML(config.label+' trend')+'">';
+      for(let i=0;i<=4;i++){const val=yMin+(yMax-yMin)*i/4, yy=y(val);svg+='<line x1="'+L+'" y1="'+yy+'" x2="'+(W-R)+'" y2="'+yy+'" stroke="#d8cbe8" stroke-dasharray="4 4"/><text x="'+(L-9)+'" y="'+(yy+4)+'" text-anchor="end" font-size="12" fill="#6b6480">'+val.toFixed(1)+'</text>';}
+      [0,3,6,9,12,15,18,21,24].forEach(m=>{const xx=x(m);svg+='<line x1="'+xx+'" y1="'+T+'" x2="'+xx+'" y2="'+(H-B)+'" stroke="#eee7f5"/><text x="'+xx+'" y="'+(H-20)+'" text-anchor="middle" font-size="12" fill="#6b6480">'+m+'</text>';});
+      svg+='<text x="'+(L+plotW/2)+'" y="'+(H-3)+'" text-anchor="middle" font-size="12" fill="#6b6480">Age (months)</text>';
+      if(points.length>1){svg+='<polyline fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="'+points.map(p=>x(p.age)+','+y(p.value)).join(' ')+'"/>';}
+      points.forEach(p=>{svg+='<circle cx="'+x(p.age)+'" cy="'+y(p.value)+'" r="5" fill="#d63384" stroke="#fff" stroke-width="2"><title>'+new Date(p.date).toLocaleDateString('en-IN')+': '+p.value+' '+config.unit+'</title></circle>';});
+      svg+='</svg>';
+      host.innerHTML=svg+'<div class="muted-note">'+points.length+' '+escapeHTML(languageLabel('रिकॉर्डेड माप','saved measurements'))+' • '+escapeHTML(config.unit)+'</div>';
+    }
+
     function parseRoutineTime(value) {
       const s = String(value || '').trim().toUpperCase();
       let m = s.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
@@ -1484,7 +1559,7 @@
 
 
     function exportData() {
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 9, exportedAt: new Date().toISOString(), data: state };
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 10, exportedAt: new Date().toISOString(), data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -1544,6 +1619,7 @@
       document.getElementById('statVaccines').textContent = `${vDone} / ${VACCINES.length}`;
       document.getElementById('statMemories').textContent = state.memories.length;
       renderGrowthHistory();
+      renderGrowthChart();
       applyLanguage();
       const reminderStatus = document.getElementById('reminderStatus');
       if (reminderStatus) reminderStatus.textContent = state.remindersEnabled ? 'Reminders enabled (page must stay open)' : 'Reminders are off';

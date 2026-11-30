@@ -504,12 +504,30 @@
     .muted-note { color:var(--muted); font-size:.82rem; margin:0 0 12px; }
     .legacy-care-reference { border-style:dashed; }
     @media print { .legacy-care-reference { break-inside:avoid; } }
+  
+    /* Welcome photo gate */
+    body.welcome-locked { overflow:hidden; padding-bottom:0; }
+    #welcomeGate { position:fixed; inset:0; z-index:9999; display:flex; align-items:center; justify-content:center; padding:18px; background:#ffe4ef; }
+    #welcomeGate .welcome-photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
+    #welcomeGate::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(90,0,45,.08),rgba(65,0,35,.38)); pointer-events:none; }
+    #welcomeGate .welcome-action { position:relative; z-index:1; align-self:flex-end; margin-bottom:max(18px,env(safe-area-inset-bottom)); width:min(92vw,420px); padding:17px 22px; border:2px solid rgba(255,255,255,.9); border-radius:999px; background:linear-gradient(135deg,#e60063,#8b145d); color:#fff; font-size:1.15rem; font-weight:900; box-shadow:0 12px 35px rgba(85,0,45,.38); cursor:pointer; }
+    #welcomeGate .welcome-hint { position:absolute; z-index:1; top:18px; left:50%; transform:translateX(-50%); width:max-content; max-width:92%; padding:9px 16px; border-radius:999px; background:rgba(255,255,255,.88); color:#831843; font-weight:800; text-align:center; }
+    #welcomeGate[hidden] { display:none !important; }
+    @media (max-width:480px) { #welcomeGate { padding:10px; } #welcomeGate .welcome-action { font-size:1rem; } }
+
   </style>
 <!-- Chromium functional audit run trigger -->
 
 
 </head>
-<body>
+<body class="welcome-locked">
+
+  <div id="welcomeGate" role="button" tabindex="0" aria-label="Welcome. Tap to open Home Page" onclick="openWelcomeHome()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWelcomeHome();}">
+    <img class="welcome-photo" src="./assets/dhanushree-welcome.png" alt="नन्ही परी के आगमन पर स्वागत चित्र" onerror="this.style.display='none';document.getElementById('welcomeGate').style.background='radial-gradient(circle at 50% 35%,#fff7fb 0%,#ffc4dc 48%,#d63384 100%)';" />
+    <div class="welcome-hint">🌸 नन्ही परी का स्वागत 🌸</div>
+    <button class="welcome-action" type="button" onclick="event.stopPropagation();openWelcomeHome()">🏡 HOME PAGE खोलें • Tap to Enter</button>
+  </div>
+
 
   <!-- Ecosystem Bar -->
   <div class="eco-bar">
@@ -2011,6 +2029,17 @@
     createAutoBackup(false);
     setInterval(()=>createAutoBackup(false),5*60*1000);
     setInterval(checkRoutineReminders, 15000);
-  </script>
+  
+    function openWelcomeHome() {
+      const gate = document.getElementById('welcomeGate');
+      if (!gate) return;
+      gate.hidden = true;
+      document.body.classList.remove('welcome-locked');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      const homeTab = document.querySelector('.tab-btn');
+      if (typeof switchTab === 'function') switchTab('home', homeTab);
+    }
+
+</script>
 </body>
 </html>

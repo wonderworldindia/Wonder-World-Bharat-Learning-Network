@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#ff7eb6" />
-  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Dhanushree%20Wonder%20World%22%2C%22short_name%22%3A%22Dhanushree%22%2C%22start_url%22%3A%22.%2FDHANUSHREE_WONDER_WORLD_MASTER_V7.html%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23fff5fa%22%2C%22theme_color%22%3A%22%23ff7eb6%22%2C%22description%22%3A%22Family%20care%2C%20growth%20and%20memory%20hub%22%7D" />
+  <!-- PWA manifest/service worker require separate same-origin files; this single-file build uses browser Add to Home Screen instead. -->
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V12.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V13.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -536,7 +536,7 @@
           <select id="profileSelect" onchange="switchProfile(this.value)" aria-label="Select child profile" style="max-width:145px;padding:5px;border-radius:8px;border:1px solid #d8b4fe;background:#fff;color:#4c1d95;font-weight:700;"></select>
         </label>
         <button class="btn-chip primary" onclick="addChildProfile()">➕ Add Child</button>
-        <button class="btn-chip" id="installAppBtn" onclick="installApp()" style="display:none;">📲 Install App</button>
+        <button class="btn-chip" id="installAppBtn" onclick="installApp()">📲 Add to Home Screen</button>
         <button class="btn-chip" onclick="restoreAutoBackup()">♻️ Auto Backup</button>
         <span class="eco-pill" id="connectionStatus" role="status">● Checking connection</span>
         <button class="btn-chip sos" onclick="switchTab('sos', document.querySelectorAll('.tab-btn')[8])">🚨 Doctor & SOS</button>
@@ -1100,19 +1100,27 @@
       localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
       renderAll(); showToast('Switched to '+p.name+' profile');
     }
+    function isValidISODate(value){
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(String(value||'')))return false;
+      const [y,m,d]=value.split('-').map(Number);
+      const date=new Date(y,m-1,d);
+      return date.getFullYear()===y && date.getMonth()===m-1 && date.getDate()===d;
+    }
     function addChildProfile(){
       if(profileRegistry.profiles.length>=10){showToast('Maximum 10 child profiles allowed.');return;}
       const name=prompt('Enter child name / बच्चे का नाम:'); if(name===null)return;
       const clean=name.trim(); if(!clean){showToast('Please enter a child name.');return;}
       const dob=prompt('Date of birth (YYYY-MM-DD):',new Date().toISOString().slice(0,10)); if(dob===null)return;
-      if(!/^\d{4}-\d{2}-\d{2}$/.test(dob) || Number.isNaN(new Date(dob+'T12:00:00').getTime())){showToast('Enter date as YYYY-MM-DD.');return;}
+      if(!isValidISODate(dob) || new Date(dob+'T12:00:00')>new Date()){showToast('Enter a valid birth date (YYYY-MM-DD), not a future date.');return;}
       const g=prompt('Gender: female or male (for profile details):','female'); if(g===null)return;
       const gender=String(g).toLowerCase().startsWith('m')?'male':'female';
-      persistActiveProfile();
-      const id='child_'+Date.now().toString(36), fresh=createEmptyChildState(clean,dob,gender);
-      profileRegistry.profiles.push({id,name:clean,dob,gender,data:fresh}); profileRegistry.activeId=id; state=fresh;
-      localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
-      renderAll(); showToast(clean+' profile created. Add records separately.');
+      try {
+        persistActiveProfile();
+        const id='child_'+Date.now().toString(36), fresh=createEmptyChildState(clean,dob,gender);
+        profileRegistry.profiles.push({id,name:clean,dob,gender,data:fresh}); profileRegistry.activeId=id; state=fresh;
+        localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+        createAutoBackup(false); renderAll(); showToast(clean+' profile created. Add records separately.');
+      } catch(err){console.error(err);showToast('Could not create profile. Storage may be full.');}
     }
 
     const VACCINES = [
@@ -1177,18 +1185,25 @@
       } catch(e) { console.warn('Automatic backup could not be saved:',e); if(showMessage)showToast('Auto backup storage is full. Download a manual backup.'); }
     }
     function restoreAutoBackup() {
-      let list=[]; try{list=JSON.parse(localStorage.getItem(AUTO_BACKUP_KEY)||'[]');}catch(e){}
+      let list=[];try{list=JSON.parse(localStorage.getItem(AUTO_BACKUP_KEY)||'[]');}catch(e){}
       if(!Array.isArray(list)||!list.length){showToast('No automatic backup found on this device.');return;}
       const choices=list.map((x,i)=>(i+1)+'. '+new Date(x.savedAt).toLocaleString('en-IN')).join('\n');
       const choice=prompt('Choose backup number to restore (1 = latest):\n'+choices,'1');
       if(choice===null)return;
-      const idx=Number(choice)-1, snap=list[idx];
-      if(!snap || !snap.profiles || !Array.isArray(snap.profiles.profiles)){showToast('Selected backup is invalid.');return;}
+      if(!/^\d+$/.test(choice)){showToast('Enter a valid backup number.');return;}
+      const snap=list[Number(choice)-1];
+      if(!snap || !snap.profiles || !Array.isArray(snap.profiles.profiles) || !snap.profiles.profiles.length){showToast('Selected backup is invalid.');return;}
       if(!confirm('Restore this backup? Current app data will be replaced. Download a manual backup first if needed.'))return;
-      profileRegistry=cloneData(snap.profiles); profileRegistry.activeId=snap.activeProfileId || profileRegistry.activeId;
-      state=cloneData(snap.data || (profileRegistry.profiles.find(p=>p.id===profileRegistry.activeId)||{}).data || {});
-      localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
-      renderAll(); showToast('Automatic backup restored. ✅');
+      try{
+        const profiles=snap.profiles.profiles.filter(p=>p && typeof p.id==='string' && p.data && typeof p.data==='object');
+        if(!profiles.length)throw new Error('No valid profiles');
+        profileRegistry={profiles,activeId:snap.activeProfileId || snap.profiles.activeId || profiles[0].id};
+        if(!profiles.some(p=>p.id===profileRegistry.activeId))profileRegistry.activeId=profiles[0].id;
+        const active=profiles.find(p=>p.id===profileRegistry.activeId);
+        state=cloneData(snap.data || active.data);
+        localStorage.setItem(STORE_KEY,JSON.stringify(state));localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+        renderAll();showToast('Automatic backup restored. ✅');
+      }catch(err){console.error(err);showToast('Could not restore this backup.');}
     }
     let deferredInstallPrompt=null;
     window.addEventListener('beforeinstallprompt',event=>{
@@ -1201,11 +1216,10 @@
     });
     async function installApp(){
       if(deferredInstallPrompt){
-        deferredInstallPrompt.prompt();
-        await deferredInstallPrompt.userChoice;
+        try{deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;}catch(e){console.warn(e);}
         deferredInstallPrompt=null;
-      } else {
-        showToast('Browser menu ⋮ खोलें और Add to Home screen / Install app चुनें।');
+      }else{
+        alert('Chrome में ⋮ मेनू खोलें → Add to Home screen चुनें। यह अभी browser shortcut होगा; पूर्ण offline PWA के लिए अलग Service Worker और manifest files आवश्यक हैं।');
       }
     }
     function updateConnectionStatus(){
@@ -1231,20 +1245,23 @@
     }
 
     function switchTab(id, btn) {
-      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById('view-' + id).classList.add('active');
-      if (btn) btn.classList.add('active');
+      const target=document.getElementById('view-'+id);
+      if(!target){console.warn('Unknown tab:',id);return;}
+      document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      target.classList.add('active');
+      if(btn)btn.classList.add('active');
     }
 
     function addRoutineSlot() {
-      const time = document.getElementById('routineTime').value.trim() || 'Flexible';
-      const task = document.getElementById('routineTask').value.trim();
-      if (!task) return;
-      state.routines = state.routines || [];
-      state.routines.push({ id: 'r_' + Date.now(), time, task, done: false });
-      document.getElementById('routineTime').value = '';
-      document.getElementById('routineTask').value = '';
+      const time=document.getElementById('routineTime').value.trim() || 'Flexible';
+      const task=document.getElementById('routineTask').value.trim();
+      if(!task){showToast('Please enter a routine task.');return;}
+      if(time!=='Flexible' && parseRoutineTime(time)===null){showToast('Use a valid time such as 08:30 AM or 20:30.');return;}
+      state.routines=Array.isArray(state.routines)?state.routines:[];
+      state.routines.push({id:'r_'+Date.now(),time,task,done:false});
+      document.getElementById('routineTime').value='';
+      document.getElementById('routineTask').value='';
       saveState();
       showToast('Daily routine step added! 🗓️');
     }
@@ -1260,12 +1277,9 @@
     }
 
     function saveDoctorInfo() {
-      const n = document.getElementById('docName').value.trim();
-      const p = document.getElementById('docPhone').value.trim();
-      const b = document.getElementById('bloodGroup').value.trim();
-      if (n) state.docName = n;
-      if (p) state.docPhone = p;
-      if (b) state.bloodGroup = b;
+      state.docName=document.getElementById('docName').value.trim();
+      state.docPhone=document.getElementById('docPhone').value.trim();
+      state.bloodGroup=document.getElementById('bloodGroup').value.trim();
       saveState();
       showToast('Emergency SOS details saved! 🚨');
     }
@@ -1335,9 +1349,10 @@
     }
 
     function clearLogs() {
-      state.logs = [];
+      if(!confirm('Clear all care logs for the selected child? This cannot be undone unless you restore a backup.'))return;
+      state.logs=[];
       saveState();
-      showToast('Logs cleared');
+      showToast('Selected child care logs cleared');
     }
 
     function saveGrowth() {
@@ -1413,11 +1428,16 @@
     }
 
     function parseRoutineTime(value) {
-      const s = String(value || '').trim().toUpperCase();
-      let m = s.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
-      if (m) { let hh = Number(m[1]) % 12; if (m[3] === 'PM') hh += 12; return hh * 60 + Number(m[2]); }
-      m = s.match(/^(\d{1,2}):(\d{2})$/);
-      if (m && Number(m[1]) < 24 && Number(m[2]) < 60) return Number(m[1]) * 60 + Number(m[2]);
+      const s=String(value||'').trim().toUpperCase();
+      let m=s.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+      if(m){
+        const rawHour=Number(m[1]), minute=Number(m[2]);
+        if(rawHour<1||rawHour>12||minute>59)return null;
+        const hour=(rawHour%12)+(m[3]==='PM'?12:0);
+        return hour*60+minute;
+      }
+      m=s.match(/^(\d{1,2}):(\d{2})$/);
+      if(m && Number(m[1])<24 && Number(m[2])<60)return Number(m[1])*60+Number(m[2]);
       return null;
     }
 
@@ -1434,28 +1454,29 @@
     }
 
     function checkRoutineReminders() {
-      if (!state.remindersEnabled || !Array.isArray(state.routines)) return;
-      const now = new Date();
-      const minute = now.getHours() * 60 + now.getMinutes();
-      const stamp = now.toISOString().slice(0, 10) + '-' + String(minute);
-      state.reminderFired = state.reminderFired || {};
-      state.routines.forEach(r => {
-        const target = parseRoutineTime(r.time);
-        if (target === null || target !== minute || r.done) return;
-        const key = String(r.id) + ':' + stamp;
-        if (state.reminderFired[key]) return;
-        state.reminderFired[key] = true;
-        try { new Notification('Dhanushree Routine Reminder', { body: String(r.task || 'Your saved routine'), tag: key }); }
-        catch (e) { showToast('Reminder: ' + String(r.task || 'Routine task')); }
+      if(!state.remindersEnabled || !Array.isArray(state.routines))return;
+      const now=new Date(), minute=now.getHours()*60+now.getMinutes();
+      const stamp=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0')+'-'+minute;
+      state.reminderFired=state.reminderFired || {};
+      let changed=false;
+      state.routines.forEach(r=>{
+        const target=parseRoutineTime(r.time);
+        if(target===null || target!==minute || r.done)return;
+        const key=String(r.id)+':'+stamp;
+        if(state.reminderFired[key])return;
+        state.reminderFired[key]=true; changed=true;
+        try{new Notification((state.babyName||'Baby')+' Routine Reminder',{body:String(r.task||'Your saved routine'),tag:key});}
+        catch(e){showToast('Reminder: '+String(r.task||'Routine task'));}
       });
-      const keys = Object.keys(state.reminderFired);
-      if (keys.length > 300) state.reminderFired = Object.fromEntries(keys.slice(-150).map(k => [k, true]));
-      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { console.warn('Reminder state could not be saved', e); }
+      const keys=Object.keys(state.reminderFired);
+      if(keys.length>300)state.reminderFired=Object.fromEntries(keys.slice(-150).map(k=>[k,true]));
+      if(changed){try{localStorage.setItem(STORE_KEY,JSON.stringify(state));persistActiveProfile();}catch(e){console.warn('Reminder state could not be saved',e);}}
     }
 
     function openCareReport() {
       const modal = document.getElementById('careReportModal');
-      const month = new Date().toISOString().slice(0, 7);
+      const current=new Date();
+      const month=current.getFullYear()+'-'+String(current.getMonth()+1).padStart(2,'0');
       const selected = prompt('Report month (YYYY-MM)', month);
       if (selected === null) return;
       if (!/^\\d{4}-(0[1-9]|1[0-2])$/.test(selected)) { showToast('Please enter month as YYYY-MM'); return; }
@@ -1528,43 +1549,46 @@
     function nextSensory() { sensoryIdx = (sensoryIdx + 1) % SENSORY_CARDS.length; renderSensory(); }
     function prevSensory() { sensoryIdx = (sensoryIdx - 1 + SENSORY_CARDS.length) % SENSORY_CARDS.length; renderSensory(); }
     function speakSensory() {
-      if ('speechSynthesis' in window) {
-        const u = new SpeechSynthesisUtterance('Hello little Dhanushree! Look at this pretty shape. We love you so much!');
-        u.rate = 0.85; u.pitch = 1.15;
-        speechSynthesis.speak(u);
-      }
+      if(!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance==='undefined'){showToast('Speech is not supported in this browser.');return;}
+      speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance('Hello little '+(state.babyName||'baby')+'! Look at this pretty shape. We love you so much!');
+      u.rate=0.85;u.pitch=1.15;u.lang=state.lang==='en'?'en-IN':'hi-IN';
+      speechSynthesis.speak(u);
     }
 
     function speakBlessing() {
-      if ('speechSynthesis' in window) {
-        speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance('नन्ही परी धनुश्री का वंडर वर्ल्ड में स्वागत है। मनुश्री और श्री के साथ हमेशा खुश रहो।');
-        u.lang = 'hi-IN'; u.rate = 0.9;
-        speechSynthesis.speak(u);
-      }
-      showToast('Blessings spoken for Baby Dhanushree! 💖');
+      if(!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance==='undefined'){showToast('Speech is not supported in this browser.');return;}
+      speechSynthesis.cancel();
+      const name=state.babyName||'baby';
+      const text=state.lang==='en'?'Welcome to Wonder World, '+name+'. Wishing you love, health and happiness.':'नन्हे '+name+' का वंडर वर्ल्ड में स्वागत है। हमेशा खुश और स्वस्थ रहो।';
+      const u=new SpeechSynthesisUtterance(text);u.lang=state.lang==='en'?'en-IN':'hi-IN';u.rate=0.9;speechSynthesis.speak(u);
+      showToast('Blessings spoken for '+name+'! 💖');
     }
 
-    let audioCtx = null, oscTimer = null;
-    function stopAudio() {
-      if (oscTimer) { clearInterval(oscTimer); oscTimer = null; }
-      if (audioCtx) { audioCtx.close(); audioCtx = null; }
-      showToast('Sound stopped');
+    let audioCtx=null, oscTimer=null, audioTimeouts=[];
+    function stopAudio(silent) {
+      if(oscTimer){clearInterval(oscTimer);oscTimer=null;}
+      audioTimeouts.forEach(clearTimeout);audioTimeouts=[];
+      if(audioCtx){const old=audioCtx;audioCtx=null;try{old.close();}catch(e){}}
+      if(!silent)showToast('Sound stopped');
     }
-    function playTone(freq, dur = 0.6, vol = 0.08) {
-      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = 'sine';
-      osc.frequency.value = freq;
-      gain.gain.setValueAtTime(vol, audioCtx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
-      osc.connect(gain); gain.connect(audioCtx.destination);
-      osc.start(); osc.stop(audioCtx.currentTime + dur);
+    function playTone(freq,dur=0.6,vol=0.08) {
+      const Ctx=window.AudioContext||window.webkitAudioContext;
+      if(!Ctx){showToast('Audio is not supported in this browser.');return;}
+      if(!audioCtx || audioCtx.state==='closed')audioCtx=new Ctx();
+      if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{});
+      const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+      osc.type='sine';osc.frequency.value=freq;
+      gain.gain.setValueAtTime(Math.max(0.001,vol),audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+Math.max(0.05,dur));
+      osc.connect(gain);gain.connect(audioCtx.destination);
+      osc.start();osc.stop(audioCtx.currentTime+Math.max(0.05,dur));
     }
     function playLullaby(mode) {
-      stopAudio();
-      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      stopAudio(true);
+      const Ctx=window.AudioContext||window.webkitAudioContext;
+      if(!Ctx){showToast('Audio is not supported in this browser.');return;}
+      audioCtx=new Ctx();
       if (mode === 'twinkle') {
         const notes = [261.6, 261.6, 392.0, 392.0, 440.0, 440.0, 392.0, 349.2, 349.2, 329.6, 329.6, 293.7, 293.7, 261.6];
         let i = 0;
@@ -1590,7 +1614,7 @@
       } else if (mode === 'heartbeat') {
         const beat = () => {
           playTone(65, 0.14, 0.16);
-          setTimeout(() => playTone(55, 0.16, 0.12), 200);
+          audioTimeouts.push(setTimeout(() => { if(audioCtx)playTone(55, 0.16, 0.12); }, 200));
         };
         beat();
         oscTimer = setInterval(beat, 950);
@@ -1683,12 +1707,14 @@
 
     function exportData() {
       persistActiveProfile();
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 12, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 13, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
-      a.href = URL.createObjectURL(blob);
-      a.download = 'Dhanushree_WonderWorld_Master_Backup.json';
+      const objectUrl=URL.createObjectURL(blob);
+      a.href=objectUrl;
+      a.download='Dhanushree_WonderWorld_Master_Backup.json';
       a.click();
+      setTimeout(()=>URL.revokeObjectURL(objectUrl),1500);
       showToast('Backup JSON downloaded! 💾');
     }
 
@@ -1701,19 +1727,31 @@
           const parsed = JSON.parse(ev.target.result);
           const incoming = parsed && parsed.data && parsed.app === 'Dhanushree Wonder World' ? parsed.data : parsed;
           if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) throw new Error('Backup structure is invalid');
-          if(parsed && parsed.profiles && Array.isArray(parsed.profiles.profiles)) {
-            profileRegistry=parsed.profiles;
-            profileRegistry.activeId=parsed.activeProfileId || parsed.profiles.activeId || profileRegistry.profiles[0].id;
-            const ap=profileRegistry.profiles.find(p=>p.id===profileRegistry.activeId);
-            state=ap && ap.data ? cloneData(ap.data) : {...state,...incoming};
+          if(parsed && parsed.profiles && Array.isArray(parsed.profiles.profiles) && parsed.profiles.profiles.length) {
+            const imported=parsed.profiles.profiles.filter(p=>p && typeof p.id==='string' && typeof p.name==='string' && p.data && typeof p.data==='object');
+            if(!imported.length)throw new Error('No valid child profiles in backup');
+            profileRegistry={profiles:imported,activeId:parsed.activeProfileId || parsed.profiles.activeId || imported[0].id};
+            if(!imported.some(p=>p.id===profileRegistry.activeId))profileRegistry.activeId=imported[0].id;
+            const ap=imported.find(p=>p.id===profileRegistry.activeId);
+            state={...state,...cloneData(ap.data)};
             localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
-          } else { state={...state,...incoming}; } 
-          state.babyName=state.babyName || 'Dhanushree'; state.gender=state.gender || 'female';
+          } else {
+            state={...state,...incoming};
+            state.babyName=state.babyName || 'Dhanushree';state.gender=state.gender || 'female';
+            const id=profileRegistry.activeId || 'child_dhanushree';
+            profileRegistry={activeId:id,profiles:[{id,name:state.babyName,dob:state.dob,gender:state.gender,data:cloneData(state)}]};
+          }
           state.logs = Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [];
           state.memories = Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [];
           state.routines = Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : [];
           state.vaccines = state.vaccines || {}; state.milestones = state.milestones || {}; state.kit = state.kit || {};
+          state.vaccines=state.vaccines && typeof state.vaccines==='object'?state.vaccines:{};
+          state.milestones=state.milestones && typeof state.milestones==='object'?state.milestones:{};
+          state.kit=state.kit && typeof state.kit==='object'?state.kit:{};
+          state.growthHistory=Array.isArray(state.growthHistory)?state.growthHistory:[];
+          state.reminderFired=state.reminderFired && typeof state.reminderFired==='object'?state.reminderFired:{};
           saveState();
+          e.target.value='';
           showToast('Backup restored successfully! ✅');
         } catch (err) {
           showToast('Invalid JSON file');
@@ -1723,16 +1761,25 @@
     }
 
     function renderAll() {
+      state.babyName=state.babyName || 'Dhanushree';
+      state.dob=state.dob || '';
+      state.weight=state.weight ?? '';state.height=state.height ?? '';state.head=state.head ?? '';
+      state.logs=Array.isArray(state.logs)?state.logs:[];
+      state.memories=Array.isArray(state.memories)?state.memories:[];
+      state.routines=Array.isArray(state.routines)?state.routines:[];
+      state.vaccines=state.vaccines && typeof state.vaccines==='object'?state.vaccines:{};
+      state.milestones=state.milestones && typeof state.milestones==='object'?state.milestones:{};
+      state.kit=state.kit && typeof state.kit==='object'?state.kit:{};
       renderProfileSelector();
       document.body.classList.toggle('night-mode', !!state.night);
       const formValues = { babyWeight: state.weight, babyHeight: state.height, babyHead: state.head, docName: state.docName, docPhone: state.docPhone, bloodGroup: state.bloodGroup };
       Object.entries(formValues).forEach(([id, value]) => { const el = document.getElementById(id); if (el && value != null && document.activeElement !== el) el.value = value; });
       document.getElementById('nightBtn').textContent = state.night ? '☀️ Day Mode' : '🌙 Night Mode';
 
-      const dob = new Date(state.dob);
-      const now = new Date();
-      const diffDays = Math.max(1, Math.floor((now - dob) / (1000 * 60 * 60 * 24)) + 1);
-      document.getElementById('ageDisplay').textContent = `Age: Day ${diffDays} (Newborn)`;
+      const dob=state.dob && isValidISODate(state.dob)?new Date(state.dob+'T12:00:00'):null;
+      const now=new Date();
+      const diffDays=dob?Math.floor((now-dob)/86400000)+1:null;
+      document.getElementById('ageDisplay').textContent=diffDays!==null && diffDays>0?'Age: Day '+diffDays:'Set a valid birth date';
 
       const feeds = state.logs.filter(l => String(l.type || '').toLowerCase().includes('feed') || String(l.type || '').includes('Bottle')).length;
       const diapers = state.logs.filter(l => String(l.type || '').includes('Diaper')).length;
@@ -1755,15 +1802,11 @@
       applyLanguage();
       const reminderStatus = document.getElementById('reminderStatus');
       if (reminderStatus) reminderStatus.textContent = state.remindersEnabled ? 'Reminders enabled (page must stay open)' : 'Reminders are off';
-      document.getElementById('growthSummary').textContent = `Latest Record: Weight ${state.weight} • Length ${state.height} • Head ${state.head || '34 cm'}`;
-
-      if (state.docName || state.docPhone || state.bloodGroup) {
-        document.getElementById('sosCardDisplay').innerHTML = `
-          👨‍⚕️ <strong>Pediatrician:</strong> ${escapeHTML(state.docName || 'Not set')} &nbsp;|&nbsp;
-          📞 <strong>Phone:</strong> ${escapeHTML(state.docPhone || 'Not set')} &nbsp;|&nbsp;
-          🩸 <strong>Blood Group:</strong> ${escapeHTML(state.bloodGroup || 'TBD')} &nbsp;|&nbsp;
-          🚑 <strong>Ambulance:</strong> 108 / 112`;
-      }
+      document.getElementById('growthSummary').textContent='Latest Record: Weight '+(state.weight||'Not entered')+' • Length '+(state.height||'Not entered')+' • Head '+(state.head||'Not entered');
+      const sosDisplay=document.getElementById('sosCardDisplay');
+      sosDisplay.innerHTML=(state.docName||state.docPhone||state.bloodGroup)
+        ? '👨‍⚕️ <strong>Pediatrician:</strong> '+escapeHTML(state.docName||'Not set')+' &nbsp;|&nbsp; 📞 <strong>Phone:</strong> '+escapeHTML(state.docPhone||'Not set')+' &nbsp;|&nbsp; 🩸 <strong>Blood Group:</strong> '+escapeHTML(state.bloodGroup||'Not entered')+' &nbsp;|&nbsp; 🚑 <strong>Ambulance:</strong> 108 / 112'
+        : 'No emergency contact details saved for this child.';
 
       // Routine List
       const rList = document.getElementById('routineList');

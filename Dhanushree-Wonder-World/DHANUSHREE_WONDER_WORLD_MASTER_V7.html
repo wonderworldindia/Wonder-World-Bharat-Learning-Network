@@ -2040,7 +2040,6 @@
         </div>`).join('');
     }
 
-    loadWelcomePhotos();
     renderSensory();
     renderAll();
     updateConnectionStatus();
@@ -2115,6 +2114,8 @@
       };
       photo.src=item.data;
     }
+
+    loadWelcomePhotos();
 
     function openWelcomeHome() {
       const gate = document.getElementById('welcomeGate');

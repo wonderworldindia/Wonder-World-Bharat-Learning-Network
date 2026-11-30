@@ -132,7 +132,7 @@ jobs:
               check('Monthly report opens', await page.locator('#careReportModal').evaluate(e => e.classList.contains('open')));
               await page.locator('#careReportModal button[onclick="closeCareReport()"]:visible').click();
               check('Monthly report closes', !(await page.locator('#careReportModal').evaluate(e => e.classList.contains('open'))));
-              const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', {name:/Backup/}).click()]);
+              const [download] = await Promise.all([page.waitForEvent('download'), page.locator('button[onclick="exportData()"]:visible').click()]);
               check('Backup JSON download', (await download.suggestedFilename()).endsWith('.json'));
               await page.locator('#nightBtn').click();
               check('Night mode toggle', await page.locator('body').evaluate(e => e.classList.contains('night-mode')));

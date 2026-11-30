@@ -40,6 +40,11 @@ jobs:
             try {
               await page.goto('file://' + html, { waitUntil: 'load' });
               await page.waitForSelector('.tab-btn');
+              check('Welcome photo gate renders', await page.locator('#welcomeGate').isVisible());
+              await page.evaluate(() => openWelcomeHome());
+              check('Welcome photo gate opens the Home Page', await page.locator('#welcomeGate').isHidden() && !document.body.classList.contains('welcome-locked'));
+              check('Wallpaper manager controls render', await page.locator('#welcomePhotoFiles').count()===1 && await page.locator('#wallpaperFormat option').count()===3);
+              check('Wallpaper manager actions are callable', await page.evaluate(() => typeof addWelcomePhotos==='function' && typeof showNextWelcomePhoto==='function' && typeof downloadWelcomeWallpaper==='function'));
               check('App loads in Chromium', await page.title().then(t => t.includes('MASTER V14.0'), t => false), await page.title());
               check('All 9 navigation tabs present', await page.locator('.tab-btn').count() === 9);
               const tabNames = ['home','routine','tracker','sensory','lullaby','vaccine','nutrition','memories','sos'];
@@ -104,7 +109,7 @@ jobs:
               await page.locator('#developmentArea').selectOption({label:'Social & Emotional'});
               await page.locator('#developmentNote').fill('Audit note survives checklist update');
               await devFirst.check();
-              check('Development progress updates and preserves draft note', await page.locator('#developmentTracker').innerText().then(t => t.includes('1 / 20') && t.includes('Audit note survives checklist update')));
+              check('Development progress updates and preserves draft note', await page.locator('#developmentTracker').innerText().then(t => t.includes('1 / 20')) && await page.locator('#developmentNote').inputValue() === 'Audit note survives checklist update');
               await page.locator('#developmentTracker button[onclick="addDevelopmentNote()"]').click();
               check('Development observation diary saves note', await page.locator('#developmentTracker').innerText().then(t => t.includes('Audit note survives checklist update')));
               await page.locator('#developmentTracker .log-item .del-btn').first().click();

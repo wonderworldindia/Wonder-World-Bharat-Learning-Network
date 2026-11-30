@@ -4,8 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#ff7eb6" />
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Dhanushree%20Wonder%20World%22%2C%22short_name%22%3A%22Dhanushree%22%2C%22start_url%22%3A%22.%2FDHANUSHREE_WONDER_WORLD_MASTER_V7.html%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23fff5fa%22%2C%22theme_color%22%3A%22%23ff7eb6%22%2C%22description%22%3A%22Family%20care%2C%20growth%20and%20memory%20hub%22%7D" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V11.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V12.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -532,6 +536,9 @@
           <select id="profileSelect" onchange="switchProfile(this.value)" aria-label="Select child profile" style="max-width:145px;padding:5px;border-radius:8px;border:1px solid #d8b4fe;background:#fff;color:#4c1d95;font-weight:700;"></select>
         </label>
         <button class="btn-chip primary" onclick="addChildProfile()">➕ Add Child</button>
+        <button class="btn-chip" id="installAppBtn" onclick="installApp()" style="display:none;">📲 Install App</button>
+        <button class="btn-chip" onclick="restoreAutoBackup()">♻️ Auto Backup</button>
+        <span class="eco-pill" id="connectionStatus" role="status">● Checking connection</span>
         <button class="btn-chip sos" onclick="switchTab('sos', document.querySelectorAll('.tab-btn')[8])">🚨 Doctor & SOS</button>
         <button class="btn-chip" onclick="toggleNightMode()" id="nightBtn">🌙 Night Mode</button>
         <label class="btn-chip" style="display:flex;align-items:center;gap:6px;">🌐 Language
@@ -979,6 +986,7 @@
   <script>
     const STORE_KEY = 'dhanushree_wonder_world_master';
     const PROFILE_STORE_KEY = 'dhanushree_wonder_world_profiles_v1';
+    const AUTO_BACKUP_KEY = 'dhanushree_wonder_world_autobackups_v1';
     const LEGACY_STORE_KEYS = [
       'dhanushree_wonder_world_v6', 'dhanushree_wonder_world_v5',
       'dhanushree_wonder_world_v4', 'dhanushree_wonder_world_v2',
@@ -1150,9 +1158,63 @@
     }
     function safeToken(value) { return String(value ?? '').replace(/[^a-zA-Z0-9_-]/g, ''); }
     function saveState() {
-      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); persistActiveProfile(); renderAll(); }
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); persistActiveProfile(); createAutoBackup(false); renderAll(); }
       catch (err) { console.error('Could not save app data:', err); showToast('Storage unavailable/full. Please export a backup.'); }
     }
+
+    function createAutoBackup(showMessage) {
+      try {
+        persistActiveProfile();
+        const snapshot={savedAt:new Date().toISOString(),activeProfileId:profileRegistry.activeId,profiles:cloneData(profileRegistry),data:cloneData(state)};
+        let list=[]; try{list=JSON.parse(localStorage.getItem(AUTO_BACKUP_KEY)||'[]');}catch(e){}
+        if(!Array.isArray(list))list=[];
+        const latest=list[0];
+        if(!latest || Date.now()-new Date(latest.savedAt).getTime()>60000) list.unshift(snapshot);
+        else list[0]=snapshot;
+        list=list.slice(0,5);
+        localStorage.setItem(AUTO_BACKUP_KEY,JSON.stringify(list));
+        if(showMessage)showToast('Automatic backup saved on this device. 💾');
+      } catch(e) { console.warn('Automatic backup could not be saved:',e); if(showMessage)showToast('Auto backup storage is full. Download a manual backup.'); }
+    }
+    function restoreAutoBackup() {
+      let list=[]; try{list=JSON.parse(localStorage.getItem(AUTO_BACKUP_KEY)||'[]');}catch(e){}
+      if(!Array.isArray(list)||!list.length){showToast('No automatic backup found on this device.');return;}
+      const choices=list.map((x,i)=>(i+1)+'. '+new Date(x.savedAt).toLocaleString('en-IN')).join('\n');
+      const choice=prompt('Choose backup number to restore (1 = latest):\n'+choices,'1');
+      if(choice===null)return;
+      const idx=Number(choice)-1, snap=list[idx];
+      if(!snap || !snap.profiles || !Array.isArray(snap.profiles.profiles)){showToast('Selected backup is invalid.');return;}
+      if(!confirm('Restore this backup? Current app data will be replaced. Download a manual backup first if needed.'))return;
+      profileRegistry=cloneData(snap.profiles); profileRegistry.activeId=snap.activeProfileId || profileRegistry.activeId;
+      state=cloneData(snap.data || (profileRegistry.profiles.find(p=>p.id===profileRegistry.activeId)||{}).data || {});
+      localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+      renderAll(); showToast('Automatic backup restored. ✅');
+    }
+    let deferredInstallPrompt=null;
+    window.addEventListener('beforeinstallprompt',event=>{
+      event.preventDefault(); deferredInstallPrompt=event;
+      const b=document.getElementById('installAppBtn'); if(b)b.style.display='inline-flex';
+    });
+    window.addEventListener('appinstalled',()=>{
+      deferredInstallPrompt=null; const b=document.getElementById('installAppBtn'); if(b)b.style.display='none';
+      showToast('App installed successfully. 🎉');
+    });
+    async function installApp(){
+      if(deferredInstallPrompt){
+        deferredInstallPrompt.prompt();
+        await deferredInstallPrompt.userChoice;
+        deferredInstallPrompt=null;
+      } else {
+        showToast('Browser menu ⋮ खोलें और Add to Home screen / Install app चुनें।');
+      }
+    }
+    function updateConnectionStatus(){
+      const el=document.getElementById('connectionStatus'); if(!el)return;
+      el.textContent=navigator.onLine?'● Online':'● Offline';
+      el.style.color=navigator.onLine?'#047857':'#b45309';
+    }
+    window.addEventListener('online',updateConnectionStatus);
+    window.addEventListener('offline',updateConnectionStatus);
 
     function showToast(msg) {
       const t = document.getElementById('toast');
@@ -1621,7 +1683,7 @@
 
     function exportData() {
       persistActiveProfile();
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 11, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 12, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -1780,6 +1842,9 @@
 
     renderSensory();
     renderAll();
+    updateConnectionStatus();
+    createAutoBackup(false);
+    setInterval(()=>createAutoBackup(false),5*60*1000);
     setInterval(checkRoutineReminders, 15000);
   </script>
 </body>

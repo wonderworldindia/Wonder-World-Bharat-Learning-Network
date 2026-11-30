@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#ff7eb6" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V10.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V11.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -528,6 +528,10 @@
         </div>
       </div>
       <div class="controls">
+        <label class="btn-chip" style="display:flex;align-items:center;gap:6px;">👶 Child
+          <select id="profileSelect" onchange="switchProfile(this.value)" aria-label="Select child profile" style="max-width:145px;padding:5px;border-radius:8px;border:1px solid #d8b4fe;background:#fff;color:#4c1d95;font-weight:700;"></select>
+        </label>
+        <button class="btn-chip primary" onclick="addChildProfile()">➕ Add Child</button>
         <button class="btn-chip sos" onclick="switchTab('sos', document.querySelectorAll('.tab-btn')[8])">🚨 Doctor & SOS</button>
         <button class="btn-chip" onclick="toggleNightMode()" id="nightBtn">🌙 Night Mode</button>
         <label class="btn-chip" style="display:flex;align-items:center;gap:6px;">🌐 Language
@@ -974,6 +978,7 @@
 
   <script>
     const STORE_KEY = 'dhanushree_wonder_world_master';
+    const PROFILE_STORE_KEY = 'dhanushree_wonder_world_profiles_v1';
     const LEGACY_STORE_KEYS = [
       'dhanushree_wonder_world_v6', 'dhanushree_wonder_world_v5',
       'dhanushree_wonder_world_v4', 'dhanushree_wonder_world_v2',
@@ -1047,6 +1052,61 @@
       remindersEnabled: !!state.remindersEnabled, reminderFired: state.reminderFired && typeof state.reminderFired === 'object' ? state.reminderFired : {}
     };
 
+    function cloneData(value) { return JSON.parse(JSON.stringify(value)); }
+    function loadProfileRegistry() {
+      try { const raw=localStorage.getItem(PROFILE_STORE_KEY); if(!raw)return null; const p=JSON.parse(raw); return p && Array.isArray(p.profiles) ? p : null; }
+      catch(e){ console.warn('Profile registry could not be read:',e); return null; }
+    }
+    let profileRegistry=loadProfileRegistry();
+    if(!profileRegistry || !profileRegistry.profiles.length){
+      const firstId='child_dhanushree';
+      state.babyName=state.babyName || 'Dhanushree'; state.gender=state.gender || 'female';
+      profileRegistry={activeId:firstId,profiles:[{id:firstId,name:state.babyName,dob:state.dob,gender:state.gender,data:cloneData(state)}]};
+    } else {
+      const active=profileRegistry.profiles.find(p=>p.id===profileRegistry.activeId) || profileRegistry.profiles[0];
+      profileRegistry.activeId=active.id;
+      if(active.data && typeof active.data==='object') state={...state,...cloneData(active.data)};
+      state.babyName=active.name || state.babyName || 'Baby'; state.dob=active.dob || state.dob; state.gender=active.gender || state.gender || 'female';
+    }
+    function persistActiveProfile(){
+      let p=profileRegistry.profiles.find(x=>x.id===profileRegistry.activeId);
+      if(!p){p={id:profileRegistry.activeId};profileRegistry.profiles.push(p);}
+      p.name=state.babyName || p.name || 'Baby'; p.dob=state.dob || p.dob; p.gender=state.gender || p.gender || 'female'; p.data=cloneData(state);
+      localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+    }
+    function createEmptyChildState(name,dob,gender){
+      return {lang:state.lang || 'hi',night:!!state.night,babyName:name,dob,gender,weight:'',height:'',head:'',docName:'',docPhone:'',bloodGroup:'',logs:[],vaccines:{},milestones:{},kit:{},memories:[],growthHistory:[],routines:[],remindersEnabled:false,reminderFired:{}};
+    }
+    function renderProfileSelector(){
+      const el=document.getElementById('profileSelect'); if(!el)return;
+      el.innerHTML=profileRegistry.profiles.map(p=>'<option value="'+escapeHTML(p.id)+'">'+escapeHTML(p.name)+'</option>').join('');
+      el.value=profileRegistry.activeId;
+      const add=document.querySelector('button[onclick="addChildProfile()"]'); if(add)add.disabled=profileRegistry.profiles.length>=10;
+    }
+    function switchProfile(id){
+      if(!id || id===profileRegistry.activeId)return;
+      persistActiveProfile();
+      const p=profileRegistry.profiles.find(x=>x.id===id); if(!p)return;
+      profileRegistry.activeId=id; state=cloneData(p.data || createEmptyChildState(p.name,p.dob,p.gender));
+      state.babyName=p.name; state.dob=p.dob; state.gender=p.gender || 'female';
+      localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+      renderAll(); showToast('Switched to '+p.name+' profile');
+    }
+    function addChildProfile(){
+      if(profileRegistry.profiles.length>=10){showToast('Maximum 10 child profiles allowed.');return;}
+      const name=prompt('Enter child name / बच्चे का नाम:'); if(name===null)return;
+      const clean=name.trim(); if(!clean){showToast('Please enter a child name.');return;}
+      const dob=prompt('Date of birth (YYYY-MM-DD):',new Date().toISOString().slice(0,10)); if(dob===null)return;
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(dob) || Number.isNaN(new Date(dob+'T12:00:00').getTime())){showToast('Enter date as YYYY-MM-DD.');return;}
+      const g=prompt('Gender: female or male (for profile details):','female'); if(g===null)return;
+      const gender=String(g).toLowerCase().startsWith('m')?'male':'female';
+      persistActiveProfile();
+      const id='child_'+Date.now().toString(36), fresh=createEmptyChildState(clean,dob,gender);
+      profileRegistry.profiles.push({id,name:clean,dob,gender,data:fresh}); profileRegistry.activeId=id; state=fresh;
+      localStorage.setItem(STORE_KEY,JSON.stringify(state)); localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+      renderAll(); showToast(clean+' profile created. Add records separately.');
+    }
+
     const VACCINES = [
       { id: 'v0', age: 'At Birth (जन्म पर)', name: 'BCG, OPV-0, Hepatitis-B birth dose' },
       { id: 'v1', age: '6 Weeks (6 सप्ताह)', name: 'OPV-1, Pentavalent-1, Rotavirus-1, fIPV-1, PCV-1' },
@@ -1090,7 +1150,7 @@
     }
     function safeToken(value) { return String(value ?? '').replace(/[^a-zA-Z0-9_-]/g, ''); }
     function saveState() {
-      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); renderAll(); }
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); persistActiveProfile(); renderAll(); }
       catch (err) { console.error('Could not save app data:', err); showToast('Storage unavailable/full. Please export a backup.'); }
     }
 
@@ -1358,7 +1418,7 @@
       const completedMilestones = Object.entries(state.milestones || {}).filter(([,v]) => !!v).map(([k]) => k);
       document.getElementById('careReportContent').innerHTML =
         '<div class="report-heading"><h1>🌸 Dhanushree Wonder World</h1><h2>Monthly Baby Care Report</h2><p>' + escapeHTML(monthName) + '</p><p>Generated: ' + escapeHTML(new Date().toLocaleString('en-IN')) + '</p></div>' +
-        '<div class="report-grid"><div class="report-stat"><strong>Baby</strong><br>Dhanushree</div><div class="report-stat"><strong>Date of Birth</strong><br>' + escapeHTML(state.dob || 'Not set') + '</div><div class="report-stat"><strong>Pediatrician</strong><br>' + escapeHTML(state.docName || 'Not entered') + '</div><div class="report-stat"><strong>Contact</strong><br>' + escapeHTML(state.docPhone || 'Not entered') + '</div></div>' +
+        '<div class="report-grid"><div class="report-stat"><strong>Baby</strong><br>'+escapeHTML(state.babyName || 'Dhanushree')+'</div><div class="report-stat"><strong>Date of Birth</strong><br>' + escapeHTML(state.dob || 'Not set') + '</div><div class="report-stat"><strong>Pediatrician</strong><br>' + escapeHTML(state.docName || 'Not entered') + '</div><div class="report-stat"><strong>Contact</strong><br>' + escapeHTML(state.docPhone || 'Not entered') + '</div></div>' +
         '<div class="report-section"><h3>Growth Snapshot</h3><p>Latest saved values: Weight ' + escapeHTML(state.weight || '—') + ' • Length ' + escapeHTML(state.height || '—') + ' • Head circumference ' + escapeHTML(state.head || '—') + '</p><table class="report-table"><thead><tr><th>Date</th><th>Weight</th><th>Length</th><th>Head</th></tr></thead><tbody>' + growthRows + '</tbody></table><p><small>Measurements are records only, not a diagnosis or growth assessment. Discuss interpretation with the child’s pediatrician.</small></p></div>' +
         '<div class="report-section"><h3>Care Log (' + monthLogs.length + ' entries)</h3><table class="report-table"><thead><tr><th>Date</th><th>Time</th><th>Type</th><th>Note</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
         '<div class="report-section"><h3>Routine Checklist</h3><p>' + ((state.routines || []).map(r => (r.done ? '☑ ' : '☐ ') + escapeHTML(r.time || '') + ' — ' + escapeHTML(r.task || '')).join('<br>') || 'No routine tasks saved.') + '</p></div>' +
@@ -1550,7 +1610,8 @@
       LANGUAGE_TEXT.placeholders.forEach(([id,hi,en]) => { const el=document.getElementById(id); if(el) el.placeholder=languageLabel(hi,en); });
       const title = document.getElementById('heroTitle');
       const desc = document.getElementById('heroDesc');
-      if (title) title.textContent = languageLabel('नन्ही परी धनुश्री (Dhanushree) का हार्दिक स्वागत है! 🌸','Heartiest Welcome to Little Angel Dhanushree! 🌸');
+      const babyName=state.babyName || 'Dhanushree';
+      if (title) title.textContent = languageLabel('नन्ही परी '+babyName+' का हार्दिक स्वागत है! 🌸','Heartiest Welcome to '+babyName+'! 🌸');
       if (desc) desc.textContent = languageLabel('मनुश्री और श्री के साथ आज धनुश्री के जुड़ने से परिवार और Wonder World दोनों संपूर्ण हो गए हैं। इस हब में दैनिक दिनचर्या, देखभाल टाइमर, विकास रिकॉर्ड, SOS और शुरुआती गतिविधियाँ शामिल हैं।','Joined by Manushree & Shree, your family and Wonder World are now complete. This hub includes daily routines, care timers, growth records, SOS information and early activities.','');
       const selector=document.getElementById('languageSelect');
       if(selector) selector.value=state.lang;
@@ -1559,7 +1620,8 @@
 
 
     function exportData() {
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 10, exportedAt: new Date().toISOString(), data: state };
+      persistActiveProfile();
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 11, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -1577,7 +1639,14 @@
           const parsed = JSON.parse(ev.target.result);
           const incoming = parsed && parsed.data && parsed.app === 'Dhanushree Wonder World' ? parsed.data : parsed;
           if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) throw new Error('Backup structure is invalid');
-          state = { ...state, ...incoming };
+          if(parsed && parsed.profiles && Array.isArray(parsed.profiles.profiles)) {
+            profileRegistry=parsed.profiles;
+            profileRegistry.activeId=parsed.activeProfileId || parsed.profiles.activeId || profileRegistry.profiles[0].id;
+            const ap=profileRegistry.profiles.find(p=>p.id===profileRegistry.activeId);
+            state=ap && ap.data ? cloneData(ap.data) : {...state,...incoming};
+            localStorage.setItem(PROFILE_STORE_KEY,JSON.stringify(profileRegistry));
+          } else { state={...state,...incoming}; } 
+          state.babyName=state.babyName || 'Dhanushree'; state.gender=state.gender || 'female';
           state.logs = Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [];
           state.memories = Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [];
           state.routines = Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : [];
@@ -1592,6 +1661,7 @@
     }
 
     function renderAll() {
+      renderProfileSelector();
       document.body.classList.toggle('night-mode', !!state.night);
       const formValues = { babyWeight: state.weight, babyHeight: state.height, babyHead: state.head, docName: state.docName, docPhone: state.docPhone, bloodGroup: state.bloodGroup };
       Object.entries(formValues).forEach(([id, value]) => { const el = document.getElementById(id); if (el && value != null && document.activeElement !== el) el.value = value; });

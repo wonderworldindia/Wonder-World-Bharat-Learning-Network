@@ -9,7 +9,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V13.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V14.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -733,7 +733,7 @@
             <p class="muted-note" id="growthChartNote">यह ग्राफ केवल आपके सेव किए गए माप दिखाता है; यह WHO percentile या diagnosis नहीं है।</p>
           </div>
           <div class="who-links">
-            <strong>WHO Child Growth Standards — Girls (official references)</strong>
+            <strong>WHO Child Growth Standards — Official References</strong>
             <a href="https://www.who.int/tools/child-growth-standards/standards/weight-for-age" target="_blank" rel="noopener noreferrer">Weight-for-age charts</a>
             <a href="https://www.who.int/tools/child-growth-standards/standards/length-height-for-age" target="_blank" rel="noopener noreferrer">Length-for-age charts</a>
             <a href="https://www.who.int/tools/child-growth-standards/standards/head-circumference-for-age" target="_blank" rel="noopener noreferrer">Head circumference-for-age charts</a>
@@ -1023,35 +1023,22 @@
     }
 
     let state = loadCompatibleState() || {
-      lang: 'hi',
-      night: false,
-      dob: '2026-11-30',
-      weight: '3.0 kg',
-      height: '49 cm',
-      head: '34 cm',
-      docName: '',
-      docPhone: '',
-      bloodGroup: '',
-      logs: [
-        { id: 1, type: '🎉 Birth & Welcome', note: 'Welcome to Manushree Wonder World!', time: '30 Nov 2026' }
-      ],
-      vaccines: {},
-      milestones: {},
-      kit: { k1: true, k2: true },
-      memories: [
-        { id: 101, title: '🌸 जन्म दिवस (Arrival Day)', desc: '30 नवंबर 2026 — नन्ही परी धनुश्री का परिवार और Wonder World में आगमन!', date: '30 Nov 2026' }
-      ],
-      routines: [        { id: 'r1', time: '07:00 AM', task: '🍼 Morning Feed, Diaper Check & Gentle Wake-up', done: false },
-        { id: 'r2', time: '09:00 AM', task: '💆‍♀️ Warm Oil Massage & Sponge Bath', done: false },
-        { id: 'r3', time: '11:30 AM', task: '👁️ High-Contrast Sensory Flashcards & Tummy Time', done: false },
-        { id: 'r4', time: '08:30 PM', task: '🎶 Raga Dhanushree Lullaby & Night Sleep Prep', done: false }
+      lang:'hi', night:false, babyName:'Dhanushree', gender:'female',
+      dob:'', weight:'', height:'', head:'',
+      docName:'', docPhone:'', bloodGroup:'',
+      logs:[], vaccines:{}, milestones:{}, kit:{}, memories:[], growthHistory:[],
+      routines:[
+        {id:'r1',time:'07:00 AM',task:'🍼 Feed & Diaper Check',done:false},
+        {id:'r2',time:'09:00 AM',task:'💆‍♀️ Gentle Care & Interaction',done:false},
+        {id:'r3',time:'11:30 AM',task:'👁️ Supervised Sensory Play',done:false},
+        {id:'r4',time:'08:30 PM',task:'🎶 Calm Lullaby & Sleep Routine',done:false}
       ]
     };
 
     // Normalize all historical versions into one consistent master model.
     state = {
-      lang: state.lang || 'hi', night: !!state.night, dob: state.dob || '2026-11-30',
-      weight: state.weight || '3.0 kg', height: state.height || '49 cm', head: state.head || '34 cm',
+      lang: state.lang || 'hi', night: !!state.night, dob: state.dob || '',
+      weight: state.weight ?? '', height: state.height ?? '', head: state.head ?? '',
       docName: state.docName || '', docPhone: state.docPhone || '', bloodGroup: state.bloodGroup || '',
       logs: Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [], vaccines: state.vaccines || {},
       milestones: state.milestones || {}, kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [],
@@ -1359,10 +1346,13 @@
       const w = document.getElementById('babyWeight').value.trim();
       const h = document.getElementById('babyHeight').value.trim();
       const hd = document.getElementById('babyHead').value.trim();
-      if (!w && !h && !hd) { showToast('Enter at least one growth measurement.'); return; }
-      if (w) state.weight = w;
-      if (h) state.height = h;
-      if (hd) state.head = hd;
+      if(!w && !h && !hd){showToast('Enter at least one growth measurement.');return;}
+      if(w && growthValue(w,'weight')===null){showToast('Enter a valid positive weight, e.g. 3.2 kg or 3200 g.');return;}
+      if(h && growthValue(h,'length')===null){showToast('Enter a valid positive length in cm.');return;}
+      if(hd && growthValue(hd,'head')===null){showToast('Enter a valid positive head circumference in cm.');return;}
+      if(w)state.weight=w;
+      if(h)state.height=h;
+      if(hd)state.head=hd;
       state.growthHistory = Array.isArray(state.growthHistory) ? state.growthHistory : [];
       state.growthHistory.unshift({ id: Date.now(), date: new Date().toISOString(), weight: w || state.weight || '', length: h || state.height || '', head: hd || state.head || '' });
       state.growthHistory = state.growthHistory.slice(0, 100);
@@ -1386,9 +1376,10 @@
       return Number.isFinite(value) && value > 0 ? value : null;
     }
     function growthAgeMonths(dateValue) {
-      const dob = new Date((state.dob || '2026-11-30') + 'T12:00:00');
-      const date = new Date(dateValue);
-      if (Number.isNaN(dob.getTime()) || Number.isNaN(date.getTime()) || date < dob) return null;
+      if(!state.dob || !isValidISODate(state.dob))return null;
+      const dob=new Date(state.dob+'T12:00:00');
+      const date=new Date(dateValue);
+      if(Number.isNaN(dob.getTime()) || Number.isNaN(date.getTime()) || date<dob)return null;
       let months = (date.getFullYear()-dob.getFullYear())*12 + date.getMonth()-dob.getMonth();
       if (date.getDate() < dob.getDate()) months -= 1;
       return Math.max(0, months);
@@ -1403,7 +1394,7 @@
         length:{key:'length',label:'Length',unit:'cm',hi:'लंबाई',en:'Length'},
         head:{key:'head',label:'Head circumference',unit:'cm',hi:'सिर की परिधि',en:'Head circumference'}
       }[metric];
-      const points = (state.growthHistory || []).map(g => ({age:growthAgeMonths(g.date), value:growthValue(g[config.key],metric), date:g.date})).filter(p => p.age !== null && p.age <= 24 && p.value !== null).sort((a,b)=>a.age-b.age);
+      const points = (state.growthHistory || []).map(g => ({age:growthAgeMonths(g.date), value:growthValue(g[config.key],metric), date:g.date})).filter(p => p.age !== null && p.age <= 60 && p.value !== null).sort((a,b)=>a.age-b.age);
       const title = document.getElementById('growthChartTitle');
       if(title) title.textContent = languageLabel('📈 '+config.hi+' का रिकॉर्डेड ग्राफ','📈 Recorded '+config.en+' trend');
       const note = document.getElementById('growthChartNote');
@@ -1416,10 +1407,10 @@
       const pad=Math.max((max-min)*.25, max*.06, metric==='weight'?.15:.5);
       const yMin=Math.max(0,min-pad), yMax=max+pad;
       const W=720,H=250,L=62,R=18,T=18,B=48, plotW=W-L-R, plotH=H-T-B;
-      const x=v=>L+(v/24)*plotW, y=v=>T+(1-(v-yMin)/(yMax-yMin||1))*plotH;
+      const x=v=>L+(v/60)*plotW, y=v=>T+(1-(v-yMin)/(yMax-yMin||1))*plotH;
       let svg='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+escapeHTML(config.label+' trend')+'">';
       for(let i=0;i<=4;i++){const val=yMin+(yMax-yMin)*i/4, yy=y(val);svg+='<line x1="'+L+'" y1="'+yy+'" x2="'+(W-R)+'" y2="'+yy+'" stroke="#d8cbe8" stroke-dasharray="4 4"/><text x="'+(L-9)+'" y="'+(yy+4)+'" text-anchor="end" font-size="12" fill="#6b6480">'+val.toFixed(1)+'</text>';}
-      [0,3,6,9,12,15,18,21,24].forEach(m=>{const xx=x(m);svg+='<line x1="'+xx+'" y1="'+T+'" x2="'+xx+'" y2="'+(H-B)+'" stroke="#eee7f5"/><text x="'+xx+'" y="'+(H-20)+'" text-anchor="middle" font-size="12" fill="#6b6480">'+m+'</text>';});
+      [0,6,12,18,24,30,36,42,48,54,60].forEach(m=>{const xx=x(m);svg+='<line x1="'+xx+'" y1="'+T+'" x2="'+xx+'" y2="'+(H-B)+'" stroke="#eee7f5"/><text x="'+xx+'" y="'+(H-20)+'" text-anchor="middle" font-size="12" fill="#6b6480">'+m+'</text>';});
       svg+='<text x="'+(L+plotW/2)+'" y="'+(H-3)+'" text-anchor="middle" font-size="12" fill="#6b6480">Age (months)</text>';
       if(points.length>1){svg+='<polyline fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="'+points.map(p=>x(p.age)+','+y(p.value)).join(' ')+'"/>';}
       points.forEach(p=>{svg+='<circle cx="'+x(p.age)+'" cy="'+y(p.value)+'" r="5" fill="#d63384" stroke="#fff" stroke-width="2"><title>'+new Date(p.date).toLocaleDateString('en-IN')+': '+p.value+' '+config.unit+'</title></circle>';});
@@ -1707,7 +1698,7 @@
 
     function exportData() {
       persistActiveProfile();
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 13, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 14, exportedAt: new Date().toISOString(), activeProfileId:profileRegistry.activeId, profiles:profileRegistry, data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       const objectUrl=URL.createObjectURL(blob);
@@ -1779,7 +1770,7 @@
       const dob=state.dob && isValidISODate(state.dob)?new Date(state.dob+'T12:00:00'):null;
       const now=new Date();
       const diffDays=dob?Math.floor((now-dob)/86400000)+1:null;
-      document.getElementById('ageDisplay').textContent=diffDays!==null && diffDays>0?'Age: Day '+diffDays:'Set a valid birth date';
+      document.getElementById('ageDisplay').textContent=diffDays!==null && diffDays>0?'Age: Day '+diffDays:(diffDays!==null?'Birth date is in the future':'Set birth date to calculate age');
 
       const feeds = state.logs.filter(l => String(l.type || '').toLowerCase().includes('feed') || String(l.type || '').includes('Bottle')).length;
       const diapers = state.logs.filter(l => String(l.type || '').includes('Diaper')).length;

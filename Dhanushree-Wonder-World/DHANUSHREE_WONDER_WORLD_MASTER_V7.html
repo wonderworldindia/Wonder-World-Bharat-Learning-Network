@@ -467,6 +467,27 @@
       body { background: #fff; color: #000; }
     }
   
+    .report-overlay { display:none; position:fixed; inset:0; z-index:120; overflow:auto; background:rgba(15,23,42,.72); padding:16px; }
+    .report-overlay.open { display:block; }
+    .report-sheet { max-width:900px; min-height:70vh; margin:0 auto; background:#fff; color:#172033; border-radius:18px; padding:22px; }
+    .report-actions { display:flex; gap:10px; justify-content:flex-end; margin-bottom:16px; }
+    .report-heading { text-align:center; border-bottom:2px solid #e9d5ff; padding-bottom:12px; margin-bottom:16px; }
+    .report-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:14px 0; }
+    .report-stat { border:1px solid #e5e7eb; border-radius:10px; padding:10px; }
+    .report-section { margin:18px 0; break-inside:avoid; }
+    .report-section h3 { color:#6d28d9; border-bottom:1px solid #e5e7eb; padding-bottom:6px; }
+    .report-table { width:100%; border-collapse:collapse; font-size:12px; }
+    .report-table th,.report-table td { border:1px solid #e5e7eb; padding:7px; text-align:left; vertical-align:top; }
+    .report-table th { background:#f5f3ff; }
+    @media print {
+      body.print-report * { visibility:hidden !important; }
+      body.print-report #careReportModal, body.print-report #careReportModal * { visibility:visible !important; }
+      body.print-report #careReportModal { display:block !important; position:absolute; inset:0; overflow:visible; padding:0; background:#fff; }
+      body.print-report .report-sheet { max-width:none; min-height:0; margin:0; padding:0; border-radius:0; }
+      body.print-report .report-actions { display:none !important; }
+      body.print-report .report-section,.report-stat { break-inside:avoid; }
+      @page { size:A4; margin:14mm; }
+    }
     .muted-note { color:var(--muted); font-size:.82rem; margin:0 0 12px; }
     .legacy-care-reference { border-style:dashed; }
     @media print { .legacy-care-reference { break-inside:avoid; } }
@@ -506,6 +527,7 @@
           📂 Restore
           <input type="file" accept=".json" onchange="importData(event)" style="display:none;" />
         </label>
+        <button class="btn-chip" onclick="openCareReport()">📄 Monthly Report</button>
         <button class="btn-chip" onclick="window.print()">🖨️ Print</button>
         <button class="btn-chip primary" onclick="speakBlessing()">🔊 Blessings</button>
       </div>
@@ -910,6 +932,15 @@
 
   </main>
 
+  <div id="careReportModal" class="report-overlay" aria-hidden="true">
+    <section class="report-sheet">
+      <div class="report-actions">
+        <button class="action-btn" onclick="printCareReport()">🖨️ Print / Save PDF</button>
+        <button class="action-btn red" onclick="closeCareReport()">Close</button>
+      </div>
+      <div id="careReportContent"></div>
+    </section>
+  </div>
   <div id="toast" class="toast">Saved!</div>
 
   <script>
@@ -1220,6 +1251,53 @@
       if (keys.length > 300) state.reminderFired = Object.fromEntries(keys.slice(-150).map(k => [k, true]));
       try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { console.warn('Reminder state could not be saved', e); }
     }
+
+    function openCareReport() {
+      const modal = document.getElementById('careReportModal');
+      const month = new Date().toISOString().slice(0, 7);
+      const selected = prompt('Report month (YYYY-MM)', month);
+      if (selected === null) return;
+      if (!/^\\d{4}-(0[1-9]|1[0-2])$/.test(selected)) { showToast('Please enter month as YYYY-MM'); return; }
+      const [year, mon] = selected.split('-').map(Number);
+      const monthName = new Date(year, mon - 1, 1).toLocaleDateString('en-IN', {month:'long',year:'numeric'});
+      const monthLogs = (state.logs || []).filter(l => {
+        const stamp = Number(l.id);
+        if (!Number.isFinite(stamp) || stamp < 1000000000000) return false;
+        const d = new Date(stamp);
+        return d.getFullYear() === year && d.getMonth() === mon - 1;
+      });
+      const monthGrowth = (state.growthHistory || []).filter(g => {
+        const d = new Date(g.date);
+        return !Number.isNaN(d.getTime()) && d.getFullYear() === year && d.getMonth() === mon - 1;
+      });
+      const rows = monthLogs.length ? monthLogs.map(l => {
+        const d = new Date(Number(l.id));
+        return '<tr><td>' + escapeHTML(d.toLocaleDateString('en-IN')) + '</td><td>' + escapeHTML(l.time || '') + '</td><td>' + escapeHTML(l.type || '') + '</td><td>' + escapeHTML(l.note || '') + '</td></tr>';
+      }).join('') : '<tr><td colspan="4">No dated care entries found for this month.</td></tr>';
+      const growthRows = monthGrowth.length ? monthGrowth.map(g => '<tr><td>' + escapeHTML(new Date(g.date).toLocaleDateString('en-IN')) + '</td><td>' + escapeHTML(g.weight || '—') + '</td><td>' + escapeHTML(g.length || '—') + '</td><td>' + escapeHTML(g.head || '—') + '</td></tr>').join('') : '<tr><td colspan="4">No growth snapshots saved for this month.</td></tr>';
+      const completedVaccines = Object.entries(state.vaccines || {}).filter(([,v]) => !!v).map(([k]) => k);
+      const completedMilestones = Object.entries(state.milestones || {}).filter(([,v]) => !!v).map(([k]) => k);
+      document.getElementById('careReportContent').innerHTML =
+        '<div class="report-heading"><h1>🌸 Dhanushree Wonder World</h1><h2>Monthly Baby Care Report</h2><p>' + escapeHTML(monthName) + '</p><p>Generated: ' + escapeHTML(new Date().toLocaleString('en-IN')) + '</p></div>' +
+        '<div class="report-grid"><div class="report-stat"><strong>Baby</strong><br>Dhanushree</div><div class="report-stat"><strong>Date of Birth</strong><br>' + escapeHTML(state.dob || 'Not set') + '</div><div class="report-stat"><strong>Pediatrician</strong><br>' + escapeHTML(state.docName || 'Not entered') + '</div><div class="report-stat"><strong>Contact</strong><br>' + escapeHTML(state.docPhone || 'Not entered') + '</div></div>' +
+        '<div class="report-section"><h3>Growth Snapshot</h3><p>Latest saved values: Weight ' + escapeHTML(state.weight || '—') + ' • Length ' + escapeHTML(state.height || '—') + ' • Head circumference ' + escapeHTML(state.head || '—') + '</p><table class="report-table"><thead><tr><th>Date</th><th>Weight</th><th>Length</th><th>Head</th></tr></thead><tbody>' + growthRows + '</tbody></table><p><small>Measurements are records only, not a diagnosis or growth assessment. Discuss interpretation with the child’s pediatrician.</small></p></div>' +
+        '<div class="report-section"><h3>Care Log (' + monthLogs.length + ' entries)</h3><table class="report-table"><thead><tr><th>Date</th><th>Time</th><th>Type</th><th>Note</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+        '<div class="report-section"><h3>Routine Checklist</h3><p>' + ((state.routines || []).map(r => (r.done ? '☑ ' : '☐ ') + escapeHTML(r.time || '') + ' — ' + escapeHTML(r.task || '')).join('<br>') || 'No routine tasks saved.') + '</p></div>' +
+        '<div class="report-section"><h3>Health & Development Checklist</h3><p>Vaccination items marked complete: ' + completedVaccines.length + '</p><p>Milestones marked complete: ' + completedMilestones.length + '</p><p>Blood group (if entered): ' + escapeHTML(state.bloodGroup || 'Not entered') + '</p></div>' +
+        '<p style="border-top:1px solid #ddd;padding-top:10px;font-size:11px;">This report contains information entered in this device/browser. Confirm all medical records with the child’s healthcare professional.</p>';
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden','false');
+    }
+    function closeCareReport() {
+      const modal = document.getElementById('careReportModal');
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden','true');
+    }
+    function printCareReport() {
+      document.body.classList.add('print-report');
+      window.print();
+    }
+    window.addEventListener('afterprint', () => document.body.classList.remove('print-report'));
 
     function addMemory() {
       const title = document.getElementById('memTitle').value.trim();

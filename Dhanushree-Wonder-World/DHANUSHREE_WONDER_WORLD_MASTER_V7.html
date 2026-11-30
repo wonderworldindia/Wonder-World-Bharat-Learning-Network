@@ -636,6 +636,24 @@
         </div>
       </div>
 
+      <div class="card" id="homeWallpaperManager" style="border:2px solid #f0abfc;background:linear-gradient(135deg,#fff7fb,#f5f3ff);">
+        <h2 class="sec-title">🖼️ Home Wallpaper Manager</h2>
+        <p class="muted-note">यहीं से अपनी फोटो जोड़ें, बदलें और मोबाइल / डेस्कटॉप wallpaper डाउनलोड करें। फोटो इसी डिवाइस में सेव होगी।</p>
+        <div class="form-row" style="align-items:center;">
+          <label class="action-btn" for="homeWallpaperFiles">📷 फोटो अपलोड करें</label>
+          <input id="homeWallpaperFiles" type="file" accept="image/*" multiple onchange="addWelcomePhotos(this.files)" style="max-width:100%;padding:10px;border:1px solid #d8b4fe;border-radius:12px;background:#fff;" />
+        </div>
+        <div class="form-row">
+          <select id="homeWallpaperFormat" aria-label="Home wallpaper format">
+            <option value="portrait">Mobile 9:16</option><option value="landscape">Desktop 16:9</option><option value="square">Square 1:1</option>
+          </select>
+          <button class="action-btn" type="button" onclick="downloadWelcomeWallpaper()">⬇️ Wallpaper Download</button>
+          <button class="action-btn sky" type="button" onclick="showNextWelcomePhoto()">↔ अगली फोटो</button>
+        </div>
+        <div id="homeWallpaperCount" class="muted-note">0 photos saved on this device</div>
+        <img id="homeWallpaperPreview" alt="Selected wallpaper preview" style="display:none;width:100%;max-height:260px;object-fit:contain;border-radius:14px;background:#f3e8ff;margin-top:8px;" />
+      </div>
+
       <!-- Quick Dashboard Stats -->
       <div class="stat-grid">
         <div class="stat-box">
@@ -2060,8 +2078,12 @@
       const gate=document.getElementById('welcomeGate');
       const img=gate && gate.querySelector('.welcome-photo');
       if(img && welcomePhotos.length) { img.src=welcomePhotos[welcomePhotoIndex % welcomePhotos.length].data; img.style.display='block'; }
-      const count=document.getElementById('welcomePhotoCount');
-      if(count) count.textContent=welcomePhotos.length+' photo(s) saved on this device';
+      const label=welcomePhotos.length+' photo(s) saved on this device';
+      const count=document.getElementById('welcomePhotoCount'); if(count) count.textContent=label;
+      const homeCount=document.getElementById('homeWallpaperCount'); if(homeCount) homeCount.textContent=label;
+      const preview=document.getElementById('homeWallpaperPreview');
+      if(preview && welcomePhotos.length) { preview.src=welcomePhotos[welcomePhotoIndex % welcomePhotos.length].data; preview.style.display='block'; }
+      else if(preview) { preview.removeAttribute('src'); preview.style.display='none'; }
     }
     function addWelcomePhotos(files) {
       const selected=Array.from(files || []).filter(f=>f.type && f.type.startsWith('image/'));
@@ -2098,7 +2120,7 @@
     function downloadWelcomeWallpaper() {
       const item=welcomePhotos[welcomePhotoIndex];
       if(!item) { showToast('पहले अपनी फोटो जोड़ें'); return; }
-      const format=document.getElementById('wallpaperFormat')?.value || 'portrait';
+      const format=document.getElementById('homeWallpaperFormat')?.value || document.getElementById('wallpaperFormat')?.value || 'portrait';
       const sizes={portrait:[1080,1920],landscape:[1920,1080],square:[1080,1080]};
       const [w,h]=sizes[format] || sizes.portrait;
       const photo=new Image();

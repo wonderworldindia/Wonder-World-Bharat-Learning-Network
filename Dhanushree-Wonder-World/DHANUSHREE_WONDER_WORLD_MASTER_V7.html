@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#ff7eb6" />
   <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
-  <title>🌸 Dhanushree Wonder World MASTER V7.0 — Unified Newborn Care & Family Hub</title>
+  <title>🌸 Dhanushree Wonder World MASTER V8.0 — Unified Newborn Care & Family Hub</title>
   <style>
     :root {
       --pink: #ff7eb6;
@@ -477,7 +477,7 @@
   <!-- Ecosystem Bar -->
   <div class="eco-bar">
     <div class="eco-inner">
-      <span class="eco-pill active">MASTER V7.0 • MERGED V1–V6 • SINGLE DATASET</span>
+      <span class="eco-pill active">MASTER V8.0 • MERGED V1–V6 • SINGLE DATASET</span>
       <div>✨ <strong>Manushree Wonder World Ecosystem V6.0</strong> • Vishwa Tech Group</div>
       <div class="eco-badges">
         <span class="eco-pill">🍬 Manushree Candy Garden</span>
@@ -614,6 +614,8 @@
           <input type="text" id="routineTask" placeholder="Care Task (e.g. Sun Bath & Oil Massage)" />
           <button class="action-btn mint" onclick="addRoutineSlot()">➕ Add Routine</button>
         </div>
+        <div class="form-row" style="margin-top:10px;"><button class="action-btn gold" onclick="enableRoutineReminders()">🔔 Enable Routine Reminders</button><span id="reminderStatus" style="font-size:0.8rem;color:var(--muted);">Reminders are off</span></div>
+        <p style="font-size:0.76rem;color:var(--muted);">Reminders work while this page is open. Browser notifications require permission and HTTPS; they are not a medical alarm.</p>
         <div id="routineList"></div>
       </div>
     </section>
@@ -671,6 +673,7 @@
           <div id="growthSummary" style="font-size:0.9rem; color:var(--purple-deep); font-weight:700; margin-top:10px;">
             Latest Record: Birth Day — Ready to update!
           </div>
+          <div id="growthHistory" style="margin-top:12px;"></div>
           <p style="font-size:0.78rem; color:var(--muted); margin-top:6px;">
             ℹ️ WHO Reference (Girls): Birth ~2.8–3.4 kg | 3 Months ~5.2–6.2 kg | 6 Months ~6.8–7.8 kg | 12 Months ~8.5–9.6 kg
           </p>
@@ -979,7 +982,9 @@
       docName: state.docName || '', docPhone: state.docPhone || '', bloodGroup: state.bloodGroup || '',
       logs: Array.isArray(state.logs) ? state.logs.filter(x => x && typeof x === 'object') : [], vaccines: state.vaccines || {},
       milestones: state.milestones || {}, kit: state.kit || {}, memories: Array.isArray(state.memories) ? state.memories.filter(x => x && typeof x === 'object') : [],
-      routines: Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : []
+      routines: Array.isArray(state.routines) ? state.routines.filter(x => x && typeof x === 'object') : [],
+      growthHistory: Array.isArray(state.growthHistory) ? state.growthHistory.filter(x => x && typeof x === 'object') : [],
+      remindersEnabled: !!state.remindersEnabled, reminderFired: state.reminderFired && typeof state.reminderFired === 'object' ? state.reminderFired : {}
     };
 
     const VACCINES = [
@@ -1157,11 +1162,63 @@
       const w = document.getElementById('babyWeight').value.trim();
       const h = document.getElementById('babyHeight').value.trim();
       const hd = document.getElementById('babyHead').value.trim();
+      if (!w && !h && !hd) { showToast('Enter at least one growth measurement.'); return; }
       if (w) state.weight = w;
       if (h) state.height = h;
       if (hd) state.head = hd;
+      state.growthHistory = Array.isArray(state.growthHistory) ? state.growthHistory : [];
+      state.growthHistory.unshift({ id: Date.now(), date: new Date().toISOString(), weight: w || state.weight || '', length: h || state.height || '', head: hd || state.head || '' });
+      state.growthHistory = state.growthHistory.slice(0, 100);
       saveState();
-      showToast('Growth record updated! 📏');
+      showToast('Growth snapshot saved! 📏');
+    }
+
+    function renderGrowthHistory() {
+      const el = document.getElementById('growthHistory');
+      if (!el) return;
+      const rows = (state.growthHistory || []).slice(0, 12);
+      el.innerHTML = '<strong style="font-size:0.86rem;">📈 Growth history / विकास रिकॉर्ड</strong>' + (rows.length ? rows.map(g => `<div class="log-item"><span><strong>${escapeHTML(new Date(g.date).toLocaleDateString('en-IN'))}</strong> — ${g.weight ? '⚖️ '+escapeHTML(g.weight) : ''} ${g.length ? '📏 '+escapeHTML(g.length) : ''} ${g.head ? '🧠 '+escapeHTML(g.head) : ''}</span></div>`).join('') : '<p style="font-size:0.8rem;color:var(--muted);">No snapshots yet. Save a measurement to start the history.</p>');
+    }
+
+    function parseRoutineTime(value) {
+      const s = String(value || '').trim().toUpperCase();
+      let m = s.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)$/);
+      if (m) { let hh = Number(m[1]) % 12; if (m[3] === 'PM') hh += 12; return hh * 60 + Number(m[2]); }
+      m = s.match(/^(\d{1,2}):(\d{2})$/);
+      if (m && Number(m[1]) < 24 && Number(m[2]) < 60) return Number(m[1]) * 60 + Number(m[2]);
+      return null;
+    }
+
+    async function enableRoutineReminders() {
+      if (!('Notification' in window)) { showToast('This browser does not support notifications.'); return; }
+      if (Notification.permission === 'default') {
+        try { await Notification.requestPermission(); } catch (e) { console.warn(e); }
+      }
+      if (Notification.permission !== 'granted') { showToast('Allow notifications in browser settings to enable reminders.'); return; }
+      state.remindersEnabled = true;
+      saveState();
+      showToast('Routine reminders enabled while this page is open! 🔔');
+      checkRoutineReminders();
+    }
+
+    function checkRoutineReminders() {
+      if (!state.remindersEnabled || !Array.isArray(state.routines)) return;
+      const now = new Date();
+      const minute = now.getHours() * 60 + now.getMinutes();
+      const stamp = now.toISOString().slice(0, 10) + '-' + String(minute);
+      state.reminderFired = state.reminderFired || {};
+      state.routines.forEach(r => {
+        const target = parseRoutineTime(r.time);
+        if (target === null || target !== minute || r.done) return;
+        const key = String(r.id) + ':' + stamp;
+        if (state.reminderFired[key]) return;
+        state.reminderFired[key] = true;
+        try { new Notification('Dhanushree Routine Reminder', { body: String(r.task || 'Your saved routine'), tag: key }); }
+        catch (e) { showToast('Reminder: ' + String(r.task || 'Routine task')); }
+      });
+      const keys = Object.keys(state.reminderFired);
+      if (keys.length > 300) state.reminderFired = Object.fromEntries(keys.slice(-150).map(k => [k, true]));
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { console.warn('Reminder state could not be saved', e); }
     }
 
     function addMemory() {
@@ -1279,7 +1336,7 @@
     }
 
     function exportData() {
-      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 7, exportedAt: new Date().toISOString(), data: state };
+      const backup = { app: 'Dhanushree Wonder World', schemaVersion: 8, exportedAt: new Date().toISOString(), data: state };
       const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -1338,6 +1395,9 @@
       document.getElementById('statDrops').textContent = drops;
       document.getElementById('statVaccines').textContent = `${vDone} / ${VACCINES.length}`;
       document.getElementById('statMemories').textContent = state.memories.length;
+      renderGrowthHistory();
+      const reminderStatus = document.getElementById('reminderStatus');
+      if (reminderStatus) reminderStatus.textContent = state.remindersEnabled ? 'Reminders enabled (page must stay open)' : 'Reminders are off';
       document.getElementById('growthSummary').textContent = `Latest Record: Weight ${state.weight} • Length ${state.height} • Head ${state.head || '34 cm'}`;
 
       if (state.docName || state.docPhone || state.bloodGroup) {
@@ -1425,6 +1485,7 @@
 
     renderSensory();
     renderAll();
+    setInterval(checkRoutineReminders, 15000);
   </script>
 </body>
 </html>

@@ -45,6 +45,11 @@ jobs:
               check('Welcome photo gate opens the Home Page', await page.locator('#welcomeGate').isHidden() && !document.body.classList.contains('welcome-locked'));
               check('Wallpaper manager controls render', await page.locator('#welcomePhotoFiles').count()===1 && await page.locator('#wallpaperFormat option').count()===3);
               check('Wallpaper manager actions are callable', await page.evaluate(() => typeof addWelcomePhotos==='function' && typeof showNextWelcomePhoto==='function' && typeof downloadWelcomeWallpaper==='function'));
+              await page.locator('#welcomePhotoFiles').setInputFiles({name:'audit.png',mimeType:'image/png',buffer:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jWZkAAAAASUVORK5CYII=','base64')});
+              await page.waitForFunction(() => JSON.parse(localStorage.getItem('dhanushree_welcome_wallpapers_v1')||'[]').length===1);
+              check('Wallpaper photo upload and local save', await page.locator('#welcomePhotoCount').innerText().then(t => t.includes('1 photo')));
+              const [wallpaperDownload] = await Promise.all([page.waitForEvent('download'), page.locator('#welcomeGate .wallpaper-tools button').nth(0).click()]);
+              check('Wallpaper image download', (await wallpaperDownload.suggestedFilename()).endsWith('.jpg'));
               check('App loads in Chromium', await page.title().then(t => t.includes('MASTER V14.0'), t => false), await page.title());
               check('All 9 navigation tabs present', await page.locator('.tab-btn').count() === 9);
               const tabNames = ['home','routine','tracker','sensory','lullaby','vaccine','nutrition','memories','sos'];

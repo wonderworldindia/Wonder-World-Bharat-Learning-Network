@@ -130,7 +130,7 @@ jobs:
               await page.locator('.tab-btn').nth(0).click();
               await page.getByRole('button', {name:/Monthly Report/}).click();
               check('Monthly report opens', await page.locator('#careReportModal').evaluate(e => e.classList.contains('open')));
-              await page.getByRole('button', {name:/Close/}).click();
+              await page.locator('#careReportModal button[onclick="closeCareReport()"]:visible').click();
               check('Monthly report closes', !(await page.locator('#careReportModal').evaluate(e => e.classList.contains('open'))));
               const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', {name:/Backup/}).click()]);
               check('Backup JSON download', (await download.suggestedFilename()).endsWith('.json'));

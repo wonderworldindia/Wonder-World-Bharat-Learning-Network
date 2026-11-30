@@ -515,6 +515,14 @@
     #welcomeGate[hidden] { display:none !important; }
     @media (max-width:480px) { #welcomeGate { padding:10px; } #welcomeGate .welcome-action { font-size:1rem; } }
 
+  
+    #welcomeGate .wallpaper-tools { position:absolute; z-index:2; top:64px; right:12px; display:flex; flex-direction:column; gap:7px; width:min(190px,46vw); padding:10px; border-radius:15px; background:rgba(255,255,255,.9); box-shadow:0 5px 18px #5b123333; color:#831843; }
+    #welcomeGate .wallpaper-tools label { font-size:.75rem; font-weight:800; }
+    #welcomeGate .wallpaper-tools input,#welcomeGate .wallpaper-tools select { width:100%; min-width:0; padding:6px; border-radius:8px; border:1px solid #f9a8d4; background:#fff; color:#831843; font-size:.75rem; }
+    #welcomeGate .wallpaper-tools button { border:0; border-radius:9px; padding:8px; background:#9d174d; color:white; font-weight:800; font-size:.75rem; }
+    #welcomeGate .wallpaper-tools .wallpaper-count { font-size:.7rem; font-weight:700; text-align:center; }
+    @media(max-width:480px){ #welcomeGate .wallpaper-tools { top:58px; right:8px; width:145px; padding:7px; } #welcomeGate .wallpaper-tools label {font-size:.68rem;} }
+
   </style>
 <!-- Chromium functional audit run trigger -->
 
@@ -525,6 +533,15 @@
   <div id="welcomeGate" role="button" tabindex="0" aria-label="Welcome. Tap to open Home Page" onclick="openWelcomeHome()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openWelcomeHome();}">
     <img class="welcome-photo" src="./assets/dhanushree-welcome.png" alt="नन्ही परी के आगमन पर स्वागत चित्र" onerror="this.style.display='none';document.getElementById('welcomeGate').style.background='radial-gradient(circle at 50% 35%,#fff7fb 0%,#ffc4dc 48%,#d63384 100%)';" />
     <div class="welcome-hint">🌸 नन्ही परी का स्वागत 🌸</div>
+    <div class="wallpaper-tools" onclick="event.stopPropagation()">
+      <label for="welcomePhotoFiles">📷 अपनी फोटो जोड़ें (एक या अधिक)</label>
+      <input id="welcomePhotoFiles" type="file" accept="image/*" multiple onchange="addWelcomePhotos(this.files)" />
+      <label for="wallpaperFormat">Wallpaper Format</label>
+      <select id="wallpaperFormat"><option value="portrait">Mobile 9:16</option><option value="landscape">Desktop 16:9</option><option value="square">Square 1:1</option></select>
+      <button type="button" onclick="downloadWelcomeWallpaper()">⬇️ Wallpaper Download</button>
+      <div class="wallpaper-count" id="welcomePhotoCount">0 photos added</div>
+      <button type="button" onclick="showNextWelcomePhoto()">↔ अगली फोटो</button>
+    </div>
     <button class="welcome-action" type="button" onclick="event.stopPropagation();openWelcomeHome()">🏡 HOME PAGE खोलें • Tap to Enter</button>
   </div>
 
@@ -2023,6 +2040,7 @@
         </div>`).join('');
     }
 
+    loadWelcomePhotos();
     renderSensory();
     renderAll();
     updateConnectionStatus();
@@ -2030,6 +2048,74 @@
     setInterval(()=>createAutoBackup(false),5*60*1000);
     setInterval(checkRoutineReminders, 15000);
   
+
+    const WELCOME_PHOTO_KEY = 'dhanushree_welcome_wallpapers_v1';
+    let welcomePhotos = [];
+    let welcomePhotoIndex = 0;
+    function loadWelcomePhotos() {
+      try { welcomePhotos = JSON.parse(localStorage.getItem(WELCOME_PHOTO_KEY) || '[]'); if(!Array.isArray(welcomePhotos)) welcomePhotos=[]; }
+      catch(e) { welcomePhotos=[]; }
+      updateWelcomePhotoView();
+    }
+    function updateWelcomePhotoView() {
+      const gate=document.getElementById('welcomeGate');
+      const img=gate && gate.querySelector('.welcome-photo');
+      if(img && welcomePhotos.length) { img.src=welcomePhotos[welcomePhotoIndex % welcomePhotos.length].data; img.style.display='block'; }
+      const count=document.getElementById('welcomePhotoCount');
+      if(count) count.textContent=welcomePhotos.length+' photo(s) saved on this device';
+    }
+    function addWelcomePhotos(files) {
+      const selected=Array.from(files || []).filter(f=>f.type && f.type.startsWith('image/'));
+      if(!selected.length) return;
+      let pending=selected.length, added=0;
+      selected.forEach(file=>{
+        const reader=new FileReader();
+        reader.onload=()=>{
+          const source=new Image();
+          source.onload=()=>{
+            const max=1600, scale=Math.min(1,max/Math.max(source.width,source.height));
+            const canvas=document.createElement('canvas');
+            canvas.width=Math.round(source.width*scale); canvas.height=Math.round(source.height*scale);
+            canvas.getContext('2d').drawImage(source,0,0,canvas.width,canvas.height);
+            const data=canvas.toDataURL('image/jpeg',.82);
+            welcomePhotos.push({name:file.name,data});
+            added++; pending--;
+            if(pending===0) {
+              try { localStorage.setItem(WELCOME_PHOTO_KEY,JSON.stringify(welcomePhotos.slice(-12))); welcomePhotos=welcomePhotos.slice(-12); welcomePhotoIndex=welcomePhotos.length-1; updateWelcomePhotoView(); showToast('फोटो सेव हो गई'); }
+              catch(e) { showToast('Storage full: कुछ फोटो हटाकर फिर कोशिश करें'); }
+            }
+          };
+          source.onerror=()=>{pending--;};
+          source.src=reader.result;
+        };
+        reader.onerror=()=>{pending--;};
+        reader.readAsDataURL(file);
+      });
+    }
+    function showNextWelcomePhoto() {
+      if(!welcomePhotos.length) { showToast('पहले अपनी फोटो जोड़ें'); return; }
+      welcomePhotoIndex=(welcomePhotoIndex+1)%welcomePhotos.length; updateWelcomePhotoView();
+    }
+    function downloadWelcomeWallpaper() {
+      const item=welcomePhotos[welcomePhotoIndex];
+      if(!item) { showToast('पहले अपनी फोटो जोड़ें'); return; }
+      const format=document.getElementById('wallpaperFormat')?.value || 'portrait';
+      const sizes={portrait:[1080,1920],landscape:[1920,1080],square:[1080,1080]};
+      const [w,h]=sizes[format] || sizes.portrait;
+      const photo=new Image();
+      photo.onload=()=>{
+        const canvas=document.createElement('canvas'); canvas.width=w; canvas.height=h;
+        const ctx=canvas.getContext('2d');
+        const scale=Math.max(w/photo.width,h/photo.height);
+        const sw=w/scale, sh=h/scale;
+        const sx=(photo.width-sw)/2, sy=(photo.height-sh)/2;
+        ctx.drawImage(photo,sx,sy,sw,sh,0,0,w,h);
+        const a=document.createElement('a'); a.href=canvas.toDataURL('image/jpeg',.92);
+        a.download='Dhanushree-Wallpaper-'+format+'.jpg'; a.click();
+      };
+      photo.src=item.data;
+    }
+
     function openWelcomeHome() {
       const gate = document.getElementById('welcomeGate');
       if (!gate) return;

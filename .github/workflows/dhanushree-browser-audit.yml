@@ -119,7 +119,7 @@ jobs:
               check('SOS details can be cleared', await page.locator('#sosCardDisplay').innerText().then(t => !t.includes('Audit Doctor')));
               const originalProfileId = await page.locator('#profileSelect').inputValue();
               const prompts = ['Audit Child', '2025-01-01', 'female'];
-              page.on('dialog', async d => { if (d.type() === 'prompt') await d.accept(prompts.shift() ?? '2026-01-01'); else await d.accept(); });
+              page.on('dialog', async d => { if (d.type() === 'prompt') await d.accept(prompts.shift() ?? new Date().toISOString().slice(0,7)); else await d.accept(); });
               await page.locator('button[onclick="addChildProfile()"]').click();
               check('Add child profile', await page.locator('#profileSelect option').count() === 2 && await page.locator('#profileSelect').inputValue().then(v => v.startsWith('child_')));
               check('New profile starts without inherited health values', await page.locator('#babyWeight').inputValue().then(v => v === '') && await page.locator('#docName').inputValue().then(v => v === ''));

@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "WONDER WORLD – BHARAT LEARNING NETWORK",
+  "short_name": "Wonder World",
+  "description": "Free-first bilingual Indian learning and career preparation platform guided by Vishwendra Sir.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4ff",
+  "theme_color": "#5b21b6",
+  "lang": "en-IN",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

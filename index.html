@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Free-first bilingual learning and career preparation platform for school, university, government exams, entrance exams and future skills.">
+<meta name="theme-color" content="#5b21b6">
+<meta name="application-name" content="Wonder World Bharat Learning Network">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<title>WONDER WORLD – BHARAT LEARNING NETWORK | Guided by Vishwendra Sir</title>
+<style>
+  :root {
+    --bg: #f6f4ff;
+    --surface: #ffffff;
+    --surface-2: #efeaff;
+    --text: #18132c;
+    --muted: #5a5278;
+    --primary: #5b21b6;
+    --primary-2: #1d4ed8;
+    --accent: #eab308;
+    --border: #ddd6fe;
+    --success: #0f766e;
+    --danger: #b91c1c;
+    --shadow: 0 10px 28px rgba(45, 22, 116, 0.08);
+    --radius: 16px;
+  }
+  body.dark-mode {
+    --bg: #0d0b1a;
+    --surface: #17132b;
+    --surface-2: #221c40;
+    --text: #f5f3ff;
+    --muted: #b8b0d8;
+    --primary: #8b5cf6;
+    --primary-2: #60a5fa;
+    --accent: #facc15;
+    --border: #31285c;
+    --shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    min-height: 100vh;
+  }
+  .top-banner {
+    background: linear-gradient(90deg, #3b0764, #1e3a8a, #4c1d95);
+    color: #fff;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .top-banner .badge {
+    background: rgba(250, 204, 21, 0.18);
+    border: 1px solid rgba(250, 204, 21, 0.5);
+    color: #fef08a;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.78rem;
+  }
+  header.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+  .header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-2));
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 1.15rem;
+    border: 2px solid var(--accent);
+  }
+  .brand-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  button, select, input, textarea {
+    font-family: inherit;
+    color: inherit;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-2));
+    color: #fff;
+    border: none;
+  }
+  .btn-accent {
+    background: var(--accent);
+    color: #1e1502;
+    border: none;
+    font-weight: 700;
+  }
+  .nav-strip {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 8px 16px 12px;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+  }
+  .nav-pill {
+    white-space: nowrap;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .nav-pill.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  main#appViewport {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 16px 64px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #3b0764 0%, #1d4ed8 65%, #4338ca 100%);
+    color: #fff;
+    border-radius: 22px;
+    padding: 28px 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-size: clamp(1.5rem, 3.2vw, 2.35rem);
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .hero .hindi-tag {
+    color: #fde047;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+  }
+  .hero p {
+    max-width: 780px;
+    color: #e0e7ff;
+    margin-bottom: 18px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+  .section-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .grid-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+  }
+  .course-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--primary);
+    margin-right: 6px;
+    margin-bottom: 4px;
+  }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .mcq-opt {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 6px 0;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    cursor: pointer;
+    font-weight: 500;
+  }
+  .mcq-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; }
+  .mcq-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    background: #1e1b4b;
+    color: #fff;
+    border: 1px solid #a78bfa;
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    font-size: 0.9rem;
+    display: none;
+  }
+  .disclaimer {
+    background: var(--surface-2);
+    border-left: 4px solid var(--accent);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .nav-strip { scrollbar-width: thin; }
+  @media (max-width: 640px) {
+    .top-banner { align-items: flex-start; flex-direction: column; }
+    .header-inner { align-items: flex-start; }
+    .brand-box { width: 100%; }
+    .header-controls { width: 100%; }
+    .header-controls > * { flex: 1 1 auto; }
+    .header-controls .btn { min-height: 42px; }
+    main#appViewport { padding: 14px 12px 48px; }
+    .hero { padding: 22px 18px; border-radius: 16px; }
+    .grid-cards { grid-template-columns: minmax(0, 1fr); }
+    .grid-filters { grid-template-columns: minmax(0, 1fr); }
+    .card { padding: 14px; }
+    .toast { left: 12px; right: 12px; bottom: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+  @media print {
+    header.main-header, .top-banner, .nav-strip, .toast, .no-print { display: none !important; }
+    body { background: #fff; color: #000; }
+  }
+</style>
+</head>
+<body>
+<div class="top-banner">
+  <div><strong>WONDER WORLD – BHARAT LEARNING NETWORK</strong> • Guided by Vishwendra Sir (Vishwa Tech Group)</div>
+  <div class="badge" id="statusBadge">100% Free-First • Offline Ready (localStorage)</div>
+</div>
+
+<header class="main-header glass-bar">
+  <div class="header-inner">
+    <div class="brand-box">
+      <div class="brand-logo">WW</div>
+      <div>
+        <div class="brand-title" data-i18n="brandTitle">WONDER WORLD – BHARAT LEARNING NETWORK</div>
+        <div class="brand-sub" data-i18n="brandSub">ONE PLATFORM • EVERY CLASS • EVERY EXAM • EVERY CAREER</div>
+      </div>
+    </div>
+    <div class="header-controls no-print">
+      <select id="profileSelect" class="btn" aria-label="Student Profile"></select>
+      <button class="btn" id="newProfileBtn">+ Learner</button>
+      <button class="btn" id="langToggleBtn">EN / हिन्दी</button>
+      <button class="btn" id="themeToggleBtn">🌙 / ☀️</button>
+      <button class="btn btn-accent" id="downloadSelfBtn" title="Download this HTML5 app">⬇ Download HTML5</button>
+    </div>
+  </div>
+  <nav class="nav-strip no-print" id="mainNav">
+    <button class="nav-pill active" data-view="home">🏠 Home</button>
+    <button class="nav-pill" data-view="school">🏫 School (Nursery–12)</button>
+    <button class="nav-pill" data-view="university">🎓 University</button>
+    <button class="nav-pill" data-view="govt">🏛️ Govt Exams & CBT</button>
+    <button class="nav-pill" data-view="entrance">🎯 Entrance Exams</button>
+    <button class="nav-pill" data-view="jobs">💼 Private Jobs & Skills</button>
+    <button class="nav-pill" data-view="boards2027">📅 2027 Board Tracker</button>
+    <button class="nav-pill" data-view="cbt">⏱️ CBT Mock Test</button>
+    <button class="nav-pill" data-view="revision">⚡ Revision & Formulas</button>
+    <button class="nav-pill" data-view="planner">🗓️ Daily Planner & Streak</button>
+    <button class="nav-pill" data-view="ai-lab">🤖 AI Course Studio</button>
+    <button class="nav-pill" data-view="dashboard">📊 Student Dashboard</button>
+  </nav>
+</header>
+
+<main id="appViewport"></main>
+<div class="toast" id="toastBox" role="status" aria-live="polite"></div>
+<footer class="no-print" style="max-width:1280px;margin:0 auto;padding:18px 16px 28px;color:var(--muted);font-size:.82rem;text-align:center;border-top:1px solid var(--border);">
+  WONDER WORLD – BHARAT LEARNING NETWORK • Guided by Vishwendra Sir • <span id="appVersionLabel">V3.0.0</span><br>
+  Learner data stays in this browser unless you export and share a backup.
+</footer>
+
+<script>
+const APP_VERSION = "V4.0.0";
+const STORAGE_KEY = "WW_BHARAT_PLATFORM_STATE_V4";
+const LEGACY_STORAGE_KEYS = ["WW_BHARAT_PLATFORM_STATE_V3", "WW_BHARAT_PLATFORM_STATE_V23", "WW_BHARAT_PLATFORM_STATE_V22", "WW_BHARAT_PLATFORM_STATE_V21", "WW_BHARAT_PLATFORM_STATE_V20", "WW_BHARAT_PLATFORM_STATE_V1"];
+
+// Escape imported/user-entered text before inserting it into HTML templates.
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>\"']/g, ch => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#39;"}[ch]));
+}
+function localDateKey(date = new Date()) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, "0");
+  const d = String(date.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+const DEFAULT_STATE = {
+  lang: "en",
+  darkMode: false,
+  activeView: "home",
+  activeProfileId: "learner_1",
+  profiles: {
+    learner_1: {
+      id: "learner_1",
+      name: "Aarav Sharma",
+      target: "Class 10 & Foundation",
+      completedCourses: [],
+      bookmarkedCourses: [],
+      quizHistory: [],
+      streakDays: 3
+    },
+    learner_2: {
+      id: "learner_2",
+      name: "Ananya Verma",
+      target: "SSC / State Exam Prep",
+      completedCourses: [],
+      bookmarkedCourses: [],
+      quizHistory: [],
+      streakDays: 5
+    }
+  },
+  courses: [
+    {
+      id: "c_sci_10_light",
+      category: "School Education",
+      board: "CBSE / NCERT",
+      state: "All India",
+      levelOrClass: "Class 10",
+      subject: "Science",
+      medium: "Bilingual (EN + HI)",
+      level: "Foundation",
+      status: "Approved",
+      version: "v1.0",
+      titleEn: "Light: Reflection & Spherical Mirrors",
+      titleHi: "प्रकाश: परावर्तन तथा गोलीय दर्पण",
+      summaryEn: "Laws of reflection, ray diagrams for concave and convex mirrors, mirror formula and magnification.",
+      summaryHi: "परावर्तन के नियम, अवतल व उत्तल दर्पण के किरण आरेख, दर्पण सूत्र और आवर्धन।",
+      lessonEn: "The angle of incidence equals the angle of reflection. For spherical mirrors with small aperture, focal length f = R / 2, and mirror formula is 1/f = 1/v + 1/u using sign convention.",
+      lessonHi: "आपतन कोण सदैव परावर्तन कोण के बराबर होता है। छोटे द्वारक वाले गोलीय दर्पणों के लिए फोकस दूरी f = R / 2 तथा दर्पण सूत्र 1/f = 1/v + 1/u है।",
+      exampleEn: "If radius of curvature R = 20 cm for a concave mirror, focal length f = -10 cm.",
+      exampleHi: "यदि अवतल दर्पण की वक्रता त्रिज्या R = 20 सेमी है, तो फोकस दूरी f = -10 सेमी होगी।",
+      mcqs: [
+        {
+          qEn: "A concave mirror forms a real, inverted and same-size image when the object is at:",
+          qHi: "अवतल दर्पण द्वारा वास्तविक, उल्टा और समान आकार का प्रतिबिंब कब बनता है जब वस्तु हो:",
+          opts: ["Focus (F)", "Centre of Curvature (C)", "Infinity", "Between P and F"],
+          ans: 1
+        },
+        {
+          qEn: "Relation between focal length (f) and radius of curvature (R) of a spherical mirror is:",
+          qHi: "गोलीय दर्पण की फोकस दूरी (f) और वक्रता त्रिज्या (R) में संबंध है:",
+          opts: ["R = f", "f = 2R", "f = R/2", "f = R/4"],
+          ans: 2
+        }
+      ]
+    },
+    {
+      id: "c_math_9_poly",
+      category: "School Education",
+      board: "UP Board / NCERT",
+      state: "Uttar Pradesh",
+      levelOrClass: "Class 9",
+      subject: "Mathematics",
+      medium: "Bilingual (EN + HI)",
+      level: "Core",
+      status: "Approved",
+      version: "v1.0",
+      titleEn: "Polynomials, Zeros & Remainder Concept",
+      titleHi: "बहुपद, शून्यक और शेषफल अवधारणा",
+      summaryEn: "Identify polynomials in one variable, degree of a polynomial, and finding zeros of linear polynomials.",
+      summaryHi: "एक चर वाले बहुपद की पहचान, बहुपद की घात और रैखिक बहुपद के शून्यक ज्ञात करना।",
+      lessonEn: "A real number 'a' is a zero of a polynomial p(x) if p(a) = 0. A linear polynomial ax + b (a ≠ 0) has a unique zero x = -b/a.",
+      lessonHi: "वास्तविक संख्या 'a' बहुपद p(x) का शून्यक कहलाती है यदि p(a) = 0 हो। रैखिक बहुपद ax + b (a ≠ 0) का एक अद्वितीय शून्यक x = -b/a होता है।",
+      exampleEn: "For p(x) = 2x + 6, set 2x + 6 = 0 => x = -3.",
+      exampleHi: "p(x) = 2x + 6 के लिए 2x + 6 = 0 रखने पर x = -3 प्राप्त होता है।",
+      mcqs: [
+        {
+          qEn: "What is the degree of the zero polynomial?",
+          qHi: "शून्य बहुपद की घात क्या होती है?",
+          opts: ["0", "1", "Undefined / Not defined", "-1"],
+          ans: 2
+        },
+        {
+          qEn: "Zero of the polynomial p(x) = 5x - 15 is:",
+          qHi: "बहुपद p(x) = 5x - 15 का शून्यक है:",
+          opts: ["3", "-3", "5", "15"],
+          ans: 0
+        }
+      ]
+    },
+    {
+      id: "c_govt_polity",
+      category: "Government Exams",
+      board: "SSC / Railway / State PSC",
+      state: "All India",
+      levelOrClass: "Graduate Level",
+      subject: "Indian Polity",
+      medium: "Bilingual (EN + HI)",
+      level: "Exam Practice",
+      status: "Approved",
+      version: "v1.0",
+      titleEn: "Fundamental Rights & Constitutional Framework",
+      titleHi: "मौलिक अधिकार और संवैधानिक ढाँचा",
+      summaryEn: "Articles 12–35, writs under Article 32, and key constitutional features for competitive exams.",
+      summaryHi: "अनुच्छेद 12–35, अनुच्छेद 32 के अंतर्गत रिट और प्रतियोगी परीक्षाओं के लिए प्रमुख संवैधानिक बिंदु।",
+      lessonEn: "Part III of the Indian Constitution (Articles 12 to 35) guarantees Fundamental Rights. Article 32 empowers the Supreme Court to issue writs for their enforcement.",
+      lessonHi: "भारतीय संविधान के भाग-III (अनुच्छेद 12 से 35) में मौलिक अधिकार दिए गए हैं। अनुच्छेद 32 सर्वोच्च न्यायालय को इनके प्रवर्तन के लिए रिट जारी करने का अधिकार देता है।",
+      exampleEn: "Habeas Corpus literally means 'to have the body of' and protects against unlawful detention.",
+      exampleHi: "बंदी प्रत्यक्षीकरण (Habeas Corpus) का अर्थ है 'शरीर प्रस्तुत किया जाए', जो अवैध निरोध से सुरक्षा देता है।",
+      mcqs: [
+        {
+          qEn: "Which Article of the Indian Constitution is called 'Heart and Soul' by Dr. B.R. Ambedkar?",
+          qHi: "भारतीय संविधान के किस अनुच्छेद को डॉ. बी.आर. अम्बेडकर ने 'हृदय और आत्मा' कहा?",
+          opts: ["Article 14", "Article 19", "Article 21", "Article 32"],
+          ans: 3
+        }
+      ]
+    },
+    {
+      id: "c_skill_ai",
+      category: "Future Skills & AI",
+      board: "Wonder Skill Academy",
+      state: "All India",
+      levelOrClass: "All Learners",
+      subject: "Prompt Engineering & AI",
+      medium: "Bilingual (EN + HI)",
+      level: "Beginner to Pro",
+      status: "Approved",
+      version: "v1.0",
+      titleEn: "Structured Prompting for Study & Productivity",
+      titleHi: "पढ़ाई और उत्पादकता के लिए संरचित प्रॉम्प्टिंग",
+      summaryEn: "Define Role, Context, Task, and Format to get accurate step-by-step explanations and study plans.",
+      summaryHi: "स्पष्ट उत्तर और अध्ययन योजना पाने के लिए भूमिका (Role), संदर्भ (Context), कार्य (Task) और प्रारूप (Format) तय करें।",
+      lessonEn: "Clear constraints—such as target class, language, step-by-step hints, and verification rules—dramatically improve study output quality.",
+      lessonHi: "स्पष्ट सीमाएँ—जैसे कक्षा, भाषा, चरणबद्ध संकेत और सत्यापन नियम—अध्ययन परिणामों की गुणवत्ता बढ़ाते हैं।",
+      exampleEn: "Role: Science Tutor | Task: Explain Ohm's Law in simple Hindi & English with 2 examples.",
+      exampleHi: "भूमिका: विज्ञान शिक्षक | कार्य: सरल हिंदी व अंग्रेजी में ओम का नियम और 2 उदाहरण दें।",
+      mcqs: [
+        {
+          qEn: "Which element helps reduce vague AI answers in a learning prompt?",
+          qHi: "अध्ययन प्रॉम्प्ट में अस्पष्ट उत्तर कम करने में कौन-सा तत्व सहायक है?",
+          opts: ["Specific context & output format", "No instructions", "Randomly changing topics mid-prompt", "Skipping examples"],
+          ans: 0
+        }
+      ]
+    }
+  ]
+};
+
+function loadState() {
+  try {
+    let raw = localStorage.getItem(STORAGE_KEY);
+    let migrated = false;
+    if (!raw) {
+      for (const key of LEGACY_STORAGE_KEYS) {
+        const oldRaw = localStorage.getItem(key);
+        if (oldRaw) { raw = oldRaw; migrated = true; break; }
+      }
+    }
+    if (!raw) return structuredClone(DEFAULT_STATE);
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error("Invalid saved state");
+    const sourceProfiles = parsed.profiles && typeof parsed.profiles === "object" && !Array.isArray(parsed.profiles) ? parsed.profiles : DEFAULT_STATE.profiles;
+    const profiles = {};
+    for (const [id, item] of Object.entries(sourceProfiles)) {
+      if (!item || typeof item !== "object") continue;
+      profiles[id] = {
+        ...item, id: String(item.id || id), name: String(item.name || "Learner"),
+        target: String(item.target || "General Learning"),
+        completedCourses: Array.isArray(item.completedCourses) ? item.completedCourses : [],
+        bookmarkedCourses: Array.isArray(item.bookmarkedCourses) ? item.bookmarkedCourses : [],
+        quizHistory: Array.isArray(item.quizHistory) ? item.quizHistory : [],
+        streakDays: Math.max(0, Number(item.streakDays) || 0)
+      };
+    }
+    const safeProfiles = Object.keys(profiles).length ? profiles : structuredClone(DEFAULT_STATE.profiles);
+    const merged = {
+      ...structuredClone(DEFAULT_STATE), ...parsed,
+      lang: parsed.lang === "hi" ? "hi" : "en",
+      darkMode: !!parsed.darkMode,
+      activeView: ["home", "school", "university", "govt", "entrance", "jobs", "boards2027", "cbt", "revision", "planner", "ai-lab", "dashboard"].includes(parsed.activeView) ? parsed.activeView : "home",
+      profiles: safeProfiles,
+      courses: Array.isArray(parsed.courses) && parsed.courses.length ? parsed.courses : structuredClone(DEFAULT_STATE.courses)
+    };
+    if (!safeProfiles[merged.activeProfileId]) merged.activeProfileId = Object.keys(safeProfiles)[0];
+    if (migrated) localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
+    return merged;
+  } catch (error) {
+    console.warn("Wonder World saved data could not be loaded; defaults restored.", error);
+    return structuredClone(DEFAULT_STATE);
+  }
+}
+let state = loadState();
+let selectedCourseId = state.courses[0]?.id || null;
+
+function saveState() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (e) {
+    showToast("Storage quota reached; export JSON backup from Dashboard.");
+  }
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toastBox");
+  el.textContent = msg;
+  el.style.display = "block";
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => { el.style.display = "none"; }, 2800);
+}
+
+function getProfile() {
+  return state.profiles[state.activeProfileId] || Object.values(state.profiles)[0];
+}
+
+function syncHeaderUI() {
+  document.body.classList.toggle("dark-mode", !!state.darkMode);
+  const sel = document.getElementById("profileSelect");
+  sel.innerHTML = Object.values(state.profiles)
+    .map(p => `<option value="${escapeHTML(p.id)}" ${p.id === state.activeProfileId ? "selected" : ""}>${escapeHTML(p.name)} (${escapeHTML(p.target)})</option>`)
+    .join("");
+  document.querySelectorAll("#mainNav .nav-pill").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.view === state.activeView);
+  });
+}
+
+const CBT_BANK = [
+  {
+    q: "Which Article of the Indian Constitution guarantees Right to Constitutional Remedies?",
+    opts: ["Article 19", "Article 21A", "Article 32", "Article 44"],
+    ans: 2
+  },
+  {
+    q: "For a spherical mirror, if radius of curvature R = 30 cm, what is its focal length f?",
+    opts: ["30 cm", "15 cm", "60 cm", "7.5 cm"],
+    ans: 1
+  },
+  {
+    q: "Degree of a zero polynomial is:",
+    opts: ["0", "1", "Not defined", "-1"],
+    ans: 2
+  },
+  {
+    q: "Which practice improves prompt clarity in AI learning tools?",
+    opts: ["Clear role, context & format", "No constraints", "Vague one-word topic only", "Skipping verification"],
+    ans: 0
+  }
+];
+
+function renderCBTQuestions() {
+  const box = document.getElementById("cbtQuestionsBox");
+  if (!box) return;
+  box.innerHTML = CBT_BANK.map((item, idx) => `
+    <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+      <p><strong>Q${idx + 1}.</strong> ${item.q}</p>
+      <div style="margin-top:6px;">
+        ${item.opts.map((o, oIdx) => `
+          <label style="display:block;margin:4px 0;cursor:pointer;">
+            <input type="radio" name="cbt_q_${idx}" value="${oIdx}"> ${o}
+          </label>
+        `).join("")}
+      </div>
+    </div>
+  `).join("");
+}
+
+function submitCBTTest() {
+  const [posStr, negStr] = (document.getElementById("cbtPattern")?.value || "2.0:0.5").split(":");
+  const posMark = parseFloat(posStr) || 2;
+  const negMark = Number.isFinite(parseFloat(negStr)) ? parseFloat(negStr) : 0.5;
+  let correct = 0, wrong = 0, unattempted = 0, score = 0;
+
+  CBT_BANK.forEach((item, idx) => {
+    const checked = document.querySelector(`input[name="cbt_q_${idx}"]:checked`);
+    if (!checked) {
+      unattempted++;
+    } else if (parseInt(checked.value, 10) === item.ans) {
+      correct++;
+      score += posMark;
+    } else {
+      wrong++;
+      score -= negMark;
+    }
+  });
+
+  const maxScore = CBT_BANK.length * posMark;
+  const profile = getProfile();
+  profile.quizHistory.push({
+    courseId: "cbt_mock_sim", correct: correct > 0, correctCount: correct,
+    wrongCount: wrong, skippedCount: unattempted, score, maxScore,
+    at: new Date().toISOString()
+  });
+  saveState();
+
+  const resBox = document.getElementById("cbtResultBox");
+  if (resBox) {
+    resBox.innerHTML = `
+      <div class="course-card">
+        <div>
+          <span class="tag">CBT Score Report</span>
+          <h3 style="margin-top:6px;">Net Score: ${score.toFixed(2)} / ${maxScore.toFixed(2)}</h3>
+          <p class="muted">Correct: <strong>${correct}</strong> (+${(correct * posMark).toFixed(2)}) • Wrong: <strong>${wrong}</strong> (-${(wrong * negMark).toFixed(2)}) • Skipped: <strong>${unattempted}</strong></p>
+        </div>
+      </div>
+    `;
+  }
+  document.querySelectorAll('#cbtQuestionsBox input[type="radio"]').forEach(input => input.disabled = true);
+  const submitBtn = document.querySelector('#cbtPattern')?.parentElement?.querySelector('button');
+  if (submitBtn) submitBtn.disabled = true;
+  showToast("CBT Mock scored and saved to " + profile.name + "'s history!");
+}
+
+
+const REVISION_VAULT = [
+  {
+    id: "rv_1",
+    track: "Science",
+    titleEn: "Mirror Formula & Magnification",
+    titleHi: "दर्पण सूत्र एवं आवर्धन",
+    formula: "1/f = 1/v + 1/u   |   m = -v/u = h'/h",
+    noteEn: "For concave mirror f is negative; real inverted image gives negative magnification m.",
+    noteHi: "अवतल दर्पण के लिए f ऋणात्मक होता है; वास्तविक व उल्टे प्रतिबिंब के लिए आवर्धन m ऋणात्मक होता है।"
+  },
+  {
+    id: "rv_2",
+    track: "Mathematics",
+    titleEn: "Quadratic Formula & Discriminant",
+    titleHi: "द्विघात सूत्र एवं विविक्तकर",
+    formula: "D = b² - 4ac   |   x = (-b ± √D) / 2a",
+    noteEn: "D > 0 gives two distinct real roots; D = 0 gives equal real roots; D < 0 gives no real roots.",
+    noteHi: "D > 0 पर दो भिन्न वास्तविक मूल, D = 0 पर समान वास्तविक मूल और D < 0 पर कोई वास्तविक मूल नहीं होता।"
+  },
+  {
+    id: "rv_3",
+    track: "Polity & GK",
+    titleEn: "Key Constitutional Articles (14–51A)",
+    titleHi: "प्रमुख संवैधानिक अनुच्छेद (14–51A)",
+    formula: "Art. 14 Equality • Art. 21 Life • Art. 32 Writs • Art. 51A Duties",
+    noteEn: "Fundamental Duties were added by the 42nd Constitutional Amendment Act, 1976 (Part IV-A).",
+    noteHi: "मौलिक कर्तव्य 42वें संविधान संशोधन अधिनियम, 1976 द्वारा भाग-IV-A में जोड़े गए।"
+  },
+  {
+    id: "rv_4",
+    track: "AI & Skills",
+    titleEn: "RCTF Study Prompt Structure",
+    titleHi: "RCTF स्टडी प्रॉम्प्ट संरचना",
+    formula: "Role + Context + Task + Format",
+    noteEn: "Specify class/exam level, Hindi/English preference, step-by-step hints, and verification rules.",
+    noteHi: "कक्षा या परीक्षा स्तर, हिंदी/अंग्रेजी माध्यम, चरणबद्ध संकेत और सत्यापन नियम स्पष्ट रूप से लिखें।"
+  }
+];
+
+function renderRevisionCards() {
+  const grid = document.getElementById("revisionCardsGrid");
+  if (!grid) return;
+  const track = document.getElementById("revTrackFilter")?.value || "";
+  const q = (document.getElementById("revSearchInput")?.value || "").trim().toLowerCase();
+  const isHi = state.lang === "hi";
+  const profile = getProfile();
+  const mastered = profile.masteredFormulas || [];
+
+  const items = REVISION_VAULT.filter(item => {
+    if (track && item.track !== track) return false;
+    if (q) {
+      const hay = `${item.titleEn} ${item.titleHi} ${item.formula} ${item.noteEn} ${item.noteHi}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  grid.innerHTML = items.length ? items.map(item => {
+    const isDone = mastered.includes(item.id);
+    return `
+      <div class="course-card">
+        <div>
+          <span class="tag">${item.track}</span>
+          ${isDone ? `<span class="tag" style="background:#dcfce7;color:#166534;">✓ Revised</span>` : ""}
+          <h3 style="margin-top:6px;">${isHi ? item.titleHi : item.titleEn}</h3>
+          <div style="margin:8px 0;padding:8px 10px;border-radius:10px;background:var(--surface-2);font-weight:700;font-size:0.9rem;">${item.formula}</div>
+          <p class="muted">${isHi ? item.noteHi : item.noteEn}</p>
+        </div>
+        <div class="pill-row">
+          <button class="btn ${isDone ? "" : "btn-primary"}" onclick="toggleFormulaMastered('${item.id}')">
+            ${isDone ? (isHi ? "पुनः समीक्षा करें" : "Mark Unrevised") : (isHi ? "संशोधित अंकित करें" : "Mark Revised")}
+          </button>
+        </div>
+      </div>
+    `;
+  }).join("") : `<p class="muted">No matching revision formulas found.</p>`;
+}
+
+function toggleFormulaMastered(id) {
+  const p = getProfile();
+  if (!Array.isArray(p.masteredFormulas)) p.masteredFormulas = [];
+  const idx = p.masteredFormulas.indexOf(id);
+  if (idx >= 0) p.masteredFormulas.splice(idx, 1);
+  else p.masteredFormulas.push(id);
+  saveState();
+  renderRevisionCards();
+  showToast("Revision checklist updated for " + p.name + ".");
+}
+
+
+function claimDailyStreak(todayStr) {
+  const p = getProfile();
+  if (p.lastStreakDate === todayStr) {
+    showToast("Today's streak is already recorded.");
+    return;
+  }
+  const yesterday = localDateKey(new Date(Date.now() - 86400000));
+  p.streakDays = p.lastStreakDate === yesterday ? (p.streakDays || 0) + 1 : 1;
+  p.lastStreakDate = todayStr;
+  saveState();
+  renderView();
+  showToast("Streak increased to " + p.streakDays + " days for " + p.name + "!");
+}
+
+function togglePlannerTask(taskId) {
+  const p = getProfile();
+  const item = (p.studyTasks || []).find(t => t.id === taskId);
+  if (item) item.done = !item.done;
+  saveState();
+  renderView();
+}
+
+function addPlannerTask() {
+  const input = document.getElementById("newPlannerTaskInput");
+  const text = (input?.value || "").trim();
+  if (!text) return;
+  const p = getProfile();
+  if (!Array.isArray(p.studyTasks)) p.studyTasks = [];
+  p.studyTasks.push({ id: "task_" + Date.now(), text, done: false });
+  saveState();
+  renderView();
+  showToast("Added study task.");
+}
+
+function resetDailyTasks() {
+  const p = getProfile();
+  p.studyTasks = (p.studyTasks || []).map(t => ({ ...t, done: false }));
+  saveState();
+  renderView();
+  showToast("Daily tasks reset.");
+}
+
+
+function renderView() {
+  syncHeaderUI();
+  const vp = document.getElementById("appViewport");
+  const isHi = state.lang === "hi";
+  const profile = getProfile();
+
+  if (state.activeView === "home") {
+    vp.innerHTML = `
+      <section class="hero">
+        <div class="badge" style="margin-bottom:10px;">Guided by Vishwendra Sir • Vishwa Tech Group</div>
+        <h1>${isHi ? "आपका संपूर्ण लर्निंग और करियर गंतव्य" : "YOUR COMPLETE LEARNING & CAREER DESTINATION"}</h1>
+        <div class="hindi-tag">${isHi ? "नर्सरी से IAS तक – सीखने और आगे बढ़ने का नया रास्ता।" : "नर्सरी से IAS तक – सीखने और आगे बढ़ने का नया रास्ता।"}</div>
+        <p>${isHi
+          ? "स्कूल शिक्षा, विश्वविद्यालय, सरकारी परीक्षाओं, प्रवेश परीक्षाओं, करियर कौशल और AI लर्निंग के लिए निःशुल्क-प्रथम मॉड्यूल।"
+          : "Explore free-first courses, structured bilingual lessons, practice MCQs, career skills, and AI course generation in one mobile-friendly platform."
+        }</p>
+        <div class="hero-actions">
+          <button class="btn btn-accent" onclick="setView('school')">${isHi ? "निःशुल्क सीखना शुरू करें" : "Start Free Learning"}</button>
+          <button class="btn" style="background:#fff;color:#1e1b4b;" onclick="setView('govt')">${isHi ? "सरकारी परीक्षा तैयारी" : "Government Exam Prep"}</button>
+          <button class="btn" style="background:rgba(255,255,255,0.15);color:#fff;" onclick="setView('jobs')">${isHi ? "करियर अकादमी" : "Career Academy"}</button>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-chip"><strong>${state.courses.filter(c=>c.status==='Approved').length}</strong><span>${isHi ? "स्वीकृत मॉड्यूल" : "Approved Modules"}</span></div>
+          <div class="stat-chip"><strong>${profile.streakDays || 0}d</strong><span>${isHi ? "दैनिक स्ट्रीक" : "Study Streak"}</span></div>
+          <div class="stat-chip"><strong>${profile.completedCourses.length}</strong><span>${isHi ? "पूर्ण पाठ" : "Completed Lessons"}</span></div>
+          <div class="stat-chip"><strong>EN / हिन्दी</strong><span>${isHi ? "द्विभाषी मोड" : "Bilingual Mode"}</span></div>
+        </div>
+      </section>
+
+      <div class="card">
+        <div class="section-title">
+          <span>${isHi ? "स्मार्ट कोर्स फ़ाइंडर" : "Smart Course Finder"}</span>
+          <span class="muted">${isHi ? "सक्रिय प्रोफ़ाइल:" : "Active Learner:"} <strong>${escapeHTML(profile.name)}</strong></span>
+        </div>
+        <div class="grid-filters">
+          <select id="filterCat" class="btn" onchange="renderCourseCatalog()">
+            <option value="">All Categories</option>
+            <option value="School Education">School Education</option>
+            <option value="Government Exams">Government Exams</option>
+            <option value="Future Skills & AI">Future Skills & AI</option>
+          </select>
+          <select id="filterBoard" class="btn" onchange="renderCourseCatalog()">
+            <option value="">All Boards / Authorities</option>
+            <option value="CBSE / NCERT">CBSE / NCERT</option>
+            <option value="UP Board / NCERT">UP Board / NCERT</option>
+            <option value="SSC / Railway / State PSC">SSC / Railway / State PSC</option>
+            <option value="Wonder Skill Academy">Wonder Skill Academy</option>
+          </select>
+          <input id="filterQuery" class="btn" type="text" placeholder="Search topic, subject, class..." oninput="renderCourseCatalog()">
+        </div>
+        <div id="courseCatalogGrid" class="grid-cards"></div>
+      </div>
+
+      <div id="activeLessonPanel"></div>
+    `;
+    renderCourseCatalog();
+    renderLessonPlayer();
+    return;
+  }
+
+  if (state.activeView === "school") {
+    const schoolCourses = state.courses.filter(c => c.category === "School Education");
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>🏫 School Education (Nursery to Class 12)</span><span class="tag">Board-Isolated Structure</span></div>
+        <p class="muted" style="margin-bottom:12px;">Organized by Board → Class → Subject → Chapter → Topic → Lesson → Practice Test without mixing syllabuses.</p>
+        <div class="grid-cards">
+          ${schoolCourses.map(c => courseCardHTML(c, isHi)).join("") || "<p class='muted'>No school modules available yet.</p>"}
+        </div>
+      </div>
+      <div id="activeLessonPanel"></div>
+    `;
+    renderLessonPlayer();
+    return;
+  }
+
+  if (state.activeView === "university") {
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>🎓 University & Higher Education</span><span class="tag">UG • PG • Diploma • Open</span></div>
+        <p class="muted">Structured across streams (Arts, Science, Commerce, Engineering, Management, Law, Medical, Education, Computer Science) by Degree → Semester → Subject → Unit → Lesson.</p>
+        <div class="disclaimer">Note: Wonder World is an independent free-first learning platform and does not claim official affiliation with any university.</div>
+      </div>
+    `;
+    return;
+  }
+
+  if (state.activeView === "govt") {
+    const govtCourses = state.courses.filter(c => c.category === "Government Exams");
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>🏛️ All-India Government Exam Academy</span><span class="tag">UPSC • State PSC • SSC • Banking • RRB • Defence • Teaching</span></div>
+        <div class="grid-cards">
+          ${govtCourses.map(c => courseCardHTML(c, isHi)).join("")}
+        </div>
+      </div>
+      <div id="activeLessonPanel"></div>
+    `;
+    renderLessonPlayer();
+    return;
+  }
+
+  if (state.activeView === "entrance") {
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>🎯 Entrance Exam Academy</span><span class="tag">NEET • JEE • CUET • CLAT • Polytechnic • Nursing</span></div>
+        <p class="muted">Concept mastery, formula revision, chapter practice, and mock test readiness structured for national and state entrance exams.</p>
+      </div>
+    `;
+    return;
+  }
+
+  if (state.activeView === "jobs") {
+    const skillCourses = state.courses.filter(c => c.category === "Future Skills & AI");
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>💼 Private Job, Career & Future Skills Academy</span><span class="tag">IT • Office • Spoken English • AI</span></div>
+        <p class="muted" style="margin-bottom:12px;">Practical skill building, interview readiness, and AI productivity. Skill courses improve preparation and do not guarantee employment.</p>
+        <div class="grid-cards">
+          ${skillCourses.map(c => courseCardHTML(c, isHi)).join("")}
+        </div>
+      </div>
+      <div id="activeLessonPanel"></div>
+    `;
+    renderLessonPlayer();
+    return;
+  }
+
+  if (state.activeView === "ai-lab") {
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>🤖 AI Course Generation Engine (Pilot & Review Queue)</span><span class="tag">Progressive Batch Generator</span></div>
+        <p class="muted" style="margin-bottom:12px;">Generates structured bilingual pilot modules progressively with duplicate checks and review approval before publishing to learners.</p>
+        <div class="grid-filters">
+          <input id="genSubject" class="btn" type="text" placeholder="Subject (e.g., General Science)">
+          <input id="genTopic" class="btn" type="text" placeholder="Topic (e.g., Chemical Reactions)">
+          <select id="genBoard" class="btn">
+            <option value="CBSE / NCERT">CBSE / NCERT</option>
+            <option value="UP Board / NCERT">UP Board / NCERT</option>
+            <option value="SSC / Railway / State PSC">SSC / Railway / State PSC</option>
+          </select>
+          <button class="btn btn-primary" onclick="generatePilotCourse()">Generate Draft Module</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section-title"><span>Course Review & Approval Queue</span></div>
+        <div class="grid-cards">
+          ${state.courses.map(c => `
+            <div class="course-card">
+              <div>
+                <span class="tag">${escapeHTML(c.status)}</span>
+                <span class="tag">${escapeHTML(c.board)}</span>
+                <h3 style="margin-top:6px;">${escapeHTML(isHi ? c.titleHi : c.titleEn)}</h3>
+                <p class="muted">${escapeHTML(c.subject)} • ${escapeHTML(c.levelOrClass)}</p>
+              </div>
+              <div class="pill-row">
+                <button class="btn" onclick="openCourse('${escapeHTML(c.id)}')">Preview</button>
+                ${c.status !== "Approved" ? `<button class="btn btn-primary" onclick="approveCourse('${escapeHTML(c.id)}')">Approve & Publish</button>` : ""}
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  if (state.activeView === "dashboard") {
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title"><span>📊 Student Dashboard — ${escapeHTML(profile.name)}</span><span class="tag">Streak: ${profile.streakDays} Days</span></div>
+        <div class="grid-cards">
+          <div class="course-card">
+            <div><div class="muted">Completed Courses</div><h2 style="font-size:2rem;">${profile.completedCourses.length}</h2></div>
+          </div>
+          <div class="course-card">
+            <div><div class="muted">Bookmarked Modules</div><h2 style="font-size:2rem;">${profile.bookmarkedCourses.length}</h2></div>
+          </div>
+          <div class="course-card">
+            <div><div class="muted">Practice Attempts</div><h2 style="font-size:2rem;">${profile.quizHistory.length}</h2></div>
+          </div>
+        </div>
+        <div class="pill-row" style="margin-top:16px;">
+          <button class="btn btn-primary" onclick="exportBackupJSON()">Export Learner Data (JSON)</button>
+          <label class="btn">Import JSON <input type="file" accept=".json" style="display:none" onchange="importBackupJSON(event)"></label>
+        </div>
+      </div>
+    `;
+  }
+
+  if (state.activeView === "boards2027") {
+    const now = new Date();
+    const cbseStart = new Date("2027-02-16T10:30:00+05:30");
+    const upStart = new Date("2027-02-05T08:30:00+05:30");
+    const daysToCbse = Math.max(0, Math.ceil((cbseStart - now) / (1000 * 60 * 60 * 24)));
+    const daysToUp = Math.max(0, Math.ceil((upStart - now) / (1000 * 60 * 60 * 24)));
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title">
+          <span>📅 2027 Board Exam Tracker (CBSE & UPMSP)</span>
+          <span class="tag">Updated Nov 2026</span>
+        </div>
+        <div class="grid-cards">
+          <div class="course-card">
+            <div>
+              <span class="tag">CBSE 2027</span>
+              <h3 style="margin-top:6px;">Class 10 & Class 12 Board Schedule</h3>
+              <p class="muted" style="margin-top:6px;">Starts <strong>16 February 2027</strong> at <strong>10:30 AM</strong> (Class 10 through 9 March 2027; Class 12 through 9 April 2027).</p>
+              <p class="muted" style="margin-top:4px;">Countdown from today: <strong>${daysToCbse} days</strong></p>
+            </div>
+          </div>
+          <div class="course-card">
+            <div>
+              <span class="tag">UPMSP 2027</span>
+              <h3 style="margin-top:6px;">UP Board High School & Intermediate</h3>
+              <p class="muted" style="margin-top:6px;">Written exams from <strong>5 February to 24 February 2027</strong> in two shifts (8:30 AM – 11:45 AM & 2:00 PM – 5:15 PM).</p>
+              <p class="muted" style="margin-top:4px;">Countdown from today: <strong>${daysToUp} days</strong></p>
+            </div>
+          </div>
+        </div>
+        <div class="disclaimer">Always verify subject codes, practical dates, and any official circulars on cbse.gov.in and upmsp.edu.in.</div>
+      </div>
+    `;
+    return;
+  }
+
+  if (state.activeView === "cbt") {
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title">
+          <span>⏱️ Live CBT Mock Test Simulator</span>
+          <span class="tag">Negative Marking Enabled</span>
+        </div>
+        <div class="grid-filters">
+          <select id="cbtPattern" class="btn">
+            <option value="2.0:0.5">SSC / Railway / State (+2 / -0.50)</option>
+            <option value="4.0:1.0">NEET / JEE Style (+4 / -1.00)</option>
+            <option value="1.0:0.0">Practice Mode (+1 / 0.00)</option>
+          </select>
+          <button class="btn btn-primary" onclick="submitCBTTest()">Submit & Score Mock</button>
+        </div>
+        <div id="cbtQuestionsBox"></div>
+        <div id="cbtResultBox" style="margin-top:14px;"></div>
+      </div>
+    `;
+    renderCBTQuestions();
+    return;
+  }
+
+
+  if (state.activeView === "revision") {
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title">
+          <span>⚡ Rapid Revision Cards & STEM / Exam Formula Vault</span>
+          <span class="tag">Active Flip & Quick Check</span>
+        </div>
+        <div class="grid-filters">
+          <select id="revTrackFilter" class="btn" onchange="renderRevisionCards()">
+            <option value="">All Tracks</option>
+            <option value="Science">Science & Physics</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="Polity & GK">Polity & GK</option>
+            <option value="AI & Skills">AI & Digital Skills</option>
+          </select>
+          <input id="revSearchInput" class="btn" type="text" placeholder="Search formula, law, article..." oninput="renderRevisionCards()">
+        </div>
+        <div id="revisionCardsGrid" class="grid-cards"></div>
+      </div>
+    `;
+    renderRevisionCards();
+    return;
+  }
+
+
+  if (state.activeView === "planner") {
+    const todayStr = localDateKey();
+    const doneToday = profile.lastStreakDate === todayStr;
+    const tasks = Array.isArray(profile.studyTasks) ? profile.studyTasks : [
+      { id: "t1", text: "Complete 1 bilingual concept lesson + notes", done: false },
+      { id: "t2", text: "Solve 10 practice MCQs or 1 CBT mock drill", done: false },
+      { id: "t3", text: "Revise 2 formula / revision vault cards", done: false }
+    ];
+    if (!Array.isArray(profile.studyTasks)) {
+      profile.studyTasks = tasks;
+      saveState();
+    }
+
+    vp.innerHTML = `
+      <div class="card">
+        <div class="section-title">
+          <span>🗓️ Daily Study Planner & Streak — ${escapeHTML(profile.name)}</span>
+          <span class="tag">🔥 Streak: ${profile.streakDays || 0} Days</span>
+        </div>
+        <p class="muted" style="margin-bottom:12px;">Track daily study tasks and increment your learning streak once per calendar day for <strong>${escapeHTML(profile.name)}</strong>.</p>
+        <div class="pill-row" style="margin-bottom:14px;">
+          <button class="btn btn-accent" onclick="claimDailyStreak('${todayStr}')" ${doneToday ? "disabled" : ""}>
+            ${doneToday ? "✓ Today's Streak Claimed" : "+ Claim Today's Streak"}
+          </button>
+          <button class="btn" onclick="resetDailyTasks()">Reset Daily Checklist</button>
+        </div>
+        <div id="plannerTasksBox">
+          ${tasks.map(t => `
+            <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;margin:8px 0;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);cursor:pointer;">
+              <input type="checkbox" ${t.done ? "checked" : ""} onchange="togglePlannerTask('${escapeHTML(t.id)}')">
+              <span style="${t.done ? "text-decoration:line-through;opacity:0.7;" : ""}">${escapeHTML(t.text)}</span>
+            </label>
+          `).join("")}
+        </div>
+        <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+          <input id="newPlannerTaskInput" class="btn" style="flex:1;min-width:220px;" type="text" placeholder="Add a custom study goal for today...">
+          <button class="btn btn-primary" onclick="addPlannerTask()">+ Add Task</button>
+        </div>
+      </div>
+    `;
+    return;
+  }
+}
+
+function courseCardHTML(c, isHi) {
+  const profile = getProfile();
+  const done = profile.completedCourses.includes(c.id);
+  const fav = profile.bookmarkedCourses.includes(c.id);
+  return `
+    <div class="course-card">
+      <div>
+        <span class="tag">${escapeHTML(c.board)}</span>
+        <span class="tag">${escapeHTML(c.levelOrClass)}</span>
+        ${done ? `<span class="tag" style="background:#dcfce7;color:#166534;">✓ Completed</span>` : ""}
+        <h3 style="margin-top:6px;margin-bottom:6px;">${escapeHTML(isHi ? c.titleHi : c.titleEn)}</h3>
+        <p class="muted">${escapeHTML(isHi ? c.summaryHi : c.summaryEn)}</p>
+      </div>
+      <div class="pill-row">
+        <button class="btn btn-primary" onclick="openCourse('${escapeHTML(c.id)}')">${isHi ? "पाठ खोलें" : "Open Lesson"}</button>
+        <button class="btn" onclick="toggleBookmark('${escapeHTML(c.id)}')">${fav ? "★ Saved" : "☆ Save"}</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderCourseCatalog() {
+  const grid = document.getElementById("courseCatalogGrid");
+  if (!grid) return;
+  const cat = document.getElementById("filterCat")?.value || "";
+  const board = document.getElementById("filterBoard")?.value || "";
+  const q = (document.getElementById("filterQuery")?.value || "").trim().toLowerCase();
+  const isHi = state.lang === "hi";
+
+  const filtered = state.courses.filter(c => {
+    if (c.status !== "Approved") return false;
+    if (cat && c.category !== cat) return false;
+    if (board && c.board !== board) return false;
+    if (q) {
+      const hay = `${c.titleEn} ${c.titleHi} ${escapeHTML(c.subject)} ${escapeHTML(c.levelOrClass)} ${escapeHTML(c.board)}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  grid.innerHTML = filtered.length
+    ? filtered.map(c => courseCardHTML(c, isHi)).join("")
+    : `<p class="muted">No matching courses found. Try clearing a filter.</p>`;
+}
+
+
+function speakLessonText() {
+  const course = state.courses.find(c => c.id === selectedCourseId) || state.courses[0];
+  if (!course) return;
+  if (!("speechSynthesis" in window)) {
+    showToast("Text-to-Speech is not supported in this browser.");
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const isHi = state.lang === "hi";
+  const text = `${isHi ? course.titleHi : course.titleEn}. ${isHi ? course.lessonHi : course.lessonEn}`;
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = isHi ? "hi-IN" : "en-IN";
+  window.speechSynthesis.speak(utter);
+  showToast(isHi ? "पाठ ऑडियो शुरू किया गया" : "Reading lesson aloud...");
+}
+
+function stopLessonSpeech() {
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+    showToast("Audio stopped.");
+  }
+}
+
+function printWorksheet() {
+  window.print();
+}
+
+function renderLessonPlayer() {
+  const panel = document.getElementById("activeLessonPanel");
+  if (!panel) return;
+  const course = state.courses.find(c => c.id === selectedCourseId) || state.courses[0];
+  if (!course) return;
+  const isHi = state.lang === "hi";
+
+  panel.innerHTML = `
+    <div class="card">
+      <div class="section-title">
+        <span>📖 ${escapeHTML(isHi ? course.titleHi : course.titleEn)}</span>
+        <div class="pill-row no-print"><button class="btn" onclick="speakLessonText()">🔊 ${isHi ? "सुनें" : "Listen"}</button><button class="btn" onclick="stopLessonSpeech()">⏹ ${isHi ? "रोकें" : "Stop"}</button><button class="btn" onclick="printWorksheet()">🖨️ ${isHi ? "प्रिंट" : "Print"}</button><button class="btn btn-primary" onclick="markCourseCompleted('${escapeHTML(course.id)}')">${isHi ? "पूर्ण अंकित करें" : "Mark Lesson Complete"}</button></div>
+      </div>
+      <p style="margin-bottom:10px;"><strong>${isHi ? "अवधारणा:" : "Concept:"}</strong> ${escapeHTML(isHi ? course.lessonHi : course.lessonEn)}</p>
+      <p class="muted" style="margin-bottom:14px;"><strong>${isHi ? "उदाहरण:" : "Example:"}</strong> ${escapeHTML(isHi ? course.exampleHi : course.exampleEn)}</p>
+      ${(course.mcqs || []).map((m, idx) => `
+        <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+          <p><strong>Q${idx + 1}.</strong> ${escapeHTML(isHi ? m.qHi : m.qEn)}</p>
+          ${m.opts.map((opt, oIdx) => `
+            <button class="mcq-opt" onclick="checkMCQ(this, '${escapeHTML(course.id)}', ${idx}, ${oIdx}, ${m.ans})">${escapeHTML(opt)}</button>
+          `).join("")}
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+function checkMCQ(btn, courseId, qIdx, chosen, ans) {
+  const parent = btn.parentElement;
+  parent.querySelectorAll(".mcq-opt").forEach(b => b.disabled = true);
+  const correct = chosen === ans;
+  btn.classList.add(correct ? "correct" : "wrong");
+  const profile = getProfile();
+  profile.quizHistory.push({ courseId, qIdx, correct, at: new Date().toISOString() });
+  saveState();
+  showToast(correct ? "Correct answer! Progress recorded." : "Not quite—review the concept above.");
+}
+
+function openCourse(id) {
+  selectedCourseId = id;
+  if (!["home", "school", "govt", "jobs"].includes(state.activeView)) {
+    state.activeView = "home";
+  }
+  renderView();
+  document.getElementById("activeLessonPanel")?.scrollIntoView({ behavior: "smooth" });
+}
+
+function toggleBookmark(id) {
+  const p = getProfile();
+  const idx = p.bookmarkedCourses.indexOf(id);
+  if (idx >= 0) p.bookmarkedCourses.splice(idx, 1);
+  else p.bookmarkedCourses.push(id);
+  saveState();
+  renderView();
+  showToast("Bookmark updated.");
+}
+
+function markCourseCompleted(id) {
+  const p = getProfile();
+  if (!p.completedCourses.includes(id)) p.completedCourses.push(id);
+  saveState();
+  renderView();
+  showToast("Course marked completed for " + p.name + "!");
+}
+
+function generatePilotCourse() {
+  const subject = (document.getElementById("genSubject")?.value || "General Studies").trim();
+  const topic = (document.getElementById("genTopic")?.value || "Core Concepts").trim();
+  const board = document.getElementById("genBoard")?.value || "CBSE / NCERT";
+  const duplicate = state.courses.some(c => c.titleEn.toLowerCase() === topic.toLowerCase() && c.board === board);
+  if (duplicate) {
+    showToast("A module with this topic and board already exists.");
+    return;
+  }
+  const newId = "c_ai_" + Date.now();
+  state.courses.unshift({
+    id: newId,
+    category: board.includes("SSC") ? "Government Exams" : "School Education",
+    board,
+    state: "All India",
+    levelOrClass: "Pilot Module",
+    subject,
+    medium: "Bilingual (EN + HI)",
+    level: "Structured",
+    status: "Awaiting Review",
+    version: "v0.1-draft",
+    titleEn: topic,
+    titleHi: `${topic} (हिंदी सारांश)`,
+    summaryEn: `Structured bilingual pilot lesson on ${topic} under ${subject}.`,
+    summaryHi: `${subject} के अंतर्गत ${topic} पर संरचित द्विभाषी मॉड्यूल।`,
+    lessonEn: `Core principles and step-by-step understanding of ${topic}.`,
+    lessonHi: `${topic} के मुख्य सिद्धांत और चरणबद्ध समझ।`,
+    exampleEn: `Worked study example for ${topic}.`,
+    exampleHi: `${topic} का हल किया गया उदाहरण।`,
+    mcqs: [
+      {
+        qEn: `Key concept check for ${topic}:`,
+        qHi: `${topic} की मुख्य अवधारणा जांचें:`,
+        opts: ["Core concept verified", "Unrelated term", "Incorrect rule", "None of these"],
+        ans: 0
+      }
+    ]
+  });
+  saveState();
+  renderView();
+  showToast("Draft created in Review Queue.");
+}
+
+function approveCourse(id) {
+  const c = state.courses.find(item => item.id === id);
+  if (!c) return;
+  c.status = "Approved";
+  c.version = "v1.0";
+  saveState();
+  renderView();
+  showToast("Course approved and published!");
+}
+
+function downloadBlob(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  a.style.display = "none";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportBackupJSON() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json;charset=utf-8" });
+  downloadBlob(blob, "wonder-world-bharat-backup.json");
+  showToast("JSON backup downloaded.");
+}
+
+function importBackupJSON(e) {
+  const file = e.target.files?.[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const data = JSON.parse(reader.result);
+      if (data && typeof data === "object" && !Array.isArray(data) &&
+          data.profiles && typeof data.profiles === "object" && !Array.isArray(data.profiles) &&
+          Array.isArray(data.courses)) {
+        const profiles = Object.fromEntries(Object.entries(data.profiles).map(([id, p]) => [id, {
+          ...p,
+          id: p?.id || id,
+          name: String(p?.name || "Learner"),
+          target: String(p?.target || "General Learning"),
+          completedCourses: Array.isArray(p?.completedCourses) ? p.completedCourses : [],
+          bookmarkedCourses: Array.isArray(p?.bookmarkedCourses) ? p.bookmarkedCourses : [],
+          quizHistory: Array.isArray(p?.quizHistory) ? p.quizHistory : [],
+          streakDays: Number.isFinite(Number(p?.streakDays)) ? Number(p.streakDays) : 0
+        }]));
+        if (!Object.keys(profiles).length) throw new Error("No learner profiles found");
+        state = { ...structuredClone(DEFAULT_STATE), ...data, profiles,
+          activeProfileId: profiles[data.activeProfileId] ? data.activeProfileId : Object.keys(profiles)[0] };
+        saveState();
+        renderView();
+        showToast("Backup restored successfully.");
+      } else {
+        showToast("Invalid backup file structure.");
+      }
+    } catch {
+      showToast("Could not parse JSON file.");
+    }
+  };
+  reader.readAsText(file);
+}
+
+function downloadSelfHTML5() {
+  const html = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+  const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+  downloadBlob(blob, "wonder-world-bharat-learning-network.html");
+  showToast("Standalone HTML5 file downloaded!");
+}
+
+function setView(view) {
+  state.activeView = view;
+  saveState();
+  renderView();
+}
+
+document.getElementById("mainNav").addEventListener("click", (e) => {
+  const btn = e.target.closest(".nav-pill");
+  if (btn?.dataset.view) setView(btn.dataset.view);
+});
+
+document.getElementById("langToggleBtn").addEventListener("click", () => {
+  state.lang = state.lang === "en" ? "hi" : "en";
+  saveState();
+  renderView();
+  showToast(state.lang === "hi" ? "भाषा हिंदी में बदली गई" : "Switched to English");
+});
+
+document.getElementById("themeToggleBtn").addEventListener("click", () => {
+  state.darkMode = !state.darkMode;
+  saveState();
+  renderView();
+});
+
+document.getElementById("profileSelect").addEventListener("change", (e) => {
+  state.activeProfileId = e.target.value;
+  saveState();
+  renderView();
+});
+
+document.getElementById("newProfileBtn").addEventListener("click", () => {
+  const name = prompt("Enter new learner name:");
+  if (!name || !name.trim()) return;
+  const target = prompt("Enter learning goal (e.g., Class 8, Class 12, SSC, CUET):", "General Learning") || "General Learning";
+  const id = "learner_" + Date.now();
+  state.profiles[id] = {
+    id,
+    name: name.trim(),
+    target: target.trim(),
+    completedCourses: [],
+    bookmarkedCourses: [],
+    quizHistory: [],
+    streakDays: 1
+  };
+  state.activeProfileId = id;
+  saveState();
+  renderView();
+  showToast("Created profile for " + name.trim());
+});
+
+document.getElementById("downloadSelfBtn").addEventListener("click", downloadSelfHTML5);
+
+// Progressive Web App: the service worker is a separate same-origin file for reliable offline caching.
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js", { scope: "./" })
+      .then(() => { const badge = document.getElementById("statusBadge"); if (badge) badge.textContent = "PWA Ready • Offline Cache Enabled"; })
+      .catch(error => console.warn("PWA offline setup unavailable:", error));
+  });
+}
+
+const versionLabel = document.getElementById("appVersionLabel");
+if (versionLabel) versionLabel.textContent = APP_VERSION;
+renderView();
+</script>
+</body>
+</html>

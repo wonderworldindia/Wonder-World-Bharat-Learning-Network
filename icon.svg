@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wonder World Bharat Learning Network">
+  <defs>
+    <linearGradient id="wwGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="55%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#wwGrad)"/>
+  <circle cx="256" cy="236" r="118" fill="none" stroke="#facc15" stroke-width="22"/>
+  <line x1="256" y1="118" x2="256" y2="354" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <line x1="138" y1="236" x2="374" y2="236" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <line x1="173" y1="153" x2="339" y2="319" stroke="#e9d5ff" stroke-width="12" stroke-linecap="round"/>
+  <line x1="339" y1="153" x2="173" y2="319" stroke="#e9d5ff" stroke-width="12" stroke-linecap="round"/>
+  <rect x="128" y="384" width="256" height="18" rx="9" fill="#ffffff"/>
+  <rect x="168" y="416" width="176" height="14" rx="7" fill="#fde047"/>
+</svg>

@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#ff7eb6" />
+  <meta name="description" content="Dhanushree Wonder World Master V7 — unified newborn care, routine, growth, sensory, nutrition, vaccination, memory and SOS hub." />
+  <title>🌸 Dhanushree Wonder World V6.0 — Complete Newborn Care, Daily Routine Planner, SOS & Sensory Hub</title>
+  <style>
+    :root {
+      --pink: #ff7eb6;
+      --pink-deep: #d63384;
+      --purple: #8b5cf6;
+      --purple-deep: #5b21b6;
+      --sky: #38bdf8;
+      --sky-deep: #0284c7;
+      --mint: #34d399;
+      --mint-deep: #059669;
+      --gold: #fbbf24;
+      --gold-deep: #b45309;
+      --bg: linear-gradient(180deg, #fff5fa 0%, #f5f3ff 50%, #ecfdf5 100%);
+      --card: #ffffff;
+      --ink: #1e1b4b;
+      --muted: #5b557a;
+      --border: #f3e8ff;
+      --shadow: 0 10px 25px rgba(139, 92, 246, 0.12);
+    }
+    body.night-mode {
+      --bg: linear-gradient(180deg, #09090b 0%, #18181b 100%);
+      --card: #18181b;
+      --ink: #f4f4f5;
+      --muted: #a1a1aa;
+      --border: #27272a;
+      --shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      padding-bottom: 70px;
+      transition: background 0.3s, color 0.3s;
+    }
+    .eco-bar {
+      background: linear-gradient(90deg, #4c1d95, #831843);
+      color: #fff;
+      padding: 8px 14px;
+      font-size: 0.82rem;
+    }
+    .eco-inner {
+      max-width: 1180px;
+      margin: 0 0;
+      margin-left: auto;
+      margin-right: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .eco-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .eco-pill {
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.15);
+      font-weight: 700;
+      font-size: 0.78rem;
+    }
+    .eco-pill.active {
+      background: #ffd166;
+      color: #2b2440;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--card);
+      border-bottom: 3px solid #fbcfe8;
+      padding: 12px 16px;
+      box-shadow: 0 4px 16px rgba(214, 51, 132, 0.08);
+    }
+    body.night-mode header { border-bottom-color: #3f3f46; }
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-icon {
+      width: 50px; height: 50px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      display: grid; place-items: center;
+      font-size: 26px; color: #fff;
+      box-shadow: 0 6px 14px rgba(139, 92, 246, 0.3);
+    }
+    .brand-title { font-size: 1.15rem; font-weight: 800; color: var(--purple-deep); }
+    body.night-mode .brand-title { color: #f472b6; }
+    .brand-sub { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+    .controls { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .btn-chip {
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 2px solid #e9d5ff;
+      background: #faf5ff;
+      color: var(--purple-deep);
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    body.night-mode .btn-chip {
+      background: #27272a;
+      border-color: #3f3f46;
+      color: #e4e4e7;
+    }
+    .btn-chip.primary {
+      background: linear-gradient(135deg, var(--pink-deep), var(--purple));
+      color: #fff;
+      border-color: transparent;
+    }
+    .btn-chip.sos {
+      background: #dc2626;
+      color: #fff;
+      border-color: transparent;
+    }
+    .nav-tabs {
+      max-width: 1180px;
+      margin: 12px auto 0;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      padding: 9px 14px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--pink), var(--purple));
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 6px 14px rgba(214, 51, 132, 0.25);
+    }
+    .container {
+      max-width: 1180px;
+      margin: 18px auto;
+      padding: 0 16px;
+    }
+    .view { display: none; animation: fadeIn 0.25s ease; }
+    .view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .card {
+      background: var(--card);
+      border-radius: 22px;
+      padding: 18px;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #fff0f7 0%, #f3e8ff 50%, #e0f2fe 100%);
+      border: 3px solid #fbcfe8;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 16px;
+      align-items: center;
+    }
+    body.night-mode .hero {
+      background: linear-gradient(135deg, #1f1629 0%, #1e1b38 100%);
+      border-color: #4c1d95;
+    }
+    @media (max-width: 768px) { .hero { grid-template-columns: 1fr; } }
+    .hero h1 { margin: 0 0 8px; font-size: 1.5rem; color: var(--pink-deep); }
+    body.night-mode .hero h1 { color: #f472b6; }
+    .hero p { margin: 0 0 12px; color: var(--muted); font-size: 0.94rem; line-height: 1.5; }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat-box {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+      border: 2px solid var(--border);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .stat-num { font-size: 1.45rem; font-weight: 900; color: var(--purple-deep); }
+    body.night-mode .stat-num { color: #c084fc; }
+    .stat-lbl { font-size: 0.78rem; font-weight: 700; color: var(--muted); margin-top: 4px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    h2.sec-title {
+      margin: 0 0 12px;
+      font-size: 1.18rem;
+      color: var(--purple-deep);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    body.night-mode h2.sec-title { color: #e879f9; }
+    .form-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+    input, select, textarea {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 2px solid #e9d5ff;
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: #faf5ff;
+      color: #1e1b4b;
+      flex: 1;
+      min-width: 140px;
+    }
+    body.night-mode input, body.night-mode select {
+      background: #27272a;
+      border-color: #3f3f46;
+      color: #f4f4f5;
+    }
+    button.action-btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, var(--purple), var(--pink-deep));
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    button.action-btn.mint { background: linear-gradient(135deg, var(--mint-deep), var(--sky-deep)); }
+    button.action-btn.gold { background: linear-gradient(135deg, #f59e0b, #d97706); }
+    button.action-btn.sky { background: linear-gradient(135deg, #0284c7, #2563eb); }
+    button.action-btn.red { background: linear-gradient(135deg, #dc2626, #991b1b); }
+    .log-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      background: #faf5ff;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      border-left: 4px solid var(--pink);
+      font-size: 0.88rem;
+      color: #1e1b4b;
+    }
+    body.night-mode .log-item {
+      background: #27272a;
+      color: #f4f4f5;
+    }
+    .del-btn {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.78rem;
+    }
+    .timer-box {
+      background: linear-gradient(135deg, #ecfeff, #f0f9ff);
+      border: 2px solid #bae6fd;
+      border-radius: 18px;
+      padding: 16px;
+      text-align: center;
+      color: #0f172a;
+    }
+    body.night-mode .timer-box {
+      background: #172554;
+      border-color: #1d4ed8;
+      color: #f8fafc;
+    }
+    .timer-clock {
+      font-size: 2.3rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: #0369a1;
+      margin: 6px 0;
+    }
+    body.night-mode .timer-clock { color: #38bdf8; }
+    .sensory-stage {
+      width: 100%;
+      min-height: 290px;
+      border-radius: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      transition: 0.3s;
+      border: 4px solid #1e1b4b;
+      text-align: center;
+    }
+    .sensory-black { background: #09090b; color: #ffffff; }
+    .sensory-white { background: #ffffff; color: #09090b; }
+    .sensory-red { background: #dc2626; color: #ffffff; }
+    .lullaby-card {
+      border-radius: 18px;
+      padding: 16px;
+      background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+      border: 2px solid #ddd6fe;
+      text-align: center;
+      color: #1e1b4b;
+    }
+    body.night-mode .lullaby-card {
+      background: #27272a;
+      border-color: #3f3f46;
+      color: #f4f4f5;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      background: #f8fafc;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      border: 1px solid #e2e8f0;
+      cursor: pointer;
+      color: #1e293b;
+    }
+    body.night-mode .check-item {
+      background: #27272a;
+      border-color: #3f3f46;
+      color: #f4f4f5;
+    }
+    .check-item input[type="checkbox"] {
+      width: 20px; height: 20px; flex: none; accent-color: var(--pink-deep);
+    }
+    .badge-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      background: #fef3c7;
+      color: #92400e;
+    }
+    .alert-box {
+      background: #fff1f2;
+      border: 2px solid #fecdd3;
+      color: #9f1239;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    .memory-card {
+      background: #fffdf7;
+      border: 2px solid #fde68a;
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 10px;
+      color: #1e1b4b;
+    }
+    body.night-mode .memory-card {
+      background: #27272a;
+      border-color: #78350f;
+      color: #f4f4f5;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1e1b4b;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      z-index: 99;
+      display: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .chart-bar-wrap {
+      display: flex;
+      align-items: flex-end;
+      gap: 12px;
+      height: 140px;
+      padding: 14px;
+      background: #faf5ff;
+      border-radius: 16px;
+      border: 2px solid #e9d5ff;
+    }
+    body.night-mode .chart-bar-wrap {
+      background: #27272a;
+      border-color: #3f3f46;
+    }
+    .chart-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      justify-content: flex-end;
+    }
+    .chart-bar {
+      width: 100%;
+      max-width: 44px;
+      border-radius: 8px 8px 0 0;
+      transition: height 0.4s ease;
+    }
+    .sibling-card {
+      background: linear-gradient(135deg, #fdf4ff, #eff6ff);
+      border: 2px solid #e9d5ff;
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+      color: #1e1b4b;
+    }
+    body.night-mode .sibling-card {
+      background: #27272a;
+      border-color: #4c1d95;
+      color: #f4f4f5;
+    }
+    .remedy-box {
+      background: #f0fdf4;
+      border: 2px solid #bbf7d0;
+      border-radius: 16px;
+      padding: 14px;
+      color: #14532d;
+      margin-top: 10px;
+    }
+    body.night-mode .remedy-box {
+      background: #052e16;
+      border-color: #166534;
+      color: #dcfce7;
+    }
+    .routine-slot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 8px;
+      color: #1e293b;
+    }
+    body.night-mode .routine-slot {
+      background: #27272a;
+      border-color: #3f3f46;
+      color: #f4f4f5;
+    }
+    @media print {
+      .eco-bar, header, .action-btn, .del-btn, .controls { display: none !important; }
+      .view { display: block !important; }
+      body { background: #fff; color: #000; }
+    }
+  
+    .muted-note { color:var(--muted); font-size:.82rem; margin:0 0 12px; }
+    .legacy-care-reference { border-style:dashed; }
+    @media print { .legacy-care-reference { break-inside:avoid; } }
+  </style>
+</head>
+<body>
+
+  <!-- Ecosystem Bar -->
+  <div class="eco-bar">
+    <div class="eco-inner">
+      <span class="eco-pill active">MASTER V7.0 • MERGED V1–V6 • SINGLE DATASET</span>
+      <div>✨ <strong>Manushree Wonder World Ecosystem V6.0</strong> • Vishwa Tech Group</div>
+      <div class="eco-badges">
+        <span class="eco-pill">🍬 Manushree Candy Garden</span>
+        <span class="eco-pill">🌊 Shree Ocean Discovery</span>
+        <span class="eco-pill active">👶🌸 Dhanushree Newborn Hub V6.0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon">👶🌸</div>
+        <div>
+          <div class="brand-title">Dhanushree Wonder World MASTER V7.0 (धनुश्री संसार)</div>
+          <div class="brand-sub">Unified V1–V6 Hub • One Master Backup • Duplicate-Free Modules</div>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="btn-chip sos" onclick="switchTab('sos', document.querySelectorAll('.tab-btn')[8])">🚨 Doctor & SOS</button>
+        <button class="btn-chip" onclick="toggleNightMode()" id="nightBtn">🌙 Night Mode</button>
+        <button class="btn-chip" onclick="toggleLang()" id="langBtn">🌐 हिन्दी / EN</button>
+        <button class="btn-chip" onclick="exportData()">💾 Backup</button>
+        <label class="btn-chip" style="cursor:pointer;">
+          📂 Restore
+          <input type="file" accept=".json" onchange="importData(event)" style="display:none;" />
+        </label>
+        <button class="btn-chip" onclick="window.print()">🖨️ Print</button>
+        <button class="btn-chip primary" onclick="speakBlessing()">🔊 Blessings</button>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs">
+      <button class="tab-btn active" onclick="switchTab('home', this)">🏠 Overview & Family</button>
+      <button class="tab-btn" onclick="switchTab('routine', this)">🗓️ Daily Routine Planner</button>
+      <button class="tab-btn" onclick="switchTab('tracker', this)">⏱️ Care Timer & Drops</button>
+      <button class="tab-btn" onclick="switchTab('sensory', this)">👁️ Sensory & Brain Lab</button>
+      <button class="tab-btn" onclick="switchTab('lullaby', this)">🎶 Raga Dhanushree & Sleep</button>
+      <button class="tab-btn" onclick="switchTab('vaccine', this)">💉 Vaccine & Milestones</button>
+      <button class="tab-btn" onclick="switchTab('nutrition', this)">🥣 Maa Diet & 6m+ Food</button>
+      <button class="tab-btn" onclick="switchTab('memories', this)">📖 Memory Diary</button>
+      <button class="tab-btn" onclick="switchTab('sos', this)">🚨 Doctor, Cry Helper & Kit</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. HOME & FAMILY OVERVIEW TAB -->
+    <section id="view-home" class="view active">
+      <div class="card hero">
+        <div>
+          <span class="badge-tag">🎉 Born: 30 November 2026 • Welcome Little Angel</span>
+          <h1 id="heroTitle">नन्ही परी धनुश्री (Dhanushree) का हार्दिक स्वागत है! 🌸</h1>
+          <p id="heroDesc">
+            मनुश्री और श्री के साथ आज धनुश्री के जुड़ने से परिवार और Wonder World दोनों संपूर्ण हो गए हैं। V6.0 में <strong>Custom Daily Routine Planner (सुबह-दोपहर-रात की दिनचर्या)</strong>, <strong>Live Feed/Sleep Timer</strong>, <strong>Pediatrician SOS</strong>, <strong>Cry Soother Helper</strong> और <strong>Sensory Lab</strong> शामिल हैं।
+          </p>
+          <div class="form-row">
+            <button class="action-btn" onclick="switchTab('routine', document.querySelectorAll('.tab-btn')[1])">🗓️ Daily Routine Planner</button>
+            <button class="action-btn mint" onclick="switchTab('tracker', document.querySelectorAll('.tab-btn')[2])">⏱️ Open Care & Drops Tracker</button>
+            <button class="action-btn gold" onclick="switchTab('sensory', document.querySelectorAll('.tab-btn')[3])">👁️ Visual Flashcards</button>
+          </div>
+        </div>
+        <div class="stat-box" style="background: linear-gradient(135deg, #fdf2f8, #ede9fe); border: 2px solid #f9a8d4; color:#1e1b4b;">
+          <div style="font-size: 3.4rem;">👶👑</div>
+          <div style="font-weight: 900; font-size: 1.2rem; color: #831843; margin-top: 6px;">Dhanushree</div>
+          <div style="font-size: 0.84rem; color: #5b21b6; font-weight: 700; margin-top: 4px;" id="ageDisplay">Age: Day 1 (Newborn)</div>
+          <div style="margin-top: 8px; font-size: 0.78rem; color: #059669; font-weight:800;" id="nextFeedAlert">
+            🍼 Next Feed Reminder: Every 2–3 Hours
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Dashboard Stats -->
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-num" id="statFeeds">0</div>
+          <div class="stat-lbl">🍼 Feeds Logged</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statDiapers">0</div>
+          <div class="stat-lbl">🧷 Diaper Changes</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statDrops">0</div>
+          <div class="stat-lbl">💧 Drops / Medicine</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statVaccines">1 / 7</div>
+          <div class="stat-lbl">💉 Vaccines Done</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statMemories">1</div>
+          <div class="stat-lbl">📖 Sweet Memories</div>
+        </div>
+      </div>
+
+      <!-- Wonder World Sibling Bonding Zone -->
+      <div class="card">
+        <h2 class="sec-title">👨‍👩‍👧‍👧 Wonder World Sibling Love & Helper Zone (मनुश्री व श्री के लिए)</h2>
+        <div class="grid-3">
+          <div class="sibling-card">
+            <div style="font-size:2.2rem;">🍬👑</div>
+            <strong>Didi Manushree</strong>
+            <p style="font-size:0.82rem; color:var(--muted); margin:6px 0;">बड़ी दीदी की प्यारी मुस्कान और लोरी गाकर धनुश्री को हँसाना!</p>
+            <button class="action-btn" style="padding:6px 12px; font-size:0.78rem;" onclick="logSiblingLove('Didi Manushree sang a sweet song!')">❤️ Log Didi's Love</button>
+          </div>
+          <div class="sibling-card">
+            <div style="font-size:2.2rem;">🌊🐬</div>
+            <strong>Shree</strong>
+            <p style="font-size:0.82rem; color:var(--muted); margin:6px 0;">प्यारे भैया/बहन श्री के साथ नन्ही धनुश्री की मज़ेदार बातें और खिलौने!</p>
+            <button class="action-btn sky" style="padding:6px 12px; font-size:0.78rem;" onclick="logSiblingLove('Shree played gently with Dhanushree!')">🌟 Log Shree's Love</button>
+          </div>
+          <div class="sibling-card">
+            <div style="font-size:2.2rem;">👶🌸</div>
+            <strong>Little Dhanushree</strong>
+            <p style="font-size:0.82rem; color:var(--muted); margin:6px 0;">परिवार की सबसे नन्ही परी — सबकी दुलारी और आंखों का तारा!</p>
+            <button class="action-btn gold" style="padding:6px 12px; font-size:0.78rem;" onclick="speakBlessing()">🔊 Blessings</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DAILY ROUTINE PLANNER TAB (NEW IN V6.0) -->
+    <section id="view-routine" class="view">
+      <div class="card">
+        <h2 class="sec-title">🗓️ Dhanushree Daily Care Routine Planner (दैनिक दिनचर्या)</h2>
+        <p style="font-size:0.85rem; color:var(--muted); margin-top:0;">
+          नवजात शिशु के लिए लचीली (flexible) दिनचर्या बनाएं और पूरा होने पर टिक करें। आप अपनी ज़रूरत के हिसाब से नया समय/कार्य भी जोड़ सकते हैं:
+        </p>
+        <div class="form-row">
+          <input type="text" id="routineTime" placeholder="Time (e.g. 08:00 AM)" />
+          <input type="text" id="routineTask" placeholder="Care Task (e.g. Sun Bath & Oil Massage)" />
+          <button class="action-btn mint" onclick="addRoutineSlot()">➕ Add Routine</button>
+        </div>
+        <div id="routineList"></div>
+      </div>
+    </section>
+
+    <!-- 3. LIVE TIMER, DAILY CARE & DROPS TRACKER TAB -->
+    <section id="view-tracker" class="view">
+      <div class="grid-2">
+        <div class="card timer-box">
+          <h2 class="sec-title" style="justify-content:center;">⏱️ Live Feed / Sleep Stopwatch</h2>
+          <select id="timerActivity" style="max-width:260px; margin:0 auto 8px; display:block;">
+            <option value="🍼 Breastfeed (Left)">🍼 Breastfeed (Left Side)</option>
+            <option value="🍼 Breastfeed (Right)">🍼 Breastfeed (Right Side)</option>
+            <option value="😴 Baby Sleep">😴 Baby Sleep Session</option>
+            <option value="🤸 Tummy Time">🤸 Tummy Time Exercise</option>
+          </select>
+          <div class="timer-clock" id="timerDisplay">00:00</div>
+          <div class="form-row" style="justify-content:center; margin-top:10px;">
+            <button class="action-btn mint" onclick="startCareTimer()">▶️ Start</button>
+            <button class="action-btn gold" onclick="pauseCareTimer()">⏸️ Pause</button>
+            <button class="action-btn" onclick="saveTimerLog()">💾 Stop & Save</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">⚡ Quick 1-Tap Care & Vitamin Drops</h2>
+          <div class="grid-2" style="gap:8px; margin-bottom:12px;">
+            <button class="action-btn" onclick="quickAdd('🍼 Breastfeed (Left)', '15 mins')">🍼 Feed (Left)</button>
+            <button class="action-btn" onclick="quickAdd('🍼 Breastfeed (Right)', '15 mins')">🍼 Feed (Right)</button>
+            <button class="action-btn sky" onclick="quickAdd('💧 Pee Diaper', 'Normal wet diaper')">💧 Pee Diaper</button>
+            <button class="action-btn gold" onclick="quickAdd('💩 Poop Diaper', 'Healthy diaper')">💩 Poop Diaper</button>
+            <button class="action-btn mint" onclick="quickAdd('💊 Vitamin D3 Drops', 'Daily 400 IU dose')">💊 Vitamin D3 Drops</button>
+            <button class="action-btn" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);" onclick="quickAdd('💆‍♀️ Oil Massage & Bath', 'Gentle coconut/almond oil')">💆‍♀️ Massage / Bath</button>
+          </div>
+          <div class="form-row">
+            <input type="text" id="customNote" placeholder="Custom note / Doctor medicine dose..." />
+            <button class="action-btn mint" onclick="addCustomLog()">➕ Add Note</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="sec-title">📊 Daily Activity Visual Chart</h2>
+          <div class="chart-bar-wrap" id="careChart"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">📏 Growth & WHO Weight Reference</h2>
+          <div class="form-row">
+            <input type="text" id="babyWeight" placeholder="Weight (e.g. 3.1 kg)" />
+            <input type="text" id="babyHeight" placeholder="Length (e.g. 50 cm)" />
+            <input type="text" id="babyHead" placeholder="Head (e.g. 34 cm)" />
+          </div>
+          <button class="action-btn mint" onclick="saveGrowth()">💾 Update Growth</button>
+          <div id="growthSummary" style="font-size:0.9rem; color:var(--purple-deep); font-weight:700; margin-top:10px;">
+            Latest Record: Birth Day — Ready to update!
+          </div>
+          <p style="font-size:0.78rem; color:var(--muted); margin-top:6px;">
+            ℹ️ WHO Reference (Girls): Birth ~2.8–3.4 kg | 3 Months ~5.2–6.2 kg | 6 Months ~6.8–7.8 kg | 12 Months ~8.5–9.6 kg
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <h2 class="sec-title" style="margin:0;">📋 Care & Medicine History Log</h2>
+          <button class="del-btn" onclick="clearLogs()">Clear Logs</button>
+        </div>
+        <div id="careLogList"></div>
+      </div>
+    </section>
+
+    <!-- 4. SENSORY & BRAIN LAB -->
+    <section id="view-sensory" class="view">
+      <div class="card">
+        <h2 class="sec-title">👁️ High-Contrast Visual Stimulation (नवजात मस्तिष्क विकास)</h2>
+        <p style="font-size:0.88rem; color:var(--muted); margin-top:0;">
+          नवजात शिशु की आंखें शुरुआती महीनों में <strong>काले, सफेद और लाल (Black, White & Red)</strong> रंगों को सबसे स्पष्ट देखती हैं। मोबाइल को शिशु की आंखों से <strong>8–12 इंच</strong> दूर रखकर कार्ड दिखाएं।
+        </p>
+
+        <div id="sensoryCard" class="sensory-stage sensory-black">
+          <div id="sensoryGraphic" style="font-size: 6.5rem; line-height: 1.1;">☯️</div>
+          <h3 id="sensoryTitle" style="margin: 14px 0 6px; font-size: 1.4rem;">Yin-Yang Contrast Circle</h3>
+          <p id="sensorySub" style="margin: 0; font-size: 0.9rem; opacity: 0.85;">Focus & Eye Tracking (0–3 Months)</p>
+        </div>
+
+        <div class="form-row" style="margin-top: 14px; justify-content: center;">
+          <button class="action-btn" onclick="prevSensory()">⬅️ Previous Card</button>
+          <button class="action-btn gold" onclick="speakSensory()">🔊 Speak Softly to Dhanushree</button>
+          <button class="action-btn mint" onclick="nextSensory()">Next Card ➡️</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="sec-title">🗣️ Age-Wise Early Learning Activities (0–12 Months)</h2>
+        <div class="grid-3">
+          <div class="stat-box" style="text-align:left;">
+            <strong>0–3 Months: Vision & Voice</strong>
+            <p style="font-size:0.82rem; color:var(--muted);">दिन में 2–3 बार 2 मिनट Tummy Time दें, धीरे-धीरे बात करें और धीमा झुनझुना बजाएं।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>4–6 Months: Touch & Mirror Play</strong>
+            <p style="font-size:0.82rem; color:var(--muted);">शिशु को सुरक्षित शीशे में उसका चेहरा दिखाएं और नरम कपड़े/खिलौने छूने दें।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>7–12 Months: Peek-a-Boo & Words</strong>
+            <p style="font-size:0.82rem; color:var(--muted);">छुपा-छुपी (Peek-a-Boo) खेलें, ताली बजाएं और चित्रों वाली किताब के नाम बोलें।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RAGA DHANUSHREE & LULLABY STUDIO -->
+    <section id="view-lullaby" class="view">
+      <div class="card">
+        <h2 class="sec-title">🎶 Raga Dhanushree & Soothing Sleep Sounds (मधुर लोरी व शांत धुन)</h2>
+        <p style="font-size:0.88rem; color:var(--muted); margin-top:0;">
+          "धनुश्री" नाम शास्त्रीय संगीत के एक अत्यंत मधुर राग से जुड़ा है। शिशु को शांत करने और गहरी नींद सुलाने के लिए नीचे दिए गए सॉफ्ट साउंड्स चलाएं:
+        </p>
+
+        <div class="grid-2">
+          <div class="lullaby-card">
+            <div style="font-size:2.4rem;">🌸</div>
+            <strong>Raga Dhanushree Notes</strong>
+            <p style="font-size:0.8rem; color:var(--muted);">सा ग म प नि सां — शांत व मधुर स्वर लहरियां</p>
+            <button class="action-btn gold" onclick="playLullaby('raga')">▶️ Play Raga Notes</button>
+          </div>
+          <div class="lullaby-card">
+            <div style="font-size:2.4rem;">🎹</div>
+            <strong>Twinkle Lullaby Melody</strong>
+            <p style="font-size:0.8rem; color:var(--muted);">धीमी और मीठी लोरी की धुन</p>
+            <button class="action-btn" onclick="playLullaby('twinkle')">▶️ Play Melody</button>
+          </div>
+          <div class="lullaby-card">
+            <div style="font-size:2.4rem;">🕉️</div>
+            <strong>Calm Tanpura / Om Drone</strong>
+            <p style="font-size:0.8rem; color:var(--muted);">गर्भ जैसा शांत कंपन (White Noise Effect)</p>
+            <button class="action-btn mint" onclick="playLullaby('drone')">▶️ Play Calm Drone</button>
+          </div>
+          <div class="lullaby-card">
+            <div style="font-size:2.4rem;">💓</div>
+            <strong>Soothing Womb Heartbeat</strong>
+            <p style="font-size:0.8rem; color:var(--muted);">माँ की धड़कन जैसी लयबद्ध आवाज़ (रोते शिशु को शांत करने हेतु)</p>
+            <button class="action-btn sky" onclick="playLullaby('heartbeat')">▶️ Play Heartbeat</button>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:14px;">
+          <button class="del-btn" style="padding:8px 18px; font-size:0.88rem;" onclick="stopAudio()">⏹️ Stop Sound</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="sec-title">🌙 प्यारी हिंदी लोरी (Read & Sing to Dhanushree)</h2>
+        <div style="background:#fffbeb; border:2px solid #fde68a; border-radius:16px; padding:16px; line-height:1.8; font-size:0.95rem; color:#78350f;">
+          "चंदा मामा दूर के, पुए पकाएं बूर के,<br>
+          आप खाएं थाली में, नन्ही धनुश्री को दें प्याली में...<br>
+          मीठी-मीठी नींद आए, सपनों की परी मुस्कुराए,<br>
+          मनुश्री और श्री संग खेले, खुशियों के फूल खिल जाएं।" 🌟💤
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VACCINATION & MILESTONES TAB -->
+    <section id="view-vaccine" class="view">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="sec-title">💉 National Immunization Schedule (टीकाकरण सूची)</h2>
+          <p style="font-size:0.82rem; color:var(--muted);">जो टीके लग जाएं उन पर टिक (✓) लगाएं:</p>
+          <div id="vaccineList"></div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">🌟 0–12 Months Developmental Milestones</h2>
+          <div id="milestoneList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MAA NUTRITION & 6M+ SOLID FOOD PLANNER TAB -->
+    <section id="view-nutrition" class="view">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="sec-title">🤱 प्रसूता माँ का पौष्टिक आहार (Postpartum Maa Diet)</h2>
+          <div class="stat-box" style="text-align:left; margin-bottom:10px;">
+            <strong>💧 हाइड्रेशन व दूध बढ़ाने वाले आहार:</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">दिनभर में 3–4 लीटर गुनगुना पानी, जीरा-अजवाइन पानी, दूध, दलिया, हरी पत्तेदार सब्ज़ियाँ, मूंग दाल, बादाम, खजूर और शतावरी/गोंद के लड्डू (डॉक्टर की सलाह अनुसार)।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>🚫 क्या न खाएं:</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">अत्यधिक मिर्च-मसाले, बाहर का तला-भुना खाना, अधिक चाय-कॉफी और ठंडे पेय पदार्थों से बचें।</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">🥣 6 महीने बाद ठोस आहार (6–12 Months Weaning Guide)</h2>
+          <div class="stat-box" style="text-align:left; margin-bottom:10px;">
+            <strong>6–8 Months (अन्नप्राशन शुरुआत):</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">मूंग दाल का पानी, पतली सूजी/रागी खीर, मसला हुआ केला, उबला व मसला सेब/गाजर प्यूरी (बिना नमक और चीनी के)।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>9–12 Months (नरम घरेलू भोजन):</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नरम दाल-चावल की खिचड़ी, दलिया, दही, मसली हुई सब्ज़ियाँ और छोटे नरम फल के टुकड़े। (1 साल तक शहद व गाय का सादा दूध न दें)।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BABY MEMORY DIARY TAB -->
+    <section id="view-memories" class="view">
+      <div class="card">
+        <h2 class="sec-title">📖 Dhanushree's Sweet Memories & Firsts (यादगार पल)</h2>
+        <div class="form-row">
+          <input type="text" id="memTitle" placeholder="Milestone Title (e.g. पहली मुस्कान, नामकरण संस्कार)" />
+          <input type="text" id="memDesc" placeholder="Special note or blessing from family..." />
+          <button class="action-btn gold" onclick="addMemory()">✨ Save Memory</button>
+        </div>
+        <div id="memoryList"></div>
+      </div>
+    </section>
+
+    <!-- 9. DOCTOR SOS, BABY CRY HELPER & HOSPITAL KIT TAB -->
+    <section id="view-sos" class="view">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="sec-title">🏥 Pediatrician & Emergency Contact Card</h2>
+          <div class="form-row">
+            <input type="text" id="docName" placeholder="Doctor Name (e.g. Dr. Sharma)" />
+            <input type="text" id="docPhone" placeholder="Doctor / Hospital Phone" />
+          </div>
+          <div class="form-row">
+            <input type="text" id="bloodGroup" placeholder="Baby Blood Group (e.g. O+ / B+)" />
+            <button class="action-btn red" onclick="saveDoctorInfo()">💾 Save SOS Info</button>
+          </div>
+          <div id="sosCardDisplay" style="background:#fff1f2; border:2px solid #fecdd3; border-radius:14px; padding:12px; color:#881337; font-size:0.88rem; font-weight:700;">
+            🏥 Emergency Ambulance: 108 / 112 • Save your Pediatrician number above!
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="sec-title">😢 Why is Dhanushree Crying? (तुरंत समाधान)</h2>
+          <div class="grid-2" style="gap:8px;">
+            <button class="action-btn" onclick="showCryTip('hunger')">🍼 भूख (Hunger)</button>
+            <button class="action-btn sky" onclick="showCryTip('gas')">💨 गैस / डकार (Gas/Colic)</button>
+            <button class="action-btn gold" onclick="showCryTip('diaper')">🧷 गीला डायपर (Diaper)</button>
+            <button class="action-btn mint" onclick="showCryTip('sleep')">😴 नींद / थकान (Sleepy)</button>
+          </div>
+          <div id="cryTipBox" class="remedy-box">
+            <strong>💡 समाधान:</strong> ऊपर किसी भी कारण पर टैप करें—जैसे कंधे से लगाकर डकार दिलाना, पेट पर हल्की गोलाकार मालिश या Heartbeat साउंड चलाना।
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="sec-title">🧳 Newborn Baby Essentials & Hospital Kit Checklist</h2>
+        <div id="kitList" class="grid-2"></div>
+      </div>
+
+      <div class="card">
+        <h2 class="sec-title">🩺 नवजात शिशु की ज़रूरी देखभाल (Essential Newborn Care)</h2>
+        <div class="grid-2">
+          <div class="stat-box" style="text-align:left;">
+            <strong>1. केवल माँ का दूध (Exclusive Breastfeeding)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">पहले 6 महीने शिशु को केवल माँ का दूध दें (पानी, शहद या घुट्टी न दें)। हर 2–3 घंटे में दूध पिलाएं और कंधे से लगाकर डकार (Burp) ज़रूर दिलाएं।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>2. नाभि की देखभाल (Umbilical Cord Care)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नाभि की नाल को सूखा और साफ रखें। उस पर कोई तेल, पाउडर या क्रीम न लगाएं। यह 7–14 दिनों में अपने आप सूखकर गिर जाती है।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>3. तापमान और कपड़े (Warmth & Clothing)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नवजात शिशु को नरम सूती कपड़े पहनाएं, सिर पर टोपी और पैरों में मोज़े रखें। Kangaroo Mother Care (त्वचा से त्वचा का स्पर्श) बहुत लाभकारी है।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>4. मालिश और नहलाना (Massage & Bath)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नाल गिरने तक गुनगुने पानी से स्पंज बाथ दें। नारियल या बादाम के तेल से हल्के हाथों से मालिश करें; कान या नाक में तेल न डालें।</p>
+          </div>
+        </div>
+
+        <div class="alert-box" style="margin-top:16px;">
+          <strong>⚠️ डॉक्टर को तुरंत कब दिखाएं (Red Flag Signs):</strong><br>
+          • शिशु दूध पीना बंद कर दे या बहुत सुस्त रहे।<br>
+          • बुखार (100.4°F से अधिक) या शरीर बहुत ठंडा पड़ जाए।<br>
+          • सांस तेज़ चले या पसली धंसती दिखे।<br>
+          • नाभि से खून या मवाद आए, या पीलिया (आंखें/हथेली पीली) ज़्यादा बढ़े।
+        </div>
+      </div>
+
+      <div class="card legacy-care-reference" id="legacy-care-reference">
+        <h2 class="sec-title">📚 अतिरिक्त शिशु देखभाल संदर्भ (Original Care Guide)</h2>
+        <p class="muted-note">यह शुरुआती संस्करण का अलग संदर्भ है; मुख्य Essential Newborn Care guide ऊपर उपलब्ध है।</p>
+        <div class="card">
+        <h2 class="sec-title">🩺 नवजात शिशु की ज़रूरी देखभाल (Essential Newborn Care)</h2>
+        <div class="grid-2">
+          <div class="stat-box" style="text-align:left;">
+            <strong>1. केवल माँ का दूध (Exclusive Breastfeeding)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">पहले 6 महीने शिशु को केवल माँ का दूध दें (पानी, शहद या घुट्टी न दें)। हर 2 से 3 घंटे में दूध पिलाएं और दूध पिलाने के बाद कंधे से लगाकर डकार (Burp) ज़रूर दिलाएं।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>2. नाभि की देखभाल (Umbilical Cord Care)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नाभि की नाल को सूखा और साफ रखें। उस पर कोई तेल, पाउडर या क्रीम न लगाएं। यह 7–14 दिनों में अपने आप सूखकर गिर जाती है।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>3. तापमान और कपड़े (Warmth & Clothing)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नवजात शिशु का शरीर जल्दी ठंडा होता है। नरम सूती कपड़े पहनाएं, सिर पर टोपी और पैरों में मोज़े रखें (Kangaroo Mother Care बहुत लाभकारी है)।</p>
+          </div>
+          <div class="stat-box" style="text-align:left;">
+            <strong>4. मालिश और नहलाना (Massage & Bath)</strong>
+            <p style="font-size:0.84rem; color:var(--muted);">नाल गिरने तक गुनगुने पानी से स्पंज बाथ दें। नारियल या बादाम के तेल से हल्के हाथों से मालिश करें; कान या नाक में तेल न डालें।</p>
+          </div>
+        </div>
+
+        <div class="alert-box" style="margin-top:16px;">
+          <strong>⚠️ डॉक्टर को तुरंत कब दिखाएं (Red Flag Signs):</strong><br>
+          • शिशु दूध पीना बंद कर दे या बहुत सुस्त रहे।<br>
+          • बुखार (100.4°F से अधिक) या शरीर बहुत ठंडा पड़ जाए।<br>
+          • सांस तेज़ चले या पसली धंसती दिखे।<br>
+          • नाभि से खून या मवाद आए, या पीलिया (आंखें/हथेली पीली) ज़्यादा बढ़े।
+        </div>
+      </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast">Saved!</div>
+
+  <script>
+    const STORE_KEY = 'dhanushree_wonder_world_master';
+    const LEGACY_STORE_KEYS = [
+      'dhanushree_wonder_world_v6', 'dhanushree_wonder_world_v5',
+      'dhanushree_wonder_world_v4', 'dhanushree_wonder_world_v2',
+      'dhanushree_wonder_world_v1'
+    ];
+    function loadCompatibleState() {
+      const current = localStorage.getItem(STORE_KEY);
+      if (current) {
+        try { return JSON.parse(current); } catch (e) { console.warn('Master data parse failed', e); }
+      }
+      for (const key of LEGACY_STORE_KEYS) {
+        const raw = localStorage.getItem(key);
+        if (!raw) continue;
+        try {
+          const legacy = JSON.parse(raw);
+          if (legacy && typeof legacy === 'object') {
+            const merged = { ...legacy };
+            merged.routines = Array.isArray(merged.routines) ? merged.routines : [
+              { id: 'r1', time: '07:00 AM', task: '🍼 Feed & Diaper Check', done: false },
+              { id: 'r2', time: '09:00 AM', task: '💆‍♀️ Gentle Care & Interaction', done: false },
+              { id: 'r3', time: '11:30 AM', task: '👁️ Sensory Play & Tummy Time (awake and supervised)', done: false },
+              { id: 'r4', time: '08:30 PM', task: '🎶 Calm Lullaby & Sleep Routine', done: false }
+            ];
+            merged.logs = Array.isArray(merged.logs) ? merged.logs : [];
+            merged.memories = Array.isArray(merged.memories) ? merged.memories : [];
+            merged.vaccines = merged.vaccines || { v0: true };
+            merged.milestones = merged.milestones || {};
+            merged.kit = merged.kit || {};
+            return merged;
+          }
+        } catch (e) { console.warn('Legacy data skipped:', key, e); }
+      }
+      return null;
+    }
+
+    let state = loadCompatibleState() || {
+      lang: 'hi',
+      night: false,
+      dob: '2026-11-30',
+      weight: '3.0 kg',
+      height: '49 cm',
+      head: '34 cm',
+      docName: '',
+      docPhone: '',
+      bloodGroup: '',
+      logs: [
+        { id: 1, type: '🎉 Birth & Welcome', note: 'Welcome to Manushree Wonder World!', time: '30 Nov 2026' }
+      ],
+      vaccines: { v0: true },
+      milestones: {},
+      kit: { k1: true, k2: true },
+      memories: [
+        { id: 101, title: '🌸 जन्म दिवस (Arrival Day)', desc: '30 नवंबर 2026 — नन्ही परी धनुश्री का परिवार और Wonder World में आगमन!', date: '30 Nov 2026' }
+      ],
+      routines: [

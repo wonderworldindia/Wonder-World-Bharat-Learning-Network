@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-GE2-B008",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-04",
+  "title": {
+    "en": "Grade 1 Mathematics — Geometry, Shapes & Spatial Reasoning Mastery Batch 8",
+    "hi": "कक्षा 1 गणित — ज्यामिति, आकृतियाँ एवं स्थानिक तर्क बैच 8"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-GE2-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Open and Closed Shapes",
+        "hi": "खुली और बंद आकृतियाँ"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A closed shape has a complete boundary. An open shape has a gap and does not enclose a space.",
+        "hi": "बंद आकृति की सीमा पूरी होती है। खुली आकृति में अंतर होता है और वह किसी स्थान को पूरी तरह नहीं घेरती।"
+      },
+      "examples": [
+        {
+          "en": "A loop with joined ends is closed; a line with a gap is open.",
+          "hi": "जिस रेखा के दोनों सिरे जुड़ते हैं वह बंद है; जिसमें अंतर है वह खुली है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Does a shape with a gap have an open or closed boundary?",
+          "hi": "जिस आकृति की सीमा में अंतर हो, वह खुली है या बंद?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Open",
+          "hi": "खुली"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Straight and Curved Lines",
+        "hi": "सीधी और वक्र रेखाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A straight line does not bend. A curved line bends or changes direction smoothly.",
+        "hi": "सीधी रेखा मुड़ती नहीं है। वक्र रेखा मुड़ती है या दिशा बदलती है।"
+      },
+      "examples": [
+        {
+          "en": "A ruler edge is straight; a rainbow looks curved.",
+          "hi": "स्केल का किनारा सीधा होता है; इंद्रधनुष वक्र दिखता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Is the edge of a ruler straight or curved?",
+          "hi": "स्केल का किनारा सीधा है या वक्र?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Straight",
+          "hi": "सीधा"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Inside, Outside and Boundary",
+        "hi": "अंदर, बाहर और सीमा"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "The inside is the space enclosed by a closed shape. The outside is beyond it, and the boundary is its edge.",
+        "hi": "बंद आकृति से घिरा स्थान अंदर होता है। उसके बाहर का स्थान बाहरी भाग और किनारा सीमा होता है।"
+      },
+      "examples": [
+        {
+          "en": "A dot drawn within a circle is inside the circle.",
+          "hi": "वृत्त के भीतर बना बिंदु वृत्त के अंदर है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What do we call the edge around a closed shape?",
+          "hi": "बंद आकृति के चारों ओर के किनारे को क्या कहते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Boundary",
+          "hi": "सीमा"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Making Shapes with Sticks",
+        "hi": "तिल्लियों से आकृतियाँ बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Straight sticks can be joined at their ends to make shapes. Count the sides and corners you create.",
+        "hi": "सीधी तिल्लियों को सिरों पर जोड़कर आकृतियाँ बना सकते हैं। बनी हुई भुजाएँ और कोने गिनें।"
+      },
+      "examples": [
+        {
+          "en": "Three equal sticks can make a triangle.",
+          "hi": "तीन बराबर तिल्लियों से त्रिभुज बनाया जा सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many sticks are needed to make a simple triangle using one stick per side?",
+          "hi": "हर भुजा के लिए एक तिल्ली लेकर सरल त्रिभुज बनाने में कितनी तिल्लियाँ चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Symmetry in Simple Shapes",
+        "hi": "सरल आकृतियों में सममिति"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A shape has a line of symmetry when folding along that line makes two matching halves.",
+        "hi": "यदि किसी रेखा पर मोड़ने से आकृति के दोनों भाग एक-दूसरे पर मिल जाएँ, तो वह सममिति रेखा है।"
+      },
+      "examples": [
+        {
+          "en": "A square has lines that can divide it into matching halves.",
+          "hi": "वर्ग में ऐसी रेखाएँ होती हैं जो उसे समान भागों में बाँट सकती हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If both halves match after folding, are they symmetrical?",
+          "hi": "यदि मोड़ने पर दोनों भाग मिल जाएँ, तो क्या वे सममित हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes",
+          "hi": "हाँ"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Building Shapes from Parts",
+        "hi": "भागों से आकृतियाँ बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Small shapes can be joined to make a larger shape. Look at how the edges fit together.",
+        "hi": "छोटी आकृतियों को जोड़कर बड़ी आकृति बनाई जा सकती है। देखें कि उनके किनारे कैसे मिलते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Two small triangles can be joined to make a larger triangle or a square, depending on how they are placed.",
+          "hi": "दो छोटे त्रिभुजों को उनकी स्थिति के अनुसार जोड़कर बड़ा त्रिभुज या वर्ग बनाया जा सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Can two small shapes be joined to make a bigger shape?",
+          "hi": "क्या दो छोटी आकृतियों को जोड़कर बड़ी आकृति बनाई जा सकती है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes",
+          "hi": "हाँ"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Turn and Direction",
+        "hi": "मुड़ना और दिशा"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "We can describe movement using turn words such as left, right, forward and backward.",
+        "hi": "हम बाएँ, दाएँ, आगे और पीछे जैसे शब्दों से गति या दिशा बता सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Face forward, then turn right.",
+          "hi": "सामने की ओर देखकर दाएँ मुड़ें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which way do you turn to face the opposite direction after a half-turn?",
+          "hi": "आधा चक्कर लगाने पर आप विपरीत दिशा की ओर हो जाते हैं।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Opposite direction",
+          "hi": "विपरीत दिशा"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Quarter Turns",
+        "hi": "चौथाई चक्कर"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A quarter-turn is one of four equal turns in a full turn. It is a turn of 90 degrees.",
+        "hi": "पूरा चक्कर चार बराबर भागों में बाँटने पर एक भाग चौथाई चक्कर होता है। यह 90 डिग्री का मोड़ है।"
+      },
+      "examples": [
+        {
+          "en": "Turning from facing north to facing east is a quarter-turn to the right.",
+          "hi": "उत्तर की ओर से पूर्व की ओर मुड़ना दाईं ओर चौथाई चक्कर है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many quarter-turns make one full turn?",
+          "hi": "एक पूरा चक्कर बनाने के लिए कितने चौथाई चक्कर चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Position on a Simple Grid",
+        "hi": "सरल जाल पर स्थान"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A grid has rows and columns. We can describe a position by naming its row and column.",
+        "hi": "जाल में पंक्तियाँ और स्तंभ होते हैं। किसी स्थान को उसकी पंक्ति और स्तंभ बताकर पहचान सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A picture in row 2 and column 1 is at position (2, 1) if rows are named first.",
+          "hi": "यदि पहले पंक्ति बताई जाए, तो पंक्ति 2 और स्तंभ 1 की स्थिति (2, 1) होगी।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What two labels help us find a place on a grid?",
+          "hi": "जाल पर स्थान खोजने के लिए कौन-से दो नाम मदद करते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Row and column",
+          "hi": "पंक्ति और स्तंभ"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE2-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Describing 3D Objects",
+        "hi": "त्रि-आयामी वस्तुओं का वर्णन"
+      },
+      "objectives": {
+        "en": [
+          "Describe shapes, lines, positions or simple movements.",
+          "Use visual reasoning to answer a short question."
+        ],
+        "hi": [
+          "आकृतियों, रेखाओं, स्थानों या सरल गतियों का वर्णन करना।",
+          "दृश्य तर्क से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Solid objects have length, width and height. Some have flat faces, edges and vertices.",
+        "hi": "ठोस वस्तुओं की लंबाई, चौड़ाई और ऊँचाई होती है। कुछ में समतल फलक, किनारे और शीर्ष होते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A cube has flat square faces.",
+          "hi": "घन के समतल वर्गाकार फलक होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which solid has six square faces?",
+          "hi": "किस ठोस आकृति के छह वर्गाकार फलक होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Cube",
+          "hi": "घन"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

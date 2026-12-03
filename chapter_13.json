@@ -12,12 +12,12 @@
       "q_hi": "पारितंत्र के उत्पादक सामान्यतः कौन होते हैं?",
       "q_en": "Who are generally the producers in an ecosystem?",
       "options": [
-        "हरे पौधे",
         "मांसाहारी",
         "अपघटक",
+        "हरे पौधे",
         "परजीवी"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "हरे पौधे प्रकाश संश्लेषण द्वारा भोजन बनाते हैं।",
       "explanation_en": "Green plants make food by photosynthesis."
     },
@@ -44,12 +44,12 @@
       "q_hi": "10% नियम किससे संबंधित है?",
       "q_en": "The 10% law concerns:",
       "options": [
-        "ऊर्जा का अगले पोषी स्तर तक स्थानांतरण",
         "जल चक्र",
         "वायु दाब",
-        "जनसंख्या वृद्धि"
+        "जनसंख्या वृद्धि",
+        "ऊर्जा का अगले पोषी स्तर तक स्थानांतरण"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "औसतन लगभग 10% ऊर्जा अगले पोषी स्तर तक पहुँचती है।",
       "explanation_en": "On average, about 10% of energy reaches the next trophic level."
     },
@@ -60,12 +60,12 @@
       "q_hi": "खाद्य शृंखला में ऊर्जा का प्रवाह कैसा होता है?",
       "q_en": "Energy flow in a food chain is:",
       "options": [
-        "एकदिशीय",
         "चक्रीय",
+        "एकदिशीय",
         "दोनों दिशाओं में समान",
         "ऊर्जा बढ़ती रहती है"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "explanation_hi": "ऊर्जा उत्पादकों से उपभोक्ताओं की ओर जाती है और ऊष्मा के रूप में घटती है।",
       "explanation_en": "Energy flows from producers to consumers and is lost as heat."
     },
@@ -76,12 +76,12 @@
       "q_hi": "ओजोन परत किससे रक्षा करती है?",
       "q_en": "The ozone layer protects life from:",
       "options": [
-        "पराबैंगनी विकिरण",
         "ध्वनि तरंगें",
         "रेडियो तरंगें",
+        "पराबैंगनी विकिरण",
         "गुरुत्वाकर्षण"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "ओजोन सूर्य की हानिकारक UV किरणों का बड़ा भाग अवशोषित करती है।",
       "explanation_en": "Ozone absorbs much of the Sun's harmful UV radiation."
     },
@@ -108,12 +108,12 @@
       "q_hi": "DDT जैसे स्थायी प्रदूषकों की सांद्रता खाद्य शृंखला में बढ़ना कहलाता है—",
       "q_en": "Increasing concentration of persistent pollutants such as DDT along a food chain is:",
       "options": [
-        "जैव आवर्धन",
         "वाष्पोत्सर्जन",
         "नाइट्रीकरण",
-        "प्रकाश संश्लेषण"
+        "प्रकाश संश्लेषण",
+        "जैव आवर्धन"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "कुछ स्थायी रसायन उच्च पोषी स्तरों पर अधिक सांद्र हो जाते हैं।",
       "explanation_en": "Some persistent chemicals become more concentrated at higher trophic levels."
     },
@@ -124,12 +124,12 @@
       "q_hi": "अपघटक पारितंत्र में क्या करते हैं?",
       "q_en": "What do decomposers do in an ecosystem?",
       "options": [
-        "मृत पदार्थों को सरल पदार्थों में तोड़ते हैं",
         "सूर्य प्रकाश बनाते हैं",
+        "मृत पदार्थों को सरल पदार्थों में तोड़ते हैं",
         "केवल शिकार करते हैं",
         "जल बनाते हैं"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "explanation_hi": "अपघटक पोषक तत्वों को पर्यावरण में लौटाते हैं।",
       "explanation_en": "Decomposers return nutrients to the environment."
     },
@@ -140,12 +140,12 @@
       "q_hi": "प्लास्टिक पर्यावरण में लंबे समय तक क्यों रहता है?",
       "q_en": "Why does plastic persist in the environment?",
       "options": [
-        "अधिकांश प्लास्टिक आसानी से जैव अपघटित नहीं होते",
         "यह तुरंत खाद बनता है",
         "यह जल में पूरी तरह घुलता है",
+        "अधिकांश प्लास्टिक आसानी से जैव अपघटित नहीं होते",
         "यह जीवित है"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "कई प्लास्टिक सूक्ष्मजीवों द्वारा आसानी से विघटित नहीं होते।",
       "explanation_en": "Many plastics are not readily broken down by microorganisms."
     },

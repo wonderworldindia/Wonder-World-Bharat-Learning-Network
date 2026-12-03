@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-NS2-B006",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-01",
+  "title": {
+    "en": "Grade 1 Mathematics — Number Sense Advanced & Mental Maths Batch 6",
+    "hi": "कक्षा 1 गणित — उन्नत संख्या बोध एवं मानसिक गणित बैच 6"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-NS2-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Tens and Ones",
+        "hi": "दहाई और इकाई"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Numbers can be made of tens and ones. Ten ones make one ten.",
+        "hi": "संख्याएँ दहाई और इकाई से बनती हैं। दस इकाइयाँ मिलकर एक दहाई बनाती हैं।"
+      },
+      "examples": [
+        {
+          "en": "14 has 1 ten and 4 ones.",
+          "hi": "14 में 1 दहाई और 4 इकाइयाँ हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many tens and ones are in 12?",
+          "hi": "12 में कितनी दहाई और कितनी इकाइयाँ हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "1 ten and 2 ones",
+          "hi": "1 दहाई और 2 इकाइयाँ"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Making Teen Numbers",
+        "hi": "ग्यारह से उन्नीस तक की संख्याएँ"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Teen numbers from 11 to 19 contain one ten and some extra ones.",
+        "hi": "11 से 19 तक की संख्याओं में एक दहाई और कुछ अतिरिक्त इकाइयाँ होती हैं।"
+      },
+      "examples": [
+        {
+          "en": "16 is 10 and 6 more.",
+          "hi": "16, 10 और 6 मिलाकर बनता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is 10 and 3 more?",
+          "hi": "10 और 3 मिलाकर कितने होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "13",
+          "hi": "13"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Breaking Numbers Apart",
+        "hi": "संख्याओं को अलग-अलग भागों में बाँटना"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "A number can be split into two parts in different ways. The parts add up to the whole number.",
+        "hi": "किसी संख्या को अलग-अलग तरीकों से दो भागों में बाँट सकते हैं। दोनों भागों का जोड़ पूरी संख्या देता है।"
+      },
+      "examples": [
+        {
+          "en": "8 can be 5 and 3, or 6 and 2.",
+          "hi": "8 को 5 और 3 या 6 और 2 में बाँट सकते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: 7 = 4 + __.",
+          "hi": "पूरा करें: 7 = 4 + __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Using a Number Line",
+        "hi": "संख्या रेखा का उपयोग"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "A number line shows numbers in order. Moving right makes the number greater; moving left makes it smaller.",
+        "hi": "संख्या रेखा संख्याओं को क्रम में दिखाती है। दाईं ओर जाने से संख्या बढ़ती है और बाईं ओर जाने से घटती है।"
+      },
+      "examples": [
+        {
+          "en": "Start at 5 and move two steps right to reach 7.",
+          "hi": "5 से शुरू करके दाईं ओर दो कदम चलने पर 7 मिलता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Start at 8 and move one step left. Where do you land?",
+          "hi": "8 से शुरू करके बाईं ओर एक कदम जाएँ। किस संख्या पर पहुँचेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Counting in Twos",
+        "hi": "दो-दो करके गिनना"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Skip counting by twos means adding 2 each time.",
+        "hi": "दो-दो करके गिनने का अर्थ हर बार 2 जोड़ना है।"
+      },
+      "examples": [
+        {
+          "en": "2, 4, 6, 8, 10.",
+          "hi": "2, 4, 6, 8, 10।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Continue: 2, 4, 6, __.",
+          "hi": "आगे लिखें: 2, 4, 6, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Counting in Fives",
+        "hi": "पाँच-पाँच करके गिनना"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Skip counting by fives means adding 5 each time.",
+        "hi": "पाँच-पाँच करके गिनने का अर्थ हर बार 5 जोड़ना है।"
+      },
+      "examples": [
+        {
+          "en": "5, 10, 15, 20.",
+          "hi": "5, 10, 15, 20।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Continue: 5, 10, __.",
+          "hi": "आगे लिखें: 5, 10, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "15",
+          "hi": "15"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Ordinal Numbers",
+        "hi": "क्रमवाचक संख्याएँ"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Ordinal numbers tell position in an order, such as first, second and third.",
+        "hi": "क्रमवाचक संख्याएँ क्रम में स्थान बताती हैं, जैसे पहला, दूसरा और तीसरा।"
+      },
+      "examples": [
+        {
+          "en": "In a line, the child at the front is first.",
+          "hi": "पंक्ति में सबसे आगे खड़ा बच्चा पहला है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What position comes after second?",
+          "hi": "दूसरे के बाद कौन-सा स्थान आता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Third",
+          "hi": "तीसरा"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Comparing Numbers up to 20",
+        "hi": "20 तक की संख्याओं की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Compare numbers by counting or looking at tens and ones. The number farther along the number line is greater.",
+        "hi": "गिनकर या दहाई-इकाई देखकर संख्याओं की तुलना करें। संख्या रेखा पर आगे वाली संख्या बड़ी होती है।"
+      },
+      "examples": [
+        {
+          "en": "18 is greater than 15.",
+          "hi": "18, 15 से बड़ी है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which is greater: 13 or 17?",
+          "hi": "13 और 17 में कौन-सी संख्या बड़ी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "17",
+          "hi": "17"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Making Ten in Your Mind",
+        "hi": "मन में 10 बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Sometimes it is easy to add by making ten first. Split a number to complete ten, then add what remains.",
+        "hi": "कभी-कभी पहले 10 बनाकर जोड़ना आसान होता है। 10 पूरा करने के लिए संख्या बाँटें और बचा भाग जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "8 + 5 can be 8 + 2 + 3 = 13.",
+          "hi": "8 + 5 को 8 + 2 + 3 = 13 लिख सकते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Use make-ten thinking: 9 + 3 = __.",
+          "hi": "10 बनाने की युक्ति से हल करें: 9 + 3 = __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "12",
+          "hi": "12"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS2-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Estimating Small Groups",
+        "hi": "छोटे समूहों का अनुमान लगाना"
+      },
+      "objectives": {
+        "en": [
+          "Build confidence with numbers up to 20.",
+          "Use a simple number strategy to solve a task."
+        ],
+        "hi": [
+          "20 तक की संख्याओं के साथ आत्मविश्वास बढ़ाना।",
+          "सरल संख्या-युक्ति से प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "An estimate is a sensible guess. Look at a small group and guess how many objects there may be, then count to check.",
+        "hi": "अनुमान एक समझदारी भरा अंदाज़ा है। छोटे समूह को देखकर वस्तुओं की संख्या का अंदाज़ा लगाएँ, फिर गिनकर जाँचें।"
+      },
+      "examples": [
+        {
+          "en": "You may guess there are about 6 buttons, then count them to check.",
+          "hi": "आप अंदाज़ा लगा सकते हैं कि लगभग 6 बटन हैं, फिर गिनकर जाँचें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Is an estimate the same as an exact count?",
+          "hi": "क्या अनुमान और बिल्कुल सही गिनती एक ही होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "No",
+          "hi": "नहीं"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

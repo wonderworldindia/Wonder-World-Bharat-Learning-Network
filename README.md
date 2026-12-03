@@ -45,3 +45,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 11: `content-v2/lesson-banks/M01-G01-MATH-MM-B011.json` — 10 bilingual lessons on make-ten facts, doubles, near doubles, missing addends, counting patterns, odd/even pairs, comparing sums, shape reasoning and number riddles.
 - Grade 1 Mathematics lesson inventory in this sequence: **110 lessons across 11 batches**. All remain teacher-created drafts pending teacher review and official syllabus alignment checks.
+
+- Batch 12: `content-v2/lesson-banks/M01-G01-MATH-OY-B012.json` — 10 bilingual Olympiad-foundation lessons on number order, hidden totals, changing patterns, equal sums, shape sequences, comparison clues and number/shape riddles.
+- Grade 1 Mathematics lesson inventory in this sequence: **120 lessons across 12 batches**. Lessons are teacher-created drafts pending teacher review and official syllabus alignment checks.

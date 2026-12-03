@@ -81,3 +81,10 @@ The current app is not modified in this foundation commit. Integrate each module
 - `lesson-banks/M01-G01-MATH-NS2-B006.json` adds 10 bilingual Grade 1 lessons on tens and ones, teen numbers, number decomposition, number lines, skip counting by 2s and 5s, ordinal numbers, comparing numbers to 20, making ten and estimation.
 - The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
 - The six Grade 1 Mathematics batches now contain 60 lessons and 60 practice items. All remain teacher-created drafts requiring teacher review.
+
+
+## Seventh detailed lesson batch
+
+- `lesson-banks/M01-G01-MATH-OP2-B007.json` adds 10 bilingual Grade 1 lessons on addition facts, subtraction facts, turnaround addition, fact families, missing numbers, two-step stories, checking answers and choosing operations.
+- The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
+- The seven Grade 1 Mathematics batches now contain 70 lessons and 70 practice items. All remain teacher-created drafts requiring teacher review.

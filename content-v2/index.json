@@ -1,0 +1,130 @@
+{
+  "product": "Wonder World Bharat Learning Network",
+  "contentVersion": "2.0.0",
+  "brand": "Wonder World",
+  "guidedBy": "Vishwendra Sir",
+  "organisation": "Vishwa Tech Group",
+  "languageModes": [
+    "en",
+    "hi",
+    "both"
+  ],
+  "status": "foundation-ready",
+  "modules": [
+    {
+      "id": "M01",
+      "slug": "academic-foundation",
+      "title": {
+        "en": "Academic Foundation",
+        "hi": "शैक्षणिक आधार"
+      },
+      "file": "modules/01-academic-foundation.json",
+      "status": "published",
+      "scope": [
+        "classes-1-12",
+        "cbse",
+        "ncert",
+        "icse",
+        "state-boards"
+      ]
+    },
+    {
+      "id": "M02",
+      "slug": "general-knowledge",
+      "title": {
+        "en": "General Knowledge",
+        "hi": "सामान्य ज्ञान"
+      },
+      "file": "modules/02-general-knowledge.json",
+      "status": "planned",
+      "scope": []
+    },
+    {
+      "id": "M03",
+      "slug": "competitive-exams",
+      "title": {
+        "en": "Competitive Exams",
+        "hi": "प्रतियोगी परीक्षाएँ"
+      },
+      "file": "modules/03-competitive-exams.json",
+      "status": "planned",
+      "scope": []
+    },
+    {
+      "id": "M04",
+      "slug": "entrance-preparation",
+      "title": {
+        "en": "Entrance Preparation",
+        "hi": "प्रवेश परीक्षा तैयारी"
+      },
+      "file": "modules/04-entrance-preparation.json",
+      "status": "planned",
+      "scope": []
+    },
+    {
+      "id": "M05",
+      "slug": "higher-education",
+      "title": {
+        "en": "Higher Education",
+        "hi": "उच्च शिक्षा"
+      },
+      "file": "modules/05-higher-education.json",
+      "status": "planned",
+      "scope": []
+    },
+    {
+      "id": "M06",
+      "slug": "digital-skills-careers",
+      "title": {
+        "en": "Digital Skills & Careers",
+        "hi": "डिजिटल कौशल और करियर"
+      },
+      "file": "modules/06-digital-skills-careers.json",
+      "status": "planned",
+      "scope": []
+    },
+    {
+      "id": "M07",
+      "slug": "assessment-question-bank",
+      "title": {
+        "en": "Assessment & Question Bank",
+        "hi": "मूल्यांकन एवं प्रश्न बैंक"
+      },
+      "file": "modules/07-assessment-question-bank.json",
+      "status": "planned",
+      "scope": []
+    },
+    {
+      "id": "M08",
+      "slug": "teacher-resources",
+      "title": {
+        "en": "Teacher Resources",
+        "hi": "शिक्षक संसाधन"
+      },
+      "file": "modules/08-teacher-resources.json",
+      "status": "planned",
+      "scope": []
+    }
+  ],
+  "contentRules": {
+    "uniqueQuestionIds": true,
+    "noDuplicateQuestionTextAnswerObjective": true,
+    "oneCorrectAnswerForSingleChoice": true,
+    "bilingualMeaningMustMatch": true,
+    "requireSourcesForFactualClaims": true,
+    "officialSyllabusRequiresVerification": true,
+    "difficulty": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "questionTypes": [
+      "mcq",
+      "true-false",
+      "fill-blank",
+      "short-answer",
+      "matching",
+      "case-based"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+# Wonder World Bharat Learning Network — Content V2
+
+**Guided by Vishwendra Sir · Vishwa Tech Group**
+
+This directory adds a modular content layer. Existing V4.2.0 application files are preserved.
+
+## Build sequence
+1. M01 Academic Foundation — curriculum taxonomy and lesson schema.
+2. M02 General Knowledge — GK domains and dated current-affairs records.
+3. M03 Competitive Exams — exam-wise syllabus maps and preparation paths.
+4. M04 Entrance Preparation — JNVST, Sainik School, Army School and other entrance tracks.
+5. M05 Higher Education — subject and course maps.
+6. M06 Digital Skills & Careers — computer, digital literacy and career skills.
+7. M07 Assessment & Question Bank — validated item bank, deduplication and scoring metadata.
+8. M08 Teacher Resources — lesson plans, worksheets, rubrics and classroom resources.
+
+## Data quality contract
+- Stable IDs for every module, lesson, topic and question.
+- English/Hindi fields must carry equivalent meaning.
+- One validated correct answer per single-choice question.
+- Detect duplicates using normalized question text, answer and learning objective.
+- Distinguish official syllabus verification from teacher-created learning material.
+- Current affairs and other time-sensitive facts must include an as-of date and source reference.
+- Do not invent official syllabus coverage or mark unverified mappings as official.
+
+## Files
+- `content-v2/index.json` — module registry.
+- `content-v2/modules/01-academic-foundation.json` — Module 01 foundation.
+- `content-v2/README.md` — build and validation conventions.
+
+## Integration
+The current app is not modified in this foundation commit. Integrate each module only after JSON parsing, schema validation, ID uniqueness and content review.

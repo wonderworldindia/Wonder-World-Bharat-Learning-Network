@@ -133,7 +133,8 @@ async function render(){
   main.innerHTML='<div class="card">डेटा लोड हो रहा है… Loading chapter data…</div>';
   if(STATE.view==="chapters"){
     const ch=CHAPTERS.find(c=>c[0]===STATE.ch);
-    const allQuestions=await getChapterQuestions(STATE.ch);\n    const qs=allQuestions.filter(x=>x.cat===STATE.tab || (STATE.tab==="BOARD" && x.cat.includes("BOARD")));
+    const allQuestions=await getChapterQuestions(STATE.ch);
+    const qs=allQuestions.filter(x=>x.cat===STATE.tab || (STATE.tab==="BOARD" && x.cat.includes("BOARD")));
     const perPage=20;
     const totalPages=Math.max(1,Math.ceil(qs.length/perPage));
     const slice=qs.slice((STATE.page-1)*perPage,STATE.page*perPage);
@@ -180,11 +181,12 @@ async function render(){
   }
 }
 
-async async function renderQuiz(){
+async function renderQuiz(){
   const sel=document.getElementById("quizChSel");
   sel.innerHTML=CHAPTERS.map(c=>`<option value="${c[0]}" ${c[0]===STATE.ch?"selected":""}>Ch ${c[0]}: ${c[1]}</option>`).join("");
   const mcqs=(await getChapterQuestions(STATE.ch)).filter(x=>x.cat==="MCQ");
-  if(!mcqs.length){document.getElementById("quizBody").innerHTML="<p>इस अध्याय में MCQ डेटा नहीं मिला।</p>";return;}\n  const q=mcqs[STATE.qIdx%mcqs.length];
+  if(!mcqs.length){document.getElementById("quizBody").innerHTML="<p>इस अध्याय में MCQ डेटा नहीं मिला।</p>";return;}
+  const q=mcqs[STATE.qIdx%mcqs.length];
   document.getElementById("qStat").textContent=`XP: ${STATE.xp} | Score: ${STATE.score} | Q ${STATE.qIdx+1}/${mcqs.length}`;
   document.getElementById("quizBody").innerHTML=`
     <span class="badge">${q.id} • ${q.type}</span>

@@ -155,33 +155,33 @@
           {
             "id": "A",
             "text": {
+              "en": "Leopard",
+              "hi": "तेंदुआ"
+            }
+          },
+          {
+            "id": "B",
+            "text": {
               "en": "Bengal tiger",
               "hi": "बंगाल टाइगर"
             }
           },
           {
-            "id": "B",
+            "id": "C",
             "text": {
               "en": "Asiatic lion",
               "hi": "एशियाई सिंह"
             }
           },
           {
-            "id": "C",
+            "id": "D",
             "text": {
               "en": "Elephant",
               "hi": "हाथी"
             }
-          },
-          {
-            "id": "D",
-            "text": {
-              "en": "Leopard",
-              "hi": "तेंदुआ"
-            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "B",
         "explanation": {
           "en": "The Bengal tiger is India's national animal.",
           "hi": "बंगाल टाइगर भारत का राष्ट्रीय पशु है।"
@@ -212,33 +212,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Indian peacock",
-              "hi": "भारतीय मोर"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
-              "en": "Sparrow",
-              "hi": "गौरैया"
-            }
-          },
-          {
-            "id": "C",
-            "text": {
               "en": "Parrot",
               "hi": "तोता"
             }
           },
           {
-            "id": "D",
+            "id": "B",
             "text": {
               "en": "Swan",
               "hi": "हंस"
             }
+          },
+          {
+            "id": "C",
+            "text": {
+              "en": "Indian peacock",
+              "hi": "भारतीय मोर"
+            }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Sparrow",
+              "hi": "गौरैया"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "C",
         "explanation": {
           "en": "The Indian peacock is India's national bird.",
           "hi": "भारतीय मोर भारत का राष्ट्रीय पक्षी है।"
@@ -269,33 +269,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Lotus",
-              "hi": "कमल"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
               "en": "Rose",
               "hi": "गुलाब"
             }
           },
           {
-            "id": "C",
+            "id": "B",
             "text": {
               "en": "Sunflower",
               "hi": "सूरजमुखी"
             }
           },
           {
-            "id": "D",
+            "id": "C",
             "text": {
               "en": "Jasmine",
               "hi": "चमेली"
             }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Lotus",
+              "hi": "कमल"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "D",
         "explanation": {
           "en": "Lotus is recognised as India's national flower.",
           "hi": "कमल भारत का राष्ट्रीय फूल है।"
@@ -383,33 +383,33 @@
           {
             "id": "A",
             "text": {
+              "en": "Neptune",
+              "hi": "वरुण"
+            }
+          },
+          {
+            "id": "B",
+            "text": {
               "en": "Jupiter",
               "hi": "बृहस्पति"
             }
           },
           {
-            "id": "B",
+            "id": "C",
             "text": {
               "en": "Earth",
               "hi": "पृथ्वी"
             }
           },
           {
-            "id": "C",
+            "id": "D",
             "text": {
               "en": "Saturn",
               "hi": "शनि"
             }
-          },
-          {
-            "id": "D",
-            "text": {
-              "en": "Neptune",
-              "hi": "वरुण"
-            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "B",
         "explanation": {
           "en": "Jupiter is the largest planet in the Solar System.",
           "hi": "बृहस्पति सौरमंडल का सबसे बड़ा ग्रह है।"
@@ -440,33 +440,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Carbon dioxide",
-              "hi": "कार्बन डाइऑक्साइड"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
-              "en": "Oxygen",
-              "hi": "ऑक्सीजन"
-            }
-          },
-          {
-            "id": "C",
-            "text": {
               "en": "Nitrogen",
               "hi": "नाइट्रोजन"
             }
           },
           {
-            "id": "D",
+            "id": "B",
             "text": {
               "en": "Hydrogen",
               "hi": "हाइड्रोजन"
             }
+          },
+          {
+            "id": "C",
+            "text": {
+              "en": "Carbon dioxide",
+              "hi": "कार्बन डाइऑक्साइड"
+            }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Oxygen",
+              "hi": "ऑक्सीजन"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "C",
         "explanation": {
           "en": "Plants use carbon dioxide, water and light to make food.",
           "hi": "पौधे भोजन बनाने के लिए कार्बन डाइऑक्साइड, जल और प्रकाश का उपयोग करते हैं।"
@@ -497,33 +497,33 @@
           {
             "id": "A",
             "text": {
-              "en": "100°C",
-              "hi": "100°C"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
               "en": "0°C",
               "hi": "0°C"
             }
           },
           {
-            "id": "C",
+            "id": "B",
             "text": {
               "en": "50°C",
               "hi": "50°C"
             }
           },
           {
-            "id": "D",
+            "id": "C",
             "text": {
               "en": "212°C",
               "hi": "212°C"
             }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "100°C",
+              "hi": "100°C"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "D",
         "explanation": {
           "en": "Pure water boils at 100°C at 1 atmosphere pressure.",
           "hi": "एक वायुमंडल दाब पर शुद्ध जल 100°C पर उबलता है।"
@@ -611,33 +611,33 @@
           {
             "id": "A",
             "text": {
+              "en": "Arctic Ocean",
+              "hi": "आर्कटिक महासागर"
+            }
+          },
+          {
+            "id": "B",
+            "text": {
               "en": "Pacific Ocean",
               "hi": "प्रशांत महासागर"
             }
           },
           {
-            "id": "B",
+            "id": "C",
             "text": {
               "en": "Atlantic Ocean",
               "hi": "अटलांटिक महासागर"
             }
           },
           {
-            "id": "C",
+            "id": "D",
             "text": {
               "en": "Indian Ocean",
               "hi": "हिंद महासागर"
             }
-          },
-          {
-            "id": "D",
-            "text": {
-              "en": "Arctic Ocean",
-              "hi": "आर्कटिक महासागर"
-            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "B",
         "explanation": {
           "en": "The Pacific Ocean is the largest and deepest ocean.",
           "hi": "प्रशांत महासागर सबसे बड़ा और सबसे गहरा महासागर है।"
@@ -668,33 +668,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Equator",
-              "hi": "भूमध्य रेखा"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
-              "en": "Tropic of Cancer",
-              "hi": "कर्क रेखा"
-            }
-          },
-          {
-            "id": "C",
-            "text": {
               "en": "Prime Meridian",
               "hi": "प्रधान मध्याह्न रेखा"
             }
           },
           {
-            "id": "D",
+            "id": "B",
             "text": {
               "en": "Tropic of Capricorn",
               "hi": "मकर रेखा"
             }
+          },
+          {
+            "id": "C",
+            "text": {
+              "en": "Equator",
+              "hi": "भूमध्य रेखा"
+            }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Tropic of Cancer",
+              "hi": "कर्क रेखा"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "C",
         "explanation": {
           "en": "The Equator is at 0° latitude.",
           "hi": "भूमध्य रेखा 0° अक्षांश पर स्थित है।"
@@ -725,33 +725,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Mount Everest",
-              "hi": "माउंट एवरेस्ट"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
               "en": "K2",
               "hi": "K2"
             }
           },
           {
-            "id": "C",
+            "id": "B",
             "text": {
               "en": "Kangchenjunga",
               "hi": "कंचनजंघा"
             }
           },
           {
-            "id": "D",
+            "id": "C",
             "text": {
               "en": "Lhotse",
               "hi": "ल्होत्से"
             }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Mount Everest",
+              "hi": "माउंट एवरेस्ट"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "D",
         "explanation": {
           "en": "Mount Everest is the highest mountain above mean sea level.",
           "hi": "माउंट एवरेस्ट औसत समुद्र तल से सबसे ऊँचा पर्वत है।"
@@ -839,33 +839,33 @@
           {
             "id": "A",
             "text": {
+              "en": "Sardar Patel",
+              "hi": "सरदार पटेल"
+            }
+          },
+          {
+            "id": "B",
+            "text": {
               "en": "Dr. B. R. Ambedkar",
               "hi": "डॉ. बी. आर. आंबेडकर"
             }
           },
           {
-            "id": "B",
+            "id": "C",
             "text": {
               "en": "Mahatma Gandhi",
               "hi": "महात्मा गांधी"
             }
           },
           {
-            "id": "C",
+            "id": "D",
             "text": {
               "en": "Jawaharlal Nehru",
               "hi": "जवाहरलाल नेहरू"
             }
-          },
-          {
-            "id": "D",
-            "text": {
-              "en": "Sardar Patel",
-              "hi": "सरदार पटेल"
-            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "B",
         "explanation": {
           "en": "Dr. Ambedkar chaired the Drafting Committee of the Constituent Assembly.",
           "hi": "डॉ. आंबेडकर संविधान सभा की प्रारूप समिति के अध्यक्ष थे।"
@@ -897,33 +897,33 @@
           {
             "id": "A",
             "text": {
-              "en": "26 January 1950",
-              "hi": "26 जनवरी 1950"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
-              "en": "15 August 1947",
-              "hi": "15 अगस्त 1947"
-            }
-          },
-          {
-            "id": "C",
-            "text": {
               "en": "26 November 1949",
               "hi": "26 नवंबर 1949"
             }
           },
           {
-            "id": "D",
+            "id": "B",
             "text": {
               "en": "2 October 1950",
               "hi": "2 अक्टूबर 1950"
             }
+          },
+          {
+            "id": "C",
+            "text": {
+              "en": "26 January 1950",
+              "hi": "26 जनवरी 1950"
+            }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "15 August 1947",
+              "hi": "15 अगस्त 1947"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "C",
         "explanation": {
           "en": "India became a republic when the Constitution came into effect on 26 January 1950.",
           "hi": "26 जनवरी 1950 को संविधान लागू होने पर भारत गणराज्य बना।"
@@ -955,33 +955,33 @@
           {
             "id": "A",
             "text": {
-              "en": "24",
-              "hi": "24"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
               "en": "12",
               "hi": "12"
             }
           },
           {
-            "id": "C",
+            "id": "B",
             "text": {
               "en": "18",
               "hi": "18"
             }
           },
           {
-            "id": "D",
+            "id": "C",
             "text": {
               "en": "8",
               "hi": "8"
             }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "24",
+              "hi": "24"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "D",
         "explanation": {
           "en": "The Ashoka Chakra at the centre of India's flag has 24 spokes.",
           "hi": "भारत के ध्वज के मध्य अशोक चक्र में 24 तीलियाँ हैं।"
@@ -1069,33 +1069,33 @@
           {
             "id": "A",
             "text": {
+              "en": "Baisakhi",
+              "hi": "बैसाखी"
+            }
+          },
+          {
+            "id": "B",
+            "text": {
               "en": "Diwali",
               "hi": "दीपावली"
             }
           },
           {
-            "id": "B",
+            "id": "C",
             "text": {
               "en": "Holi",
               "hi": "होली"
             }
           },
           {
-            "id": "C",
+            "id": "D",
             "text": {
               "en": "Eid",
               "hi": "ईद"
             }
-          },
-          {
-            "id": "D",
-            "text": {
-              "en": "Baisakhi",
-              "hi": "बैसाखी"
-            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "B",
         "explanation": {
           "en": "Diwali is widely celebrated as the Festival of Lights.",
           "hi": "दीपावली को व्यापक रूप से रोशनी के त्योहार के रूप में मनाया जाता है।"
@@ -1126,33 +1126,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Neil Armstrong",
-              "hi": "नील आर्मस्ट्रांग"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
-              "en": "Buzz Aldrin",
-              "hi": "बज़ एल्ड्रिन"
-            }
-          },
-          {
-            "id": "C",
-            "text": {
               "en": "Yuri Gagarin",
               "hi": "यूरी गागरिन"
             }
           },
           {
-            "id": "D",
+            "id": "B",
             "text": {
               "en": "Michael Collins",
               "hi": "माइकल कॉलिन्स"
             }
+          },
+          {
+            "id": "C",
+            "text": {
+              "en": "Neil Armstrong",
+              "hi": "नील आर्मस्ट्रांग"
+            }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Buzz Aldrin",
+              "hi": "बज़ एल्ड्रिन"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "C",
         "explanation": {
           "en": "Neil Armstrong stepped onto the Moon during Apollo 11 in 1969.",
           "hi": "नील आर्मस्ट्रांग ने 1969 में अपोलो 11 मिशन के दौरान चंद्रमा पर कदम रखा।"
@@ -1183,33 +1183,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Tennis",
-              "hi": "टेनिस"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
               "en": "Badminton",
               "hi": "बैडमिंटन"
             }
           },
           {
-            "id": "C",
+            "id": "B",
             "text": {
               "en": "Cricket",
               "hi": "क्रिकेट"
             }
           },
           {
-            "id": "D",
+            "id": "C",
             "text": {
               "en": "Hockey",
               "hi": "हॉकी"
             }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Tennis",
+              "hi": "टेनिस"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "D",
         "explanation": {
           "en": "Love and deuce are scoring terms used in tennis.",
           "hi": "लव और ड्यूस टेनिस में स्कोर बताने वाले शब्द हैं।"
@@ -1297,33 +1297,33 @@
           {
             "id": "A",
             "text": {
+              "en": "BARC",
+              "hi": "भाभा परमाणु अनुसंधान केंद्र"
+            }
+          },
+          {
+            "id": "B",
+            "text": {
               "en": "ISRO",
               "hi": "इसरो"
             }
           },
           {
-            "id": "B",
+            "id": "C",
             "text": {
               "en": "NASA",
               "hi": "नासा"
             }
           },
           {
-            "id": "C",
+            "id": "D",
             "text": {
               "en": "DRDO",
               "hi": "डीआरडीओ"
             }
-          },
-          {
-            "id": "D",
-            "text": {
-              "en": "BARC",
-              "hi": "भाभा परमाणु अनुसंधान केंद्र"
-            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "B",
         "explanation": {
           "en": "ISRO is the Indian Space Research Organisation.",
           "hi": "इसरो का पूरा नाम भारतीय अंतरिक्ष अनुसंधान संगठन है।"
@@ -1354,33 +1354,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Condensation",
-              "hi": "संघनन"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
-              "en": "Evaporation",
-              "hi": "वाष्पीकरण"
-            }
-          },
-          {
-            "id": "C",
-            "text": {
               "en": "Freezing",
               "hi": "जमना"
             }
           },
           {
-            "id": "D",
+            "id": "B",
             "text": {
               "en": "Melting",
               "hi": "पिघलना"
             }
+          },
+          {
+            "id": "C",
+            "text": {
+              "en": "Condensation",
+              "hi": "संघनन"
+            }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Evaporation",
+              "hi": "वाष्पीकरण"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "C",
         "explanation": {
           "en": "Cooling water vapour can cause it to condense into liquid droplets.",
           "hi": "जलवाष्प ठंडी होकर तरल बूंदों में बदल सकती है; इसे संघनन कहते हैं।"
@@ -1411,33 +1411,33 @@
           {
             "id": "A",
             "text": {
-              "en": "Stratosphere",
-              "hi": "समताप मंडल"
-            }
-          },
-          {
-            "id": "B",
-            "text": {
               "en": "Troposphere",
               "hi": "क्षोभमंडल"
             }
           },
           {
-            "id": "C",
+            "id": "B",
             "text": {
               "en": "Mesosphere",
               "hi": "मध्यमंडल"
             }
           },
           {
-            "id": "D",
+            "id": "C",
             "text": {
               "en": "Thermosphere",
               "hi": "तापमंडल"
             }
+          },
+          {
+            "id": "D",
+            "text": {
+              "en": "Stratosphere",
+              "hi": "समताप मंडल"
+            }
           }
         ],
-        "correctOptionId": "A",
+        "correctOptionId": "D",
         "explanation": {
           "en": "Most atmospheric ozone is concentrated in the stratosphere.",
           "hi": "वायुमंडलीय ओजोन का अधिकांश भाग समताप मंडल में केंद्रित होता है।"

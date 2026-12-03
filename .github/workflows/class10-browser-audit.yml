@@ -1,0 +1,77 @@
+name: Class 10 Science Browser Functional Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'wonder_world_class10.html'
+      - 'chapter_*.json'
+      - 'wonder_world_class10_all_6500_questions.json'
+      - '.github/workflows/class10-browser-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install browser test tools
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Run Class 10 Science browser tests
+        run: |
+          cat > audit.cjs <<'EOF'
+          const { chromium } = require('playwright');
+          const http = require('http'), fs = require('fs'), path = require('path');
+          const root = process.cwd();
+          const server = http.createServer((req,res) => {
+            const pathname = decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+            const file = path.join(root, pathname === '/' ? 'wonder_world_class10.html' : pathname);
+            if (!file.startsWith(root)) { res.writeHead(403).end(); return; }
+            fs.readFile(file,(err,data)=>{ if(err){res.writeHead(404).end('Not found');return;}
+              const ext=path.extname(file); const type=ext==='.json'?'application/json':ext==='.html'?'text/html':'text/plain';
+              res.writeHead(200,{'Content-Type':type,'Cache-Control':'no-store'});res.end(data);
+            });
+          });
+          (async()=>{
+            await new Promise(resolve=>server.listen(4173,'127.0.0.1',resolve));
+            const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+            const page=await browser.newPage({viewport:{width:390,height:844}});
+            const errors=[];
+            page.on('pageerror',e=>errors.push('PAGE '+e.message));
+            page.on('console',m=>{if(m.type()==='error')errors.push('CONSOLE '+m.text());});
+            page.on('requestfailed',r=>errors.push('REQUEST '+r.url()+' '+r.failure()?.errorText));
+            try {
+              await page.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded'});
+              await page.waitForSelector('article.card',{timeout:20000});
+              const firstCount=await page.locator('article.card').count();
+              if(firstCount!==20) throw new Error('Expected 20 question cards on page 1, got '+firstCount);
+              const title=await page.locator('main h2').first().innerText();
+              console.log('PASS initial chapter render: '+title+'; cards='+firstCount);
+              await page.locator('[data-tab="NCERT"]').click();
+              await page.waitForSelector('article.card');
+              if(await page.locator('article.card').count()!==20) throw new Error('NCERT tab did not render 20 records');
+              console.log('PASS NCERT tab');
+              await page.locator('[data-tab="BOARD"]').click();
+              await page.waitForSelector('article.card');
+              if(await page.locator('article.card').count()!==20) throw new Error('Board tab did not render 20 records');
+              console.log('PASS Board tab');
+              await page.locator('#chapterSelect').selectOption('2');
+              await page.waitForFunction(()=>document.querySelector('main h2')?.innerText().includes('अम्ल'));
+              if(await page.locator('article.card').count()!==20) throw new Error('Chapter 2 questions did not render');
+              console.log('PASS chapter switch');
+              await page.locator('#next').click();
+              if(!(await page.locator('.pager').innerText()).includes('Page 2')) throw new Error('Next page failed');
+              console.log('PASS pagination');
+              if(errors.length) throw new Error('Browser errors: '+errors.join(' | '));
+              console.log('PASS no console, runtime or network errors');
+            } finally { await browser.close(); server.close(); }
+          })().catch(e=>{console.error(e);process.exit(1);});
+          EOF
+          node audit.cjs

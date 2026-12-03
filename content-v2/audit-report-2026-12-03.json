@@ -54,13 +54,23 @@
       "The audit validates structure, IDs, bilingual fields, option sets and answer-key integrity; it does not certify every factual statement against primary sources.",
       "M03, M04 and M06 are catalog/framework modules; their detailed question banks and lesson libraries remain to be built.",
       "M01 is a curriculum taxonomy/framework, not a complete board-wise lesson bank. Current official syllabus alignment still requires source verification."
-    ]
+    ],
+    "lessonRecordsAdded": 10,
+    "lessonIdsDuplicate": 0,
+    "lessonBilingualFieldsMissing": 0,
+    "lessonPracticeAnswersChecked": 10
   },
   "moduleInventory": {
     "M01": {
       "learningUnits": 4,
       "topics": 22,
-      "maturity": "curriculum-framework"
+      "maturity": "curriculum-framework",
+      "grade1MathematicsNumberSenseBatch1": {
+        "lessons": 10,
+        "practiceItems": 10,
+        "uniqueLessonIds": true,
+        "reviewStatus": "draft-needs-teacher-review"
+      }
     },
     "M02": {
       "starterQuestions": 24,

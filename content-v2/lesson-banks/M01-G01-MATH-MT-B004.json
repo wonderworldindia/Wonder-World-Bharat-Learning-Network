@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-MT-B004",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-04",
+  "title": {
+    "en": "Grade 1 Mathematics — Measurement, Time & Money Batch 4",
+    "hi": "कक्षा 1 गणित — मापन, समय एवं धन बैच 4"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-MT-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Using Non-standard Units",
+        "hi": "अनौपचारिक इकाइयों से माप"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "We can compare length using the same-sized objects, such as paper clips or hand spans. Use the same unit each time.",
+        "hi": "हम पेपर क्लिप या हाथ की चौड़ाई जैसी समान वस्तुओं से लंबाई की तुलना कर सकते हैं। हर बार एक ही इकाई का उपयोग करें।"
+      },
+      "examples": [
+        {
+          "en": "A desk may be 8 paper clips long.",
+          "hi": "एक मेज़ की लंबाई 8 पेपर क्लिप हो सकती है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Why should we use the same-sized unit when comparing lengths?",
+          "hi": "लंबाई की तुलना करते समय समान आकार की इकाई क्यों लेनी चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "To make the comparison fair",
+          "hi": "तुलना सही रखने के लिए"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Centimetre and Ruler",
+        "hi": "सेंटीमीटर और स्केल"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A ruler helps measure length. Centimetres (cm) are used for short objects. Start measuring from zero.",
+        "hi": "स्केल लंबाई मापने में मदद करता है। छोटी वस्तुओं के लिए सेंटीमीटर (cm) का उपयोग होता है। माप शून्य से शुरू करें।"
+      },
+      "examples": [
+        {
+          "en": "A crayon may be 7 cm long.",
+          "hi": "एक मोम-रंग की लंबाई 7 सेमी हो सकती है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which tool can measure the length of a pencil?",
+          "hi": "पेंसिल की लंबाई मापने के लिए कौन-सा साधन उपयोग कर सकते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Ruler",
+          "hi": "स्केल"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Understanding a Metre",
+        "hi": "मीटर को समझना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A metre (m) is a unit for measuring longer lengths. One metre is equal to 100 centimetres.",
+        "hi": "मीटर (m) लंबाई मापने की इकाई है। एक मीटर में 100 सेंटीमीटर होते हैं।"
+      },
+      "examples": [
+        {
+          "en": "The height of a door can be measured in metres.",
+          "hi": "दरवाज़े की ऊँचाई मीटर में मापी जा सकती है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many centimetres make one metre?",
+          "hi": "एक मीटर में कितने सेंटीमीटर होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "100 centimetres",
+          "hi": "100 सेंटीमीटर"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Comparing Capacity",
+        "hi": "धारिता की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Capacity tells how much a container can hold. We can compare containers as holding more or less.",
+        "hi": "धारिता बताती है कि किसी बर्तन में कितना समा सकता है। हम अधिक या कम समाने की तुलना कर सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A bucket usually holds more water than a cup.",
+          "hi": "बाल्टी में आमतौर पर कप से अधिक पानी आता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which usually holds more water: a cup or a bucket?",
+          "hi": "आमतौर पर किसमें अधिक पानी आता है: कप या बाल्टी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Bucket",
+          "hi": "बाल्टी"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Measuring with a Litre",
+        "hi": "लीटर से मापना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A litre (L) is a unit used to measure liquid capacity.",
+        "hi": "लीटर (L) तरल पदार्थ की मात्रा मापने की इकाई है।"
+      },
+      "examples": [
+        {
+          "en": "A large bottle may hold 1 litre of water.",
+          "hi": "एक बड़ी बोतल में 1 लीटर पानी आ सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which unit is used to measure the capacity of a water bottle: litre or centimetre?",
+          "hi": "पानी की बोतल की धारिता मापने के लिए लीटर या सेंटीमीटर में से किस इकाई का उपयोग होता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Litre",
+          "hi": "लीटर"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Days of the Week",
+        "hi": "सप्ताह के दिन"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A week has seven days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.",
+        "hi": "एक सप्ताह में सात दिन होते हैं: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार और रविवार।"
+      },
+      "examples": [
+        {
+          "en": "Sunday comes after Saturday.",
+          "hi": "शनिवार के बाद रविवार आता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which day comes after Wednesday?",
+          "hi": "बुधवार के बाद कौन-सा दिन आता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Thursday",
+          "hi": "गुरुवार"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Months of the Year",
+        "hi": "वर्ष के महीने"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A year has twelve months. January is the first month and December is the last month.",
+        "hi": "एक वर्ष में बारह महीने होते हैं। जनवरी पहला और दिसंबर अंतिम महीना है।"
+      },
+      "examples": [
+        {
+          "en": "March comes after February.",
+          "hi": "फरवरी के बाद मार्च आता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which month comes after April?",
+          "hi": "अप्रैल के बाद कौन-सा महीना आता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "May",
+          "hi": "मई"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Reading a Clock — O'clock",
+        "hi": "घड़ी में पूरे घंटे पढ़ना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "The short hand shows the hour. When the long hand points to 12, we say it is o'clock.",
+        "hi": "छोटी सुई घंटे बताती है। जब बड़ी सुई 12 पर हो, तो पूरे घंटे का समय होता है।"
+      },
+      "examples": [
+        {
+          "en": "When the short hand points to 3 and the long hand to 12, it is 3 o'clock.",
+          "hi": "जब छोटी सुई 3 और बड़ी सुई 12 पर हो, तो 3 बजे होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If the short hand is at 6 and the long hand is at 12, what time is it?",
+          "hi": "यदि छोटी सुई 6 और बड़ी सुई 12 पर है, तो समय क्या है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "6 o'clock",
+          "hi": "6 बजे"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Recognising Indian Coins",
+        "hi": "भारतीय सिक्कों की पहचान"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Indian coins have different values. Read the number printed on a coin to know its value in rupees.",
+        "hi": "भारतीय सिक्कों के अलग-अलग मूल्य होते हैं। रुपये में मूल्य जानने के लिए सिक्के पर लिखा अंक पढ़ें।"
+      },
+      "examples": [
+        {
+          "en": "A coin marked ₹5 has a value of five rupees.",
+          "hi": "₹5 लिखा सिक्का पाँच रुपये का होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is the value of a coin marked ₹2?",
+          "hi": "₹2 लिखे सिक्के का मूल्य कितना है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2 rupees",
+          "hi": "2 रुपये"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Adding Small Amounts of Money",
+        "hi": "छोटी धनराशियों को जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a basic measurement, time or money idea.",
+          "Use familiar examples to answer a simple question."
+        ],
+        "hi": [
+          "मापन, समय या धन से जुड़ी मूल बात पहचानना।",
+          "परिचित उदाहरणों से सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "We add rupee amounts to find the total cost. Use the rupee sign ₹ when writing amounts.",
+        "hi": "कुल कीमत जानने के लिए रुपये की धनराशियों को जोड़ते हैं। राशि लिखते समय ₹ चिह्न लगाएँ।"
+      },
+      "examples": [
+        {
+          "en": "₹2 + ₹3 = ₹5.",
+          "hi": "₹2 + ₹3 = ₹5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You have ₹5 and receive ₹2 more. How much do you have now?",
+          "hi": "आपके पास ₹5 हैं और ₹2 और मिलते हैं। अब कुल कितने रुपये हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "₹7",
+          "hi": "₹7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

@@ -13,11 +13,11 @@
       "q_en": "The SI unit of electric current is:",
       "options": [
         "वोल्ट",
-        "ऐम्पियर",
         "ओम",
+        "ऐम्पियर",
         "वाट"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "विद्युत धारा की SI इकाई ऐम्पियर है।",
       "explanation_en": "The SI unit of current is the ampere."
     },
@@ -28,12 +28,12 @@
       "q_hi": "विभवांतर की SI इकाई क्या है?",
       "q_en": "What is the SI unit of potential difference?",
       "options": [
+        "वोल्ट",
         "जूल",
         "कूलॉम",
-        "वोल्ट",
         "ओम"
       ],
-      "answer_index": 2,
+      "answer_index": 0,
       "explanation_hi": "विभवांतर वोल्ट में मापा जाता है।",
       "explanation_en": "Potential difference is measured in volts."
     },
@@ -44,12 +44,12 @@
       "q_hi": "ओम का नियम किस संबंध को बताता है?",
       "q_en": "Ohm's law relates:",
       "options": [
-        "V = IR",
         "P = VI only",
         "Q = It only",
-        "R = I/V"
+        "R = I/V",
+        "V = IR"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "नियत ताप पर V, I के समानुपाती होता है: V=IR।",
       "explanation_en": "At constant temperature, V is proportional to I: V=IR."
     },
@@ -76,12 +76,12 @@
       "q_hi": "श्रृंखला क्रम में जुड़े प्रतिरोधों का तुल्य प्रतिरोध—",
       "q_en": "Equivalent resistance in series is:",
       "options": [
-        "R₁+R₂+…",
         "सबसे छोटा प्रतिरोध",
         "शून्य",
+        "R₁+R₂+…",
         "गुणनफल मात्र"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "श्रृंखला संयोजन में प्रतिरोध सीधे जुड़ते हैं।",
       "explanation_en": "In series, resistances add directly."
     },
@@ -92,12 +92,12 @@
       "q_hi": "समानांतर संयोजन में प्रत्येक प्रतिरोध के सिरों पर—",
       "q_en": "In a parallel combination, the potential difference across each resistor is:",
       "options": [
-        "अलग-अलग हमेशा",
         "समान",
+        "अलग-अलग हमेशा",
         "शून्य",
         "अनंत"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "सभी शाखाएँ समान दो बिंदुओं के बीच जुड़ी होती हैं।",
       "explanation_en": "Each branch is connected across the same two nodes."
     },
@@ -108,12 +108,12 @@
       "q_hi": "विद्युत शक्ति का सूत्र है—",
       "q_en": "The formula for electric power is:",
       "options": [
-        "P=VI",
         "P=V/I",
         "P=I/R",
-        "P=R/V"
+        "P=R/V",
+        "P=VI"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "शक्ति प्रति सेकंड ऊर्जा स्थानांतरण की दर है; P=VI।",
       "explanation_en": "Power is the rate of energy transfer; P=VI."
     },
@@ -140,12 +140,12 @@
       "q_hi": "किस पदार्थ का प्रतिरोधकता मान सामान्यतः बहुत कम होता है?",
       "q_en": "Which material generally has very low resistivity?",
       "options": [
-        "ताँबा",
         "रबर",
         "काँच",
+        "ताँबा",
         "प्लास्टिक"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "ताँबा अच्छा चालक है और इसकी प्रतिरोधकता कम है।",
       "explanation_en": "Copper is a good conductor with low resistivity."
     },

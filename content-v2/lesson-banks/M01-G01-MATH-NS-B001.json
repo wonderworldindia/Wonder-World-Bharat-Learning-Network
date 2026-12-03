@@ -1,0 +1,556 @@
+{
+  "batchId": "M01-G01-MATH-NS-B001",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-01",
+  "title": {
+    "en": "Grade 1 Mathematics — Number Sense Batch 1",
+    "hi": "कक्षा 1 गणित — संख्या बोध बैच 1"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-NS-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Counting Objects 1–5",
+        "hi": "1 से 5 तक वस्तुओं की गिनती"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Count each object once. The last number spoken tells the total.",
+        "hi": "हर वस्तु को एक बार गिनें। अंत में बोली गई संख्या कुल वस्तुओं की संख्या बताती है।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Count 3 apples.",
+          "hi": "3 सेब गिनें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Number Symbols 1–5",
+        "hi": "1 से 5 तक अंक"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Numerals are symbols used to write numbers: 1, 2, 3, 4, 5.",
+        "hi": "संख्या लिखने के लिए अंकों का उपयोग होता है: 1, 2, 3, 4, 5।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Write the numeral for four.",
+          "hi": "चार का अंक लिखें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Zero Means None",
+        "hi": "शून्य का अर्थ कुछ नहीं"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "If a basket has no fruits, it has zero fruits. Zero is written 0.",
+        "hi": "यदि टोकरी में कोई फल नहीं है, तो फलों की संख्या शून्य है। शून्य को 0 लिखते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many birds are in an empty cage?",
+          "hi": "खाली पिंजरे में कितने पक्षी हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "0",
+          "hi": "0"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Forward Counting 1–10",
+        "hi": "1 से 10 तक आगे की गिनती"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Count forward: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10.",
+        "hi": "आगे गिनें: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Continue: 1, 2, 3, __, __.",
+          "hi": "आगे लिखें: 1, 2, 3, __, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4, 5",
+          "hi": "4, 5"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Backward Counting 5–1",
+        "hi": "5 से 1 तक उलटी गिनती"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Backward counting moves to the number just before: 5, 4, 3, 2, 1.",
+        "hi": "उलटी गिनती में पिछली संख्या की ओर जाते हैं: 5, 4, 3, 2, 1।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Continue: 5, 4, __, __.",
+          "hi": "पूरा करें: 5, 4, __, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3, 2",
+          "hi": "3, 2"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Before, After and Between",
+        "hi": "पहले, बाद और बीच की संख्या"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Numbers follow a fixed order. In 4, 5, 6, the number 5 is between 4 and 6.",
+        "hi": "संख्याओं का निश्चित क्रम होता है। 4, 5, 6 में 5, 4 और 6 के बीच है।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Fill in: 6, __, 8.",
+          "hi": "भरें: 6, __, 8।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Comparing Numbers",
+        "hi": "संख्याओं की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Count objects to compare. More objects mean a greater number; fewer mean a smaller number.",
+        "hi": "तुलना करने के लिए वस्तुएँ गिनें। अधिक वस्तुओं का अर्थ बड़ी संख्या और कम वस्तुओं का अर्थ छोटी संख्या है।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which is greater: 8 or 5?",
+          "hi": "8 और 5 में कौन बड़ी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Ascending and Descending Order",
+        "hi": "आरोही और अवरोही क्रम"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Ascending means smallest to greatest. Descending means greatest to smallest.",
+        "hi": "आरोही क्रम छोटी से बड़ी संख्या की ओर होता है। अवरोही क्रम बड़ी से छोटी संख्या की ओर होता है।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Arrange 3, 1, 2 in ascending order.",
+          "hi": "3, 1, 2 को आरोही क्रम में लगाएँ।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "1, 2, 3",
+          "hi": "1, 2, 3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Number Names 1–10",
+        "hi": "1 से 10 तक संख्या नाम"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Each numeral has a number name: 1 one, 2 two, 3 three … 10 ten.",
+        "hi": "हर अंक का संख्या नाम होता है: 1 एक, 2 दो, 3 तीन … 10 दस।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Write the number name of 3.",
+          "hi": "3 का संख्या नाम लिखें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Three",
+          "hi": "तीन"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NS-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Making a Group of Ten",
+        "hi": "दस का समूह बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Understand the lesson concept.",
+          "Solve a simple age-appropriate practice task."
+        ],
+        "hi": [
+          "पाठ की अवधारणा समझना।",
+          "आयु के अनुकूल सरल अभ्यास हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Ten objects together make one group of ten. Count each object once.",
+        "hi": "दस वस्तुएँ मिलकर दस का एक समूह बनाती हैं। हर वस्तु को एक बार गिनें।"
+      },
+      "examples": [
+        {
+          "en": "Use counters, pencils, buttons or drawings to practise.",
+          "hi": "अभ्यास के लिए गिनती के टोकन, पेंसिल, बटन या चित्रों का उपयोग करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: 5 + __ = 10.",
+          "hi": "पूरा करें: 5 + __ = 10।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ],
+  "contentStatus": "draft-needs-teacher-review",
+  "createdAt": "2026-12-03"
+}

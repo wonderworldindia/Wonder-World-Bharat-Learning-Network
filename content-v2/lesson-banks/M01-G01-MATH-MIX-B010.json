@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-MIX-B010",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Mixed Application & Real-Life Problem Solving Batch 10",
+    "hi": "कक्षा 1 गणित — मिश्रित अभ्यास एवं दैनिक जीवन की समस्या-समाधान बैच 10"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-MIX-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "A Fruit Stall Number Story",
+        "hi": "फल की दुकान की संख्या-कहानी"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "A fruit seller has 8 apples and gets 5 more. Add the groups to find the total. Count on from 8: 9, 10, 11, 12, 13.",
+        "hi": "एक फलवाले के पास 8 सेब हैं और उसे 5 सेब और मिलते हैं। कुल जानने के लिए दोनों समूह जोड़ें। 8 के बाद गिनें: 9, 10, 11, 12, 13।"
+      },
+      "examples": [
+        {
+          "en": "8 apples + 5 apples = 13 apples.",
+          "hi": "8 सेब + 5 सेब = 13 सेब।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 7 oranges and 2 more arrive. How many oranges are there now?",
+          "hi": "7 संतरे हैं और 2 और आ जाते हैं। अब कुल कितने संतरे हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9 oranges.",
+          "hi": "9 संतरे।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Sharing Pencils Equally",
+        "hi": "पेंसिल बराबर बाँटना"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "Sharing equally means each person gets the same number. Use objects to make equal groups and count how many each person receives.",
+        "hi": "बराबर बाँटने का अर्थ है कि हर व्यक्ति को समान संख्या मिले। वस्तुओं से बराबर समूह बनाएँ और गिनें कि प्रत्येक को कितनी वस्तुएँ मिलीं।"
+      },
+      "examples": [
+        {
+          "en": "6 pencils shared equally between 2 children gives 3 pencils to each child.",
+          "hi": "6 पेंसिल 2 बच्चों में बराबर बाँटने पर प्रत्येक को 3 पेंसिल मिलेंगी।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Share 8 crayons equally between 2 children. How many does each child get?",
+          "hi": "8 रंगीन पेंसिल 2 बच्चों में बराबर बाँटें। प्रत्येक को कितनी मिलेंगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 crayons each.",
+          "hi": "प्रत्येक को 4 रंगीन पेंसिल।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "A Simple Bus Seat Count",
+        "hi": "बस की सीटों की गिनती"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "A bus has rows of seats. Count the occupied seats and empty seats separately, then add them to find the total number of seats.",
+        "hi": "बस में सीटों की कतारें होती हैं। भरी हुई और खाली सीटें अलग-अलग गिनें, फिर कुल सीटें जानने के लिए जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "If 6 seats are occupied and 4 are empty, there are 10 seats in all.",
+          "hi": "यदि 6 सीटों पर यात्री बैठे हैं और 4 खाली हैं, तो कुल 10 सीटें हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 5 occupied seats and 3 empty seats. How many seats are there altogether?",
+          "hi": "5 सीटों पर यात्री बैठे हैं और 3 खाली हैं। कुल कितनी सीटें हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8 seats.",
+          "hi": "8 सीटें।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Missing Toy",
+        "hi": "गुम खिलौने की संख्या पता लगाना"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "Use subtraction when some objects are taken away or when you know the total and one part. Count back or use objects to find the missing part.",
+        "hi": "जब कुछ वस्तुएँ हटा दी जाएँ या कुल और एक भाग पता हो, तो घटाव करें। पीछे की ओर गिनकर या वस्तुओं की मदद से गायब भाग पता करें।"
+      },
+      "examples": [
+        {
+          "en": "There were 9 toys. 4 are put away. 9 − 4 = 5 toys remain.",
+          "hi": "9 खिलौने थे। 4 रख दिए गए। 9 − 4 = 5 खिलौने बचे।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 10 balloons. 3 fly away. How many remain?",
+          "hi": "10 गुब्बारे हैं। 3 उड़ जाते हैं। कितने बचेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7 balloons.",
+          "hi": "7 गुब्बारे।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Plan a Shape Picture",
+        "hi": "आकृतियों से चित्र बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "A picture can be made from simple shapes. Identify each shape and count how many of each are used. One shape can represent different objects.",
+        "hi": "सरल आकृतियों से चित्र बनाया जा सकता है। प्रत्येक आकृति पहचानें और गिनें कि कितनी आकृतियाँ उपयोग हुई हैं। एक आकृति अलग-अलग वस्तुओं को दर्शा सकती है।"
+      },
+      "examples": [
+        {
+          "en": "A house picture may use one square for the wall and one triangle for the roof.",
+          "hi": "घर के चित्र में दीवार के लिए एक वर्ग और छत के लिए एक त्रिभुज हो सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A picture uses 2 circles and 1 triangle. How many shapes are used altogether?",
+          "hi": "एक चित्र में 2 वृत्त और 1 त्रिभुज है। कुल कितनी आकृतियाँ हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3 shapes.",
+          "hi": "3 आकृतियाँ।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Choose What to Measure",
+        "hi": "क्या मापना है, सही चुनें"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "Think about the question before measuring. Length tells how long something is, weight tells how heavy it is, and capacity tells how much a container can hold.",
+        "hi": "मापने से पहले प्रश्न समझें। लंबाई बताती है कि वस्तु कितनी लंबी है, भार बताता है कि वह कितनी भारी है और धारिता बताती है कि बर्तन में कितना आ सकता है।"
+      },
+      "examples": [
+        {
+          "en": "Use length to compare two ribbons and capacity to compare two bottles.",
+          "hi": "दो रिबन की तुलना लंबाई से और दो बोतलों की तुलना धारिता से करें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "To find which school bag is heavier, should you compare its length or weight?",
+          "hi": "कौन-सा स्कूल बैग भारी है, यह जानने के लिए लंबाई की तुलना करेंगे या भार की?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Weight.",
+          "hi": "भार।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Read a Daily Routine Clock",
+        "hi": "दैनिक दिनचर्या की घड़ी पढ़ना"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "A daily routine can be planned using clock times. Match the time shown to the activity, and remember that the hour hand and minute hand have different jobs.",
+        "hi": "घड़ी के समय से दैनिक दिनचर्या बनाई जा सकती है। दिखाए गए समय को गतिविधि से जोड़ें। याद रखें कि घंटे और मिनट की सुइयों के काम अलग हैं।"
+      },
+      "examples": [
+        {
+          "en": "If the clock shows 7:00, it is seven o'clock.",
+          "hi": "यदि घड़ी 7:00 दिखाती है, तो सात बजे हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What time is one hour after 7:00?",
+          "hi": "7:00 के एक घंटे बाद क्या समय होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8:00.",
+          "hi": "8:00।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Make a Small Shopping List",
+        "hi": "छोटी खरीदारी की सूची बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "A shopping list helps us remember items and their prices. Add the prices to find the total amount needed before paying.",
+        "hi": "खरीदारी की सूची से वस्तुएँ और उनकी कीमतें याद रहती हैं। भुगतान करने से पहले आवश्यक कुल रकम जानने के लिए कीमतें जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "A pencil costs ₹4 and an eraser costs ₹3. The total is ₹7.",
+          "hi": "एक पेंसिल ₹4 की और रबर ₹3 की है। कुल कीमत ₹7 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A banana costs ₹2 and a biscuit costs ₹5. What is the total?",
+          "hi": "एक केला ₹2 का और बिस्कुट ₹5 का है। कुल कीमत कितनी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "₹7.",
+          "hi": "₹7।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Compare Two Picture Graph Counts",
+        "hi": "चित्र-आलेख में संख्या की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "A picture graph uses pictures or symbols to show amounts. Read the key if one is given, count the symbols, and compare which group has more or fewer.",
+        "hi": "चित्र-आलेख में मात्रा दिखाने के लिए चित्र या चिह्न होते हैं। यदि संकेत दिया हो तो उसे पढ़ें, चिह्न गिनें और तुलना करें कि किस समूह में अधिक या कम हैं।"
+      },
+      "examples": [
+        {
+          "en": "If apples have 5 symbols and bananas have 3, apples are 2 more.",
+          "hi": "यदि सेब के 5 चिह्न और केले के 3 चिह्न हैं, तो सेब 2 अधिक हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A graph shows 4 stars for blue bags and 6 for red bags. Which has more, and by how many?",
+          "hi": "आलेख में नीले बैग के 4 तारे और लाल बैग के 6 तारे हैं। किसकी संख्या अधिक है और कितने अधिक?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Red bags have 2 more.",
+          "hi": "लाल बैग 2 अधिक हैं।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MIX-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Two-Step Picnic Count",
+        "hi": "पिकनिक की दो-चरण वाली गिनती"
+      },
+      "objectives": {
+        "en": [
+          "Apply basic mathematics to familiar real-life situations.",
+          "Choose an appropriate operation, comparison or representation and explain the result."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में बुनियादी गणित का प्रयोग करना।",
+          "उचित संक्रिया, तुलना या प्रस्तुति चुनकर परिणाम बताना।"
+        ]
+      },
+      "content": {
+        "en": "Some story problems need two steps. First find the total in one group, then add or subtract the next group. Read the story carefully before calculating.",
+        "hi": "कुछ कहानी वाले प्रश्नों में दो चरण होते हैं। पहले एक समूह का कुल निकालें, फिर अगला समूह जोड़ें या घटाएँ। गणना से पहले कहानी ध्यान से पढ़ें।"
+      },
+      "examples": [
+        {
+          "en": "There are 4 red balls and 3 blue balls. Then 2 more blue balls arrive. Blue balls become 3 + 2 = 5; total balls are 4 + 5 = 9.",
+          "hi": "4 लाल गेंदें और 3 नीली गेंदें हैं। फिर 2 नीली गेंदें और आती हैं। नीली गेंदें 3 + 2 = 5; कुल गेंदें 4 + 5 = 9।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 5 sandwiches and 2 more are added. Then 3 are eaten. How many sandwiches remain?",
+          "hi": "5 सैंडविच हैं और 2 और रखे जाते हैं। फिर 3 खा लिए जाते हैं। कितने सैंडविच बचेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 sandwiches.",
+          "hi": "4 सैंडविच।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

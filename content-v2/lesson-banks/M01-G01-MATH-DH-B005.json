@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-DH-B005",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-06",
+  "title": {
+    "en": "Grade 1 Mathematics — Data Handling, Sorting & Patterns Batch 5",
+    "hi": "कक्षा 1 गणित — आँकड़ा प्रबंधन, छँटाई एवं पैटर्न बैच 5"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-DH-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Sorting Objects by Colour",
+        "hi": "रंग के आधार पर वस्तुओं को छाँटना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "We can sort objects into groups by their colour. Objects in one group share the same colour.",
+        "hi": "हम वस्तुओं को उनके रंग के आधार पर समूहों में बाँट सकते हैं। एक समूह की वस्तुओं का रंग समान होता है।"
+      },
+      "examples": [
+        {
+          "en": "Put all red blocks together and all blue blocks together.",
+          "hi": "सभी लाल ब्लॉकों को एक साथ और नीले ब्लॉकों को अलग रखें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which group will a yellow ball join?",
+          "hi": "पीली गेंद किस समूह में रखेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yellow group",
+          "hi": "पीले रंग का समूह"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Sorting by Shape",
+        "hi": "आकार के आधार पर छाँटना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "Objects can be grouped by shape, such as circles, squares and triangles.",
+        "hi": "वस्तुओं को वृत्त, वर्ग और त्रिभुज जैसे आकारों के आधार पर समूहित कर सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Keep all circular buttons in one group.",
+          "hi": "सभी गोल बटनों को एक समूह में रखें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A triangle card belongs to which shape group?",
+          "hi": "त्रिभुज वाला कार्ड किस आकार के समूह में जाएगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Triangle group",
+          "hi": "त्रिभुज समूह"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Sorting by Size",
+        "hi": "आकार के माप के आधार पर छाँटना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "We can group objects as big and small by comparing their sizes.",
+        "hi": "वस्तुओं के आकार की तुलना करके उन्हें बड़े और छोटे समूहों में रख सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Put large balls in one group and small balls in another.",
+          "hi": "बड़ी गेंदों को एक समूह और छोटी गेंदों को दूसरे समूह में रखें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A tiny button belongs to the big or small group?",
+          "hi": "छोटा बटन बड़े या छोटे समूह में जाएगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Small group",
+          "hi": "छोटा समूह"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Making Groups and Counting",
+        "hi": "समूह बनाना और गिनना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "After sorting objects, count how many objects are in each group.",
+        "hi": "वस्तुओं को छाँटने के बाद प्रत्येक समूह में वस्तुओं की संख्या गिनें।"
+      },
+      "examples": [
+        {
+          "en": "A group has 4 red pencils and another has 3 blue pencils.",
+          "hi": "एक समूह में 4 लाल पेंसिल और दूसरे में 3 नीली पेंसिल हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many blue pencils are in the group?",
+          "hi": "समूह में कितनी नीली पेंसिल हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "More and Fewer",
+        "hi": "अधिक और कम"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "Compare two groups by counting. The group with the greater count has more; the other may have fewer.",
+        "hi": "दो समूहों की गिनती करके तुलना करें। जिस समूह की संख्या अधिक हो उसमें अधिक वस्तुएँ हैं।"
+      },
+      "examples": [
+        {
+          "en": "5 stars are more than 2 stars.",
+          "hi": "5 तारे, 2 तारों से अधिक हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which is fewer: 3 shells or 6 shells?",
+          "hi": "किसकी संख्या कम है: 3 सीपियाँ या 6 सीपियाँ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3 shells",
+          "hi": "3 सीपियाँ"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Same Number",
+        "hi": "समान संख्या"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "Two groups have the same number when their counts are equal.",
+        "hi": "जब दो समूहों की गिनती बराबर हो, तो उनमें वस्तुओं की संख्या समान होती है।"
+      },
+      "examples": [
+        {
+          "en": "4 cups and 4 plates are equal in number.",
+          "hi": "4 कप और 4 प्लेटों की संख्या बराबर है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Are 2 pencils and 2 erasers equal in number?",
+          "hi": "क्या 2 पेंसिल और 2 रबर की संख्या बराबर है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes",
+          "hi": "हाँ"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Reading a Picture Graph",
+        "hi": "चित्र आलेख पढ़ना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "A picture graph uses pictures or symbols to show information. Read the key if one is given.",
+        "hi": "चित्र आलेख जानकारी दिखाने के लिए चित्रों या संकेतों का उपयोग करता है। संकेत दिया हो तो उसे पढ़ें।"
+      },
+      "examples": [
+        {
+          "en": "If each star means one child, three stars show three children.",
+          "hi": "यदि हर तारा एक बच्चे को दर्शाता है, तो तीन तारे तीन बच्चों को दिखाते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If one smiley means one student, what do four smileys show?",
+          "hi": "यदि एक स्माइली एक विद्यार्थी को दर्शाती है, तो चार स्माइली कितने विद्यार्थी दिखाती हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 students",
+          "hi": "4 विद्यार्थी"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Making a Simple Tally",
+        "hi": "सरल मिलान चिह्न बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "A tally mark is a short line used to record a count. Make one mark for each item.",
+        "hi": "मिलान चिह्न गिनती दर्ज करने के लिए बनाई गई छोटी रेखा है। हर वस्तु के लिए एक रेखा बनाएँ।"
+      },
+      "examples": [
+        {
+          "en": "Three objects can be recorded as three tally marks: |||.",
+          "hi": "तीन वस्तुओं को तीन मिलान रेखाओं ||| से दिखा सकते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many tally marks are needed for five objects?",
+          "hi": "पाँच वस्तुओं के लिए कितने मिलान चिह्न चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Completing an AB Pattern",
+        "hi": "AB पैटर्न पूरा करना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "An AB pattern repeats two items in order, such as red, blue, red, blue.",
+        "hi": "AB पैटर्न में दो वस्तुएँ क्रम से दोहरती हैं, जैसे लाल, नीला, लाल, नीला।"
+      },
+      "examples": [
+        {
+          "en": "Circle, square, circle, square is an AB pattern.",
+          "hi": "वृत्त, वर्ग, वृत्त, वर्ग एक AB पैटर्न है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: red, blue, red, blue, __.",
+          "hi": "पूरा करें: लाल, नीला, लाल, नीला, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Red",
+          "hi": "लाल"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Creating a Simple Pattern",
+        "hi": "सरल पैटर्न बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Sort or organise familiar objects and information.",
+          "Read or create a simple count, graph or pattern."
+        ],
+        "hi": [
+          "परिचित वस्तुओं और जानकारी को छाँटना या व्यवस्थित करना।",
+          "सरल गिनती, चित्र आलेख या पैटर्न पढ़ना अथवा बनाना।"
+        ]
+      },
+      "content": {
+        "en": "Choose a simple rule and repeat it to make a pattern. You can use colours, shapes or sounds.",
+        "hi": "एक सरल नियम चुनकर उसे दोहराएँ और पैटर्न बनाएँ। रंग, आकृतियाँ या ध्वनियाँ उपयोग कर सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Clap, tap, clap, tap follows a repeating rule.",
+          "hi": "ताली, थपकी, ताली, थपकी एक दोहराता नियम है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Make the next two actions: clap, tap, clap, tap, __, __.",
+          "hi": "अगली दो क्रियाएँ लिखें: ताली, थपकी, ताली, थपकी, __, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Clap, tap",
+          "hi": "ताली, थपकी"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

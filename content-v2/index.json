@@ -117,8 +117,17 @@
         "hi": "डिजिटल कौशल और करियर"
       },
       "file": "modules/06-digital-skills-careers.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "computer-literacy",
+        "coding",
+        "ai-literacy",
+        "cyber-safety",
+        "office-productivity",
+        "digital-creation",
+        "career-readiness",
+        "entrepreneurship"
+      ]
     },
     {
       "id": "M07",

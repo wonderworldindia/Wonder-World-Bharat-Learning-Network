@@ -13,11 +13,11 @@
       "q_en": "By the law of reflection, angle of incidence and reflection are:",
       "options": [
         "असमान",
-        "समान",
         "हमेशा 90°",
+        "समान",
         "शून्य"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "आपतन कोण परावर्तन कोण के बराबर होता है।",
       "explanation_en": "The angle of incidence equals the angle of reflection."
     },
@@ -28,12 +28,12 @@
       "q_hi": "समतल दर्पण में प्रतिबिंब कैसा होता है?",
       "q_en": "The image in a plane mirror is:",
       "options": [
-        "वास्तविक और उल्टा",
         "आभासी, सीधा और समान आकार",
+        "वास्तविक और उल्टा",
         "वास्तविक और छोटा",
         "आभासी और उल्टा"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "समतल दर्पण आभासी, सीधा और समान आकार का प्रतिबिंब बनाता है।",
       "explanation_en": "A plane mirror forms a virtual, erect image of the same size."
     },
@@ -44,12 +44,12 @@
       "q_hi": "अवतल दर्पण का उपयोग दाढ़ी बनाने के दर्पण में क्यों होता है?",
       "q_en": "Why is a concave mirror used as a shaving mirror?",
       "options": [
-        "यह बड़ा सीधा प्रतिबिंब दे सकता है",
         "यह हमेशा छोटा प्रतिबिंब देता है",
         "यह प्रकाश रोकता है",
-        "यह रंग बदलता है"
+        "यह रंग बदलता है",
+        "यह बड़ा सीधा प्रतिबिंब दे सकता है"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "चेहरे को फोकस दूरी के भीतर रखने पर बड़ा, सीधा आभासी प्रतिबिंब मिलता है।",
       "explanation_en": "Within the focal length it forms a magnified, erect virtual image."
     },
@@ -60,12 +60,12 @@
       "q_hi": "उत्तल दर्पण वाहनों में पीछे देखने के लिए क्यों उपयोग होता है?",
       "q_en": "Why are convex mirrors used as rear-view mirrors?",
       "options": [
-        "विस्तृत दृश्य क्षेत्र देते हैं",
         "वास्तविक प्रतिबिंब देते हैं",
+        "विस्तृत दृश्य क्षेत्र देते हैं",
         "हमेशा बड़ा प्रतिबिंब देते हैं",
         "प्रकाश अवशोषित करते हैं"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "explanation_hi": "उत्तल दर्पण छोटा, सीधा प्रतिबिंब और विस्तृत दृश्य क्षेत्र देता है।",
       "explanation_en": "A convex mirror gives an erect diminished image and a wide field of view."
     },
@@ -77,11 +77,11 @@
       "q_en": "What is the SI unit used for lens power?",
       "options": [
         "मीटर",
-        "डायोप्टर",
         "न्यूटन",
+        "डायोप्टर",
         "जूल"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "लेंस शक्ति की इकाई डायोप्टर है, जो m⁻¹ के बराबर है।",
       "explanation_en": "Lens power is measured in dioptres, equivalent to m⁻¹."
     },
@@ -92,12 +92,12 @@
       "q_hi": "उत्तल लेंस सामान्यतः कैसा होता है?",
       "q_en": "A convex lens is generally:",
       "options": [
-        "अपसारी",
         "अभिसारी",
+        "अपसारी",
         "समतल दर्पण",
         "अपारदर्शी"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "उत्तल लेंस समानांतर किरणों को अभिसरित करता है।",
       "explanation_en": "A convex lens converges parallel rays."
     },
@@ -108,12 +108,12 @@
       "q_hi": "अवतल लेंस द्वारा बना प्रतिबिंब सामान्यतः कैसा होता है?",
       "q_en": "An image formed by a concave lens is generally:",
       "options": [
-        "आभासी, सीधा, छोटा",
         "वास्तविक, उल्टा, बड़ा",
         "वास्तविक, सीधा",
-        "हमेशा समान आकार"
+        "हमेशा समान आकार",
+        "आभासी, सीधा, छोटा"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "अवतल लेंस वास्तविक वस्तु का आभासी, सीधा और छोटा प्रतिबिंब बनाता है।",
       "explanation_en": "A concave lens forms a virtual, erect and diminished image of a real object."
     },
@@ -124,12 +124,12 @@
       "q_hi": "अपवर्तन किस कारण होता है?",
       "q_en": "Refraction occurs because:",
       "options": [
-        "प्रकाश की चाल माध्यम बदलने पर बदलती है",
         "प्रकाश रुक जाता है",
+        "प्रकाश की चाल माध्यम बदलने पर बदलती है",
         "रंग समाप्त होता है",
         "दर्पण घूमता है"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "explanation_hi": "माध्यम बदलने पर प्रकाश की चाल बदलती है और किरण मुड़ सकती है।",
       "explanation_en": "Light changes speed between media and may bend."
     },
@@ -141,11 +141,11 @@
       "q_en": "When light enters glass from air, it generally:",
       "options": [
         "अभिलंब से दूर मुड़ता है",
-        "अभिलंब की ओर मुड़ता है",
         "सीधा वापस लौटता है",
+        "अभिलंब की ओर मुड़ता है",
         "रुक जाता है"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "सघन माध्यम में प्रवेश पर किरण अभिलंब की ओर मुड़ती है।",
       "explanation_en": "On entering a denser medium, the ray bends towards the normal."
     },
@@ -156,12 +156,12 @@
       "q_hi": "दर्पण सूत्र में f किसे दर्शाता है?",
       "q_en": "In the mirror formula, f represents:",
       "options": [
+        "फोकस दूरी",
         "वस्तु दूरी",
         "प्रतिबिंब दूरी",
-        "फोकस दूरी",
         "वक्रता त्रिज्या"
       ],
-      "answer_index": 2,
+      "answer_index": 0,
       "explanation_hi": "f दर्पण की फोकस दूरी है।",
       "explanation_en": "f is the focal length of the mirror."
     },

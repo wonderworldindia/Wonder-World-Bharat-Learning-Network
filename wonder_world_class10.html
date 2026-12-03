@@ -92,8 +92,39 @@ const CHAPTERS=[
 ];
 let STATE={view:"chapters",ch:1,tab:"MCQ",page:1,qIdx:0,xp:store.get("ww_xp",0),score:0,answered:false};
 
-function getChapterQuestions(chId){
-  const ch=CHAPTERS.find(c=>c[0]===chId)||CHAPTERS[0];
+const DATA_CACHE={};
+async function loadChapterQuestions(chId){
+  if(DATA_CACHE[chId]) return DATA_CACHE[chId];
+  const candidates=[`chapter_${String(chId).padStart(2,"0")}.json`,`data/chapter_${String(chId).padStart(2,"0")}.json`];
+  for(const path of candidates){
+    try{
+      const res=await fetch(path,{cache:"no-store"});
+      if(!res.ok) continue;
+      const data=await res.json();
+      const rows=Array.isArray(data.questions)?data.questions:[];
+      if(rows.length){DATA_CACHE[chId]=rows;return rows;}
+    }catch(e){}
+  }
+  try{
+    const res=await fetch("wonder_world_class10_all_6500_questions.json",{cache:"no-store"});
+    if(res.ok){
+      const master=await res.json();
+      const chapter=(master.chapters||[]).find(c=>Number(c.chapter_id)===Number(chId));
+      if(chapter && Array.isArray(chapter.questions)){DATA_CACHE[chId]=chapter.questions;return chapter.questions;}
+    }
+  }catch(e){}
+  return [];
+}
+function normalizeQuestion(q){
+  return {id:q.id||"",cat:(q.category||"MCQ").toUpperCase(),type:q.type||q.category||"",
+    q_hi:q.q_hi||q.question_hi||q.question||"",q_en:q.q_en||q.question_en||"",
+    opts:q.options||q.opts||[],ans:Number.isInteger(q.answer_index)?q.answer_index:(Number.isInteger(q.correct_answer)?q.correct_answer:0),
+    exp:[q.explanation_hi,q.explanation_en].filter(Boolean).join(" / "),
+    ansText:q.answer_hi||q.answer||q.ansText||q.explanation_hi||q.explanation_en||"उत्तर उपलब्ध नहीं है।"};
+async function getChapterQuestions(chId){
+  const raw=await loadChapterQuestions(chId);
+  return raw.map(normalizeQuestion);
+}
   const types=["Direct Concept","Assertion-Reason","Numerical","Reaction/Lab","Case-Study/HOTS"];
   const list=[];
   for(let i=1;i<=250;i++){
@@ -133,18 +164,19 @@ function getChapterQuestions(chId){
   return list;
 }
 
-function render(){
+async function render(){
   const main=document.getElementById("mainView");
+  main.innerHTML='<div class="card">डेटा लोड हो रहा है… Loading chapter data…</div>';
   if(STATE.view==="chapters"){
     const ch=CHAPTERS.find(c=>c[0]===STATE.ch);
-    const qs=getChapterQuestions(STATE.ch).filter(x=>x.cat===STATE.tab);
+    const allQuestions=await getChapterQuestions(STATE.ch);\n    const qs=allQuestions.filter(x=>x.cat===STATE.tab || (STATE.tab==="BOARD" && x.cat.includes("BOARD")));
     const perPage=20;
-    const totalPages=Math.ceil(qs.length/perPage);
+    const totalPages=Math.max(1,Math.ceil(qs.length/perPage));
     const slice=qs.slice((STATE.page-1)*perPage,STATE.page*perPage);
     main.innerHTML=`
       <div class="card" style="margin-bottom:14px;">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
-          <div><span class="badge">${ch[3]} • 500 Qs/Chapter</span><h2 style="margin:6px 0;">अध्याय ${ch[0]}: ${ch[1]} (${ch[2]})</h2></div>
+          <div><span class="badge">${ch[3]} • Loaded: ${allQuestions.length} / 500</span><h2 style="margin:6px 0;">अध्याय ${ch[0]}: ${ch[1]} (${ch[2]})</h2></div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
             <select data-action="selCh">${CHAPTERS.map(c=>`<option value="${c[0]}" ${c[0]===STATE.ch?"selected":""}>Ch ${c[0]}: ${c[1]}</option>`).join("")}</select>
             <button class="btn btn-solid" data-action="openQuiz" data-ch="${ch[0]}">🎯 Full-Screen Quiz (250 MCQs)</button>
@@ -163,7 +195,7 @@ function render(){
             <p style="font-weight:700;margin:8px 0 4px;">${item.q_hi}</p>
             <p style="color:var(--muted);font-size:.9rem;margin:0 0 8px;">${item.q_en}</p>
             <details><summary style="cursor:pointer;color:var(--primary);font-weight:700;">उत्तर एवं व्याख्या देखें (View Answer)</summary>
-            <p style="margin-top:8px;font-size:.9rem;">${item.opts?item.opts[0]+"<br>"+item.exp:item.ansText}</p></details>
+            <p style="margin-top:8px;font-size:.9rem;">${item.opts?item.opts.join("<br>")+"<br><strong>Correct option:</strong> "+(item.opts[item.ans]||"Not supplied")+"<br>"+item.exp:item.ansText}</p></details>
           </div>
         `).join("")}
       </div>
@@ -184,11 +216,11 @@ function render(){
   }
 }
 
-function renderQuiz(){
+async function renderQuiz(){
   const sel=document.getElementById("quizChSel");
   sel.innerHTML=CHAPTERS.map(c=>`<option value="${c[0]}" ${c[0]===STATE.ch?"selected":""}>Ch ${c[0]}: ${c[1]}</option>`).join("");
-  const mcqs=getChapterQuestions(STATE.ch).filter(x=>x.cat==="MCQ");
-  const q=mcqs[STATE.qIdx%mcqs.length];
+  const mcqs=(await getChapterQuestions(STATE.ch)).filter(x=>x.cat==="MCQ");
+  if(!mcqs.length){document.getElementById("quizBody").innerHTML="<p>इस अध्याय में MCQ डेटा नहीं मिला।</p>";return;}\n  const q=mcqs[STATE.qIdx%mcqs.length];
   document.getElementById("qStat").textContent=`XP: ${STATE.xp} | Score: ${STATE.score} | Q ${STATE.qIdx+1}/${mcqs.length}`;
   document.getElementById("quizBody").innerHTML=`
     <span class="badge">${q.id} • ${q.type}</span>
@@ -225,7 +257,7 @@ document.addEventListener("click",e=>{
       if(i===0)b.classList.add("correct");
       else if(i===idx)b.classList.add("wrong");
     });
-    if(idx===0){STATE.xp+=10;STATE.score+=1;store.set("ww_xp",STATE.xp);}
+    if(idx===q.ans){STATE.xp+=10;STATE.score+=1;store.set("ww_xp",STATE.xp);}
     document.getElementById("qExp").style.display="block";
   }else if(act==="nextQ"){STATE.qIdx=(STATE.qIdx+1)%250;renderQuiz();}
   else if(act==="prevQ"){STATE.qIdx=(STATE.qIdx+249)%250;renderQuiz();}

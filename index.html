@@ -319,6 +319,21 @@
     header.main-header, .top-banner, .nav-strip, .toast, .no-print { display: none !important; }
     body { background: #fff; color: #000; }
   }
+
+  /* Wonder World V4.2 colourful homepage */
+  .ww-welcome{position:relative;overflow:hidden;border-radius:28px;padding:clamp(24px,4vw,48px);margin:8px 0 28px;color:#fff;background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 24%),linear-gradient(125deg,#28106d 0%,#4f22b8 42%,#1766d2 100%);box-shadow:0 22px 55px rgba(51,33,130,.22)}
+  .ww-welcome-copy{position:relative;z-index:2;max-width:720px}.ww-eyebrow{font-size:.75rem;letter-spacing:1.7px;font-weight:900;color:#e9ddff}.ww-live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:8px;box-shadow:0 0 0 5px #4ade8030}.ww-guided{margin:17px 0 9px;font-size:.76rem;font-weight:900;letter-spacing:1.5px;color:#ffe58a}.ww-guided span{color:#fff}
+  .ww-welcome h1{max-width:720px;font-size:clamp(2rem,5vw,3.65rem);line-height:1.06;letter-spacing:-1.2px;margin:0 0 14px}.ww-welcome-copy>p{max-width:640px;color:#e6eaff;font-size:1.03rem;line-height:1.7;margin-bottom:20px}.ww-welcome-actions{display:flex;gap:10px;flex-wrap:wrap}.ww-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 17px;border:0;border-radius:12px;text-decoration:none;font:800 .9rem system-ui;cursor:pointer}.ww-btn-yellow{background:linear-gradient(120deg,#ffe66d,#ffb82e);color:#29154f;box-shadow:0 7px 20px #120b3d30}.ww-btn-glass{background:#ffffff20;border:1px solid #ffffff75;color:#fff}.ww-trust-line{margin-top:22px;font-size:.69rem;letter-spacing:1px;font-weight:800;color:#d9dcff}.ww-trust-line span{padding:0 7px;color:#ffdf72}
+  .ww-hero-art{position:absolute;right:6%;top:12%;width:290px;height:245px;display:grid;place-items:center;opacity:.95}.ww-orbit{position:absolute;border:1px solid #ffffff65;border-radius:50%;transform:rotate(-24deg)}.ww-orbit-one{width:270px;height:130px}.ww-orbit-two{width:220px;height:210px;transform:rotate(55deg)}.ww-book{font-size:100px;filter:drop-shadow(0 16px 15px #130c4b55);z-index:1}.ww-float{position:absolute;z-index:2;display:grid;place-items:center;width:52px;height:52px;border-radius:17px;background:#fff;color:#21104d;font-size:27px;box-shadow:0 12px 24px #100a3b44}.ww-float-one{top:5px;right:35px}.ww-float-two{bottom:25px;left:18px}.ww-float-three{bottom:0;right:20px}.ww-hero-caption{position:absolute;bottom:-2px;font-size:.62rem;font-weight:900;letter-spacing:2px;color:#e6ddff}
+  .ww-stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:30px}.ww-stats>div{padding:13px 15px;border:1px solid #ffffff38;border-radius:15px;background:#ffffff17;backdrop-filter:blur(10px)}.ww-stats strong,.ww-stats span{display:block}.ww-stats strong{font-size:1.45rem}.ww-stats span{font-size:.73rem;color:#e1e7ff}
+  .ww-section{margin:30px 0}.ww-section-heading{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:16px}.ww-kicker{font-size:.68rem;font-weight:900;letter-spacing:1.8px;color:#6d43c5}.ww-section-heading h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:3px 0;color:var(--text)}.ww-section-heading p{font-size:.9rem;color:var(--muted)}.ww-section-mark{font-size:1.3rem;color:#f0b429;letter-spacing:5px}.ww-launch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .ww-launch{position:relative;overflow:hidden;min-height:176px;text-align:left;border:0;border-radius:20px;padding:19px;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 12px 24px #1d164015;transition:transform .18s ease,box-shadow .18s ease}.ww-launch:hover,.ww-tools-grid button:hover{transform:translateY(-4px);box-shadow:0 16px 30px #1d164025}.ww-launch:after{content:"";position:absolute;width:145px;height:145px;border:1px solid #ffffff42;border-radius:50%;right:-40px;bottom:-70px}.ww-launch-icon{font-size:2rem;margin-bottom:12px}.ww-launch-title{font-size:1.05rem;font-weight:900}.ww-launch-sub{font-size:.77rem;color:#ffffffd9;margin-top:4px}.ww-launch-go{margin-top:auto;padding-top:14px;font-size:.78rem;font-weight:900}.ww-launch-purple{background:linear-gradient(135deg,#7138d2,#4720a7)}.ww-launch-blue{background:linear-gradient(135deg,#2676df,#1746a8)}.ww-launch-orange{background:linear-gradient(135deg,#ff9a35,#e34b36)}.ww-launch-green{background:linear-gradient(135deg,#16a879,#08765f)}.ww-launch-pink{background:linear-gradient(135deg,#e94f9d,#9d287d)}.ww-launch-teal{background:linear-gradient(135deg,#0e9eae,#146a9c)}
+  .ww-featured{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:20px;margin:28px 0;padding:clamp(22px,4vw,34px);border-radius:24px;color:#fff;background:linear-gradient(115deg,#a52c82,#6927bd 56%,#2e4dc8);box-shadow:0 15px 34px #6726a52b}.ww-featured-label{font-size:.7rem;font-weight:900;letter-spacing:1.5px;color:#ffe78b}.ww-featured h2{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.08;margin:10px 0}.ww-featured p{color:#f4eaff;margin-bottom:18px}.ww-featured-art{position:relative;width:170px;height:150px;flex:0 0 170px;display:grid;place-items:center}.ww-featured-art>span{font-size:92px;z-index:1;filter:drop-shadow(0 8px 10px #240d4555)}.ww-featured-art small{position:absolute;right:-4px;bottom:2px;background:#ffe36b;color:#3e1b68;padding:9px 13px;border-radius:13px;font-weight:1000;text-align:center;transform:rotate(8deg)}.ww-featured-orbit{position:absolute;width:150px;height:90px;border:2px dashed #ffffff9c;border-radius:50%;transform:rotate(-25deg)}
+  .ww-tools-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.ww-tools-grid button{min-height:135px;padding:17px;border:1px solid var(--border);border-radius:17px;background:var(--surface);color:var(--text);text-align:left;display:flex;flex-direction:column;align-items:flex-start;gap:6px;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}.ww-tools-grid button>span{font-size:1.8rem}.ww-tools-grid b{font-size:.9rem}.ww-tools-grid small{font-size:.75rem;color:var(--muted)}.ww-learner-chip{padding:9px 13px;border-radius:999px;background:var(--surface-2);color:var(--text);font-size:.8rem;font-weight:800;white-space:nowrap}
+  .ww-catalog-section{padding:22px;border:1px solid var(--border);border-radius:22px;background:var(--surface);box-shadow:var(--shadow)}.ww-catalog-section .grid-filters{margin-top:18px}.ww-launch:focus-visible,.ww-tools-grid button:focus-visible,.ww-btn:focus-visible{outline:3px solid #facc15;outline-offset:3px}
+  @media(max-width:850px){.ww-hero-art{right:1%;opacity:.35}.ww-welcome-copy{max-width:100%}.ww-launch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ww-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.ww-welcome{padding:24px 18px;border-radius:20px}.ww-welcome h1{font-size:2.05rem}.ww-hero-art{right:-70px;top:25px;transform:scale(.75);opacity:.22}.ww-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}.ww-stats>div{padding:11px}.ww-section-heading{align-items:flex-start;flex-direction:column}.ww-launch-grid{gap:10px}.ww-launch{min-height:158px;padding:15px;border-radius:16px}.ww-launch-title{font-size:.92rem}.ww-launch-sub{font-size:.7rem}.ww-featured{padding:22px 18px}.ww-featured-art{width:105px;flex-basis:105px;transform:scale(.8);margin-right:-12px}.ww-featured-art>span{font-size:70px}.ww-tools-grid{gap:9px}.ww-tools-grid button{padding:13px;min-height:125px}.ww-catalog-section{padding:15px}.ww-learner-chip{white-space:normal}}
+
 </style>
 </head>
 <body>
@@ -369,12 +384,12 @@
 <main id="appViewport"></main>
 <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
 <footer class="no-print" style="max-width:1280px;margin:0 auto;padding:18px 16px 28px;color:var(--muted);font-size:.82rem;text-align:center;border-top:1px solid var(--border);">
-  WONDER WORLD – BHARAT LEARNING NETWORK • Guided by Vishwendra Sir • <span id="appVersionLabel">V3.0.0</span><br>
+  WONDER WORLD – BHARAT LEARNING NETWORK • Guided by Vishwendra Sir • <span id="appVersionLabel">V4.2.0</span><br>
   Learner data stays in this browser unless you export and share a backup.
 </footer>
 
 <script>
-const APP_VERSION = "V4.1.0";
+const APP_VERSION = "V4.2.0";
 const STORAGE_KEY = "WW_BHARAT_PLATFORM_STATE_V4";
 const LEGACY_STORAGE_KEYS = ["WW_BHARAT_PLATFORM_STATE_V3", "WW_BHARAT_PLATFORM_STATE_V23", "WW_BHARAT_PLATFORM_STATE_V22", "WW_BHARAT_PLATFORM_STATE_V21", "WW_BHARAT_PLATFORM_STATE_V20", "WW_BHARAT_PLATFORM_STATE_V1"];
 
@@ -846,52 +861,79 @@ function renderView() {
   const profile = getProfile();
 
   if (state.activeView === "home") {
+    const approvedCount = state.courses.filter(c => c.status === "Approved").length;
+    const practiceCount = profile.quizHistory.length;
     vp.innerHTML = `
-      <section class="hero">
-        <div class="badge" style="margin-bottom:10px;">Guided by Vishwendra Sir • Vishwa Tech Group</div>
-        <h1>${isHi ? "आपका संपूर्ण लर्निंग और करियर गंतव्य" : "YOUR COMPLETE LEARNING & CAREER DESTINATION"}</h1>
-        <div class="hindi-tag">${isHi ? "नर्सरी से IAS तक – सीखने और आगे बढ़ने का नया रास्ता।" : "नर्सरी से IAS तक – सीखने और आगे बढ़ने का नया रास्ता।"}</div>
-        <p>${isHi
-          ? "स्कूल शिक्षा, विश्वविद्यालय, सरकारी परीक्षाओं, प्रवेश परीक्षाओं, करियर कौशल और AI लर्निंग के लिए निःशुल्क-प्रथम मॉड्यूल।"
-          : "Explore free-first courses, structured bilingual lessons, practice MCQs, career skills, and AI course generation in one mobile-friendly platform."
-        }</p>
-        <div class="hero-actions">
-          <button class="btn btn-accent" onclick="setView('school')">${isHi ? "निःशुल्क सीखना शुरू करें" : "Start Free Learning"}</button>
-          <button class="btn" style="background:#fff;color:#1e1b4b;" onclick="setView('govt')">${isHi ? "सरकारी परीक्षा तैयारी" : "Government Exam Prep"}</button>
-          <button class="btn" style="background:rgba(255,255,255,0.15);color:#fff;" onclick="setView('jobs')">${isHi ? "करियर अकादमी" : "Career Academy"}</button>
+      <section class="ww-welcome">
+        <div class="ww-welcome-copy">
+          <div class="ww-eyebrow"><span class="ww-live-dot"></span> WONDER WORLD • BHARAT LEARNING NETWORK</div>
+          <div class="ww-guided">GUIDED BY VISHWENDRA SIR <span>✦</span> VISHWA TECH GROUP</div>
+          <h1>${isHi ? "सीखिए, अभ्यास कीजिए और आगे बढ़िए!" : "LEARN MORE. DREAM BIGGER. GO FURTHER."}</h1>
+          <p>${isHi ? "नर्सरी से प्रतियोगी परीक्षाओं और भविष्य के कौशल तक — एक ही रंगीन डिजिटल लर्निंग कैंपस।" : "One colourful digital learning campus for school, entrance exams, government careers and future-ready skills."}</p>
+          <div class="ww-welcome-actions">
+            <button class="ww-btn ww-btn-yellow" onclick="setView('school')">🚀 ${isHi ? "सीखना शुरू करें" : "Start Learning"}</button>
+            <button class="ww-btn ww-btn-glass" onclick="setView('dashboard')">📊 ${isHi ? "मेरा डैशबोर्ड" : "My Dashboard"}</button>
+          </div>
+          <div class="ww-trust-line">🌈 FREE-FIRST LEARNING <span>•</span> 📚 BILINGUAL <span>•</span> 📱 MOBILE FRIENDLY</div>
         </div>
-        <div class="stats-strip">
-          <div class="stat-chip"><strong>${state.courses.filter(c=>c.status==='Approved').length}</strong><span>${isHi ? "स्वीकृत मॉड्यूल" : "Approved Modules"}</span></div>
-          <div class="stat-chip"><strong>${profile.streakDays || 0}d</strong><span>${isHi ? "दैनिक स्ट्रीक" : "Study Streak"}</span></div>
-          <div class="stat-chip"><strong>${profile.completedCourses.length}</strong><span>${isHi ? "पूर्ण पाठ" : "Completed Lessons"}</span></div>
-          <div class="stat-chip"><strong>EN / हिन्दी</strong><span>${isHi ? "द्विभाषी मोड" : "Bilingual Mode"}</span></div>
+        <div class="ww-hero-art" aria-label="Learning illustration">
+          <div class="ww-orbit ww-orbit-one"></div><div class="ww-orbit ww-orbit-two"></div>
+          <div class="ww-book">📚</div><div class="ww-float ww-float-one">✏️</div><div class="ww-float ww-float-two">🧪</div><div class="ww-float ww-float-three">🌍</div>
+          <div class="ww-hero-caption">EXPLORE • DISCOVER • ACHIEVE</div>
+        </div>
+        <div class="ww-stats">
+          <div><strong>${approvedCount}</strong><span>${isHi ? "स्वीकृत मॉड्यूल" : "Learning Modules"}</span></div>
+          <div><strong>${profile.streakDays || 0} 🔥</strong><span>${isHi ? "स्टडी स्ट्रीक" : "Study Streak"}</span></div>
+          <div><strong>${profile.completedCourses.length}</strong><span>${isHi ? "पूर्ण पाठ" : "Lessons Completed"}</span></div>
+          <div><strong>${practiceCount}</strong><span>${isHi ? "अभ्यास प्रयास" : "Practice Attempts"}</span></div>
         </div>
       </section>
 
-      <div class="card">
-        <div class="section-title">
-          <span>${isHi ? "स्मार्ट कोर्स फ़ाइंडर" : "Smart Course Finder"}</span>
-          <span class="muted">${isHi ? "सक्रिय प्रोफ़ाइल:" : "Active Learner:"} <strong>${escapeHTML(profile.name)}</strong></span>
+      <section class="ww-section">
+        <div class="ww-section-heading"><div><span class="ww-kicker">YOUR LEARNING CAMPUS</span><h2>${isHi ? "एक क्लिक में अपना लक्ष्य चुनें" : "Your Learning. One Click Away."}</h2><p>${isHi ? "अपने लक्ष्य के अनुसार आगे बढ़ें।" : "Jump straight into the area you want to explore."}</p></div><span class="ww-section-mark">✦ ✦ ✦</span></div>
+        <div class="ww-launch-grid">
+          <button class="ww-launch ww-launch-purple" onclick="setView('school')"><span class="ww-launch-icon">🏫</span><span class="ww-launch-title">School Learning</span><span class="ww-launch-sub">Nursery – Class 12</span><span class="ww-launch-go">Explore →</span></button>
+          <button class="ww-launch ww-launch-blue" onclick="setView('govt')"><span class="ww-launch-icon">🏛️</span><span class="ww-launch-title">Government Exams</span><span class="ww-launch-sub">UPSC • SSC • Banking • RRB</span><span class="ww-launch-go">Explore →</span></button>
+          <button class="ww-launch ww-launch-orange" onclick="setView('entrance')"><span class="ww-launch-icon">🎯</span><span class="ww-launch-title">Entrance Academy</span><span class="ww-launch-sub">JNVST • Sainik • NEET • JEE</span><span class="ww-launch-go">Explore →</span></button>
+          <button class="ww-launch ww-launch-green" onclick="setView('university')"><span class="ww-launch-icon">🎓</span><span class="ww-launch-title">Higher Education</span><span class="ww-launch-sub">UG • PG • Diploma</span><span class="ww-launch-go">Explore →</span></button>
+          <button class="ww-launch ww-launch-pink" onclick="setView('jobs')"><span class="ww-launch-icon">💼</span><span class="ww-launch-title">Skills & Careers</span><span class="ww-launch-sub">IT • English • AI • Jobs</span><span class="ww-launch-go">Explore →</span></button>
+          <button class="ww-launch ww-launch-teal" onclick="setView('cbt')"><span class="ww-launch-icon">⏱️</span><span class="ww-launch-title">Mock Test Arena</span><span class="ww-launch-sub">Timed CBT practice</span><span class="ww-launch-go">Start Test →</span></button>
         </div>
+      </section>
+
+      <section class="ww-featured">
+        <div class="ww-featured-copy">
+          <span class="ww-featured-label">🔥 FEATURED • NEW LEARNING APP</span>
+          <h2>JNVST CLASS 9<br>500 MCQs CHALLENGE</h2>
+          <p>Microorganisms & Food Preservation • Hindi + English • Practice on mobile</p>
+          <a class="ww-btn ww-btn-yellow" href="./JNVST-Class9-Microorganisms-500-MCQs/">📲 OPEN / INSTALL JNVST APP <span>→</span></a>
+        </div>
+        <div class="ww-featured-art"><div class="ww-featured-orbit"></div><span>🎯</span><small>500<br>MCQs</small></div>
+      </section>
+
+      <section class="ww-section">
+        <div class="ww-section-heading"><div><span class="ww-kicker">STUDY TOOLS</span><h2>${isHi ? "स्मार्ट स्टडी टूल्स" : "Power Tools for Every Learner"}</h2><p>Practice, revise, plan and track your progress.</p></div></div>
+        <div class="ww-tools-grid">
+          <button onclick="setView('revision')"><span>⚡</span><b>Revision Vault</b><small>Quick concepts & formulas</small></button>
+          <button onclick="setView('planner')"><span>🗓️</span><b>Daily Study Planner</b><small>Build a learning streak</small></button>
+          <button onclick="setView('ai-lab')"><span>🤖</span><b>AI Course Studio</b><small>Create and review modules</small></button>
+          <button onclick="setView('boards2027')"><span>📅</span><b>2027 Board Tracker</b><small>CBSE & UP Board</small></button>
+        </div>
+      </section>
+
+      <section class="ww-section ww-catalog-section">
+        <div class="ww-section-heading"><div><span class="ww-kicker">FIND YOUR NEXT LESSON</span><h2>${isHi ? "स्मार्ट कोर्स फ़ाइंडर" : "Discover a Course"}</h2><p>${isHi ? "विषय, कक्षा या बोर्ड से खोजें।" : "Search approved learning modules by subject, class or board."}</p></div><span class="ww-learner-chip">👋 ${escapeHTML(profile.name)}</span></div>
         <div class="grid-filters">
           <select id="filterCat" class="btn" onchange="renderCourseCatalog()">
-            <option value="">All Categories</option>
-            <option value="School Education">School Education</option>
-            <option value="Government Exams">Government Exams</option>
-            <option value="Future Skills & AI">Future Skills & AI</option>
+            <option value="">All Categories</option><option value="School Education">School Education</option><option value="Government Exams">Government Exams</option><option value="Future Skills & AI">Future Skills & AI</option>
           </select>
           <select id="filterBoard" class="btn" onchange="renderCourseCatalog()">
-            <option value="">All Boards / Authorities</option>
-            <option value="CBSE / NCERT">CBSE / NCERT</option>
-            <option value="UP Board / NCERT">UP Board / NCERT</option>
-            <option value="SSC / Railway / State PSC">SSC / Railway / State PSC</option>
-            <option value="Wonder Skill Academy">Wonder Skill Academy</option>
+            <option value="">All Boards / Authorities</option><option value="CBSE / NCERT">CBSE / NCERT</option><option value="UP Board / NCERT">UP Board / NCERT</option><option value="SSC / Railway / State PSC">SSC / Railway / State PSC</option><option value="Wonder Skill Academy">Wonder Skill Academy</option>
           </select>
           <input id="filterQuery" class="btn" type="text" placeholder="Search topic, subject, class..." oninput="renderCourseCatalog()">
         </div>
         <div id="courseCatalogGrid" class="grid-cards"></div>
-      </div>
-
+      </section>
       <div id="activeLessonPanel"></div>
     `;
     renderCourseCatalog();

@@ -159,8 +159,18 @@
         "hi": "शिक्षक संसाधन"
       },
       "file": "modules/08-teacher-resources.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "lesson-plans",
+        "worksheets",
+        "homework",
+        "teaching-activities",
+        "assessment-rubrics",
+        "report-cards",
+        "classroom-management",
+        "parent-communication",
+        "teacher-development"
+      ]
     }
   ],
   "contentRules": {

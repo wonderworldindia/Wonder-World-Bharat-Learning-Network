@@ -13,7 +13,8 @@
     "Grade 1 Mathematics lesson batch 3",
     "Grade 1 Mathematics lesson batch 4",
     "Grade 1 Mathematics lesson batch 5",
-    "Grade 1 Mathematics lesson batch 6"
+    "Grade 1 Mathematics lesson batch 6",
+    "Grade 1 Mathematics lesson batch 7"
   ],
   "results": {
     "jsonFilesChecked": 9,
@@ -60,10 +61,10 @@
       "M03, M04 and M06 are catalog/framework modules; their detailed question banks and lesson libraries remain to be built.",
       "M01 is a curriculum taxonomy/framework, not a complete board-wise lesson bank. Current official syllabus alignment still requires source verification."
     ],
-    "lessonRecordsAdded": 60,
+    "lessonRecordsAdded": 70,
     "lessonIdsDuplicate": 0,
     "lessonBilingualFieldsMissing": 0,
-    "lessonPracticeAnswersChecked": 60
+    "lessonPracticeAnswersChecked": 70
   },
   "moduleInventory": {
     "M01": {
@@ -82,7 +83,7 @@
         "uniqueLessonIds": true,
         "reviewStatus": "draft-needs-teacher-review"
       },
-      "totalGrade1MathematicsLessons": 60,
+      "totalGrade1MathematicsLessons": 70,
       "grade1MathematicsGeometryBatch3": {
         "lessons": 10,
         "practiceItems": 10,
@@ -102,6 +103,12 @@
         "reviewStatus": "draft-needs-teacher-review"
       },
       "grade1MathematicsAdvancedNumberSenseBatch6": {
+        "lessons": 10,
+        "practiceItems": 10,
+        "uniqueLessonIds": true,
+        "reviewStatus": "draft-needs-teacher-review"
+      },
+      "grade1MathematicsAdditionSubtractionMasteryBatch7": {
         "lessons": 10,
         "practiceItems": 10,
         "uniqueLessonIds": true,

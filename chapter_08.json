@@ -13,11 +13,11 @@
       "q_en": "The basic unit of heredity is:",
       "options": [
         "ऊतक",
-        "जीन",
         "अंग",
+        "जीन",
         "कोशिका झिल्ली"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "जीन DNA का वह खंड है जो वंशागत सूचना वहन करता है।",
       "explanation_en": "A gene is a segment of DNA carrying hereditary information."
     },
@@ -28,12 +28,12 @@
       "q_hi": "मनुष्य की सामान्य देह कोशिका में गुणसूत्रों की संख्या है—",
       "q_en": "The number of chromosomes in a typical human body cell is:",
       "options": [
-        "23",
         "23 जोड़े",
+        "23",
         "46 जोड़े",
         "44"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "मानव देह कोशिका में 23 जोड़े अर्थात 46 गुणसूत्र होते हैं।",
       "explanation_en": "A typical human body cell has 23 pairs, or 46 chromosomes."
     },
@@ -44,12 +44,12 @@
       "q_hi": "मेंडल ने अपने प्रयोग किस पौधे पर किए?",
       "q_en": "Mendel performed his experiments on:",
       "options": [
-        "मटर",
         "गेहूँ",
         "मक्का",
-        "सरसों"
+        "सरसों",
+        "मटर"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "मेंडल ने उद्यान मटर के पौधों का अध्ययन किया।",
       "explanation_en": "Mendel studied garden pea plants."
     },
@@ -60,12 +60,12 @@
       "q_hi": "प्रभावी लक्षण विषमयुग्मजी अवस्था में—",
       "q_en": "A dominant trait in a heterozygote:",
       "options": [
-        "प्रकट होता है",
         "हमेशा छिपा रहता है",
+        "प्रकट होता है",
         "नष्ट हो जाता है",
         "केवल नर में दिखता है"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "explanation_hi": "प्रभावी एलील की उपस्थिति में उसका लक्षण दिखाई देता है।",
       "explanation_en": "A dominant allele expresses its trait in a heterozygote."
     },
@@ -77,11 +77,11 @@
       "q_en": "The sex chromosomes in a human female are:",
       "options": [
         "XY",
-        "XX",
         "YY",
+        "XX",
         "XO"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "सामान्य मानव स्त्री में XX गुणसूत्र होते हैं।",
       "explanation_en": "A typical human female has XX chromosomes."
     },
@@ -108,12 +108,12 @@
       "q_hi": "अर्जित लक्षण सामान्यतः सीधे अगली पीढ़ी में क्यों नहीं जाते?",
       "q_en": "Why are acquired traits generally not directly inherited?",
       "options": [
-        "वे DNA में जनन कोशिकाओं को नहीं बदलते",
         "वे हमेशा प्रभावी हैं",
         "वे केवल पौधों में होते हैं",
-        "वे गुणसूत्र हैं"
+        "वे गुणसूत्र हैं",
+        "वे DNA में जनन कोशिकाओं को नहीं बदलते"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "शरीर कोशिकाओं में अर्जित परिवर्तन सामान्यतः जनन कोशिकाओं के DNA को नहीं बदलते।",
       "explanation_en": "Changes in body cells generally do not alter DNA in germ cells."
     },
@@ -124,12 +124,12 @@
       "q_hi": "जीवाश्म किसका प्रमाण देते हैं?",
       "q_en": "Fossils provide evidence of:",
       "options": [
-        "प्राचीन जीवन और परिवर्तन",
         "केवल वर्तमान मौसम",
+        "प्राचीन जीवन और परिवर्तन",
         "पाचन",
         "रक्त परिसंचरण"
       ],
-      "answer_index": 0,
+      "answer_index": 1,
       "explanation_hi": "जीवाश्म अतीत के जीवों और विकासीय इतिहास के संकेत देते हैं।",
       "explanation_en": "Fossils provide clues about past organisms and evolutionary history."
     },
@@ -140,12 +140,12 @@
       "q_hi": "समजात अंगों का उदाहरण है—",
       "q_en": "An example of homologous organs is:",
       "options": [
-        "मनुष्य का हाथ और व्हेल का फ्लिपर",
         "तितली का पंख और पक्षी का पंख",
         "आँख और कान",
+        "मनुष्य का हाथ और व्हेल का फ्लिपर",
         "जड़ और तना"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "इनके मूल संरचनात्मक ढाँचे समान हैं, भले कार्य अलग हों।",
       "explanation_en": "They share a basic structural plan despite different functions."
     },

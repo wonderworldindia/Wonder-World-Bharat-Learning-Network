@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-NO-B013",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Number Operations Advanced Practice Batch 13",
+    "hi": "कक्षा 1 गणित — संख्या संक्रियाएँ उन्नत अभ्यास बैच 13"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-NO-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Add in Any Order",
+        "hi": "किसी भी क्रम में जोड़ें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "When adding numbers, you can change their order and the total stays the same. Choose the order that is easier to count.",
+        "hi": "संख्याओं को जोड़ते समय उनका क्रम बदलने पर भी कुल नहीं बदलता। गिनने में आसान क्रम चुनें।"
+      },
+      "examples": [
+        {
+          "en": "2 + 7 = 9 and 7 + 2 = 9.",
+          "hi": "2 + 7 = 9 और 7 + 2 = 9।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Find 3 + 8 by changing the order to make counting easier.",
+          "hi": "गिनती आसान करने के लिए क्रम बदलकर 3 + 8 हल करें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8 + 3 = 11.",
+          "hi": "8 + 3 = 11।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Break a Number to Add",
+        "hi": "जोड़ने के लिए संख्या को बाँटें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "You can split a number into smaller parts to make addition easier. Add one part first, then add the remaining part.",
+        "hi": "जोड़ आसान बनाने के लिए किसी संख्या को छोटे भागों में बाँट सकते हैं। पहले एक भाग जोड़ें, फिर बचा हुआ भाग जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "8 + 5 can be 8 + 2 + 3 = 13.",
+          "hi": "8 + 5 को 8 + 2 + 3 = 13 लिख सकते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Solve 7 + 6 by splitting 6 into 3 and 3.",
+          "hi": "6 को 3 और 3 में बाँटकर 7 + 6 हल करें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7 + 3 + 3 = 13.",
+          "hi": "7 + 3 + 3 = 13।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Subtract by Counting Up",
+        "hi": "आगे गिनकर घटाव करें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "To find the difference between two nearby numbers, start at the smaller number and count up to the larger number. The number of steps is the difference.",
+        "hi": "दो पास-पास की संख्याओं का अंतर जानने के लिए छोटी संख्या से बड़ी संख्या तक आगे गिनें। गिनती के कदम ही अंतर बताते हैं।"
+      },
+      "examples": [
+        {
+          "en": "From 8 to 12 is 4 steps, so 12 − 8 = 4.",
+          "hi": "8 से 12 तक 4 कदम हैं, इसलिए 12 − 8 = 4।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Count up from 7 to 11. What is 11 − 7?",
+          "hi": "7 से 11 तक आगे गिनें। 11 − 7 कितना है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4.",
+          "hi": "4।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Use Addition to Check Subtraction",
+        "hi": "घटाव की जाँच जोड़ से करें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "Addition and subtraction are related. After subtracting, add the answer to the number taken away. If you get the starting number, the subtraction is correct.",
+        "hi": "जोड़ और घटाव आपस में जुड़े हैं। घटाव के बाद उत्तर में घटाई गई संख्या जोड़ें। यदि शुरुआती संख्या मिल जाए, तो घटाव सही है।"
+      },
+      "examples": [
+        {
+          "en": "14 − 5 = 9. Check: 9 + 5 = 14.",
+          "hi": "14 − 5 = 9। जाँच: 9 + 5 = 14।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If 13 − 4 = 9, which addition checks it?",
+          "hi": "यदि 13 − 4 = 9 है, तो इसकी जाँच कौन-सा जोड़ करेगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9 + 4 = 13.",
+          "hi": "9 + 4 = 13।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Add Three Small Numbers",
+        "hi": "तीन छोटी संख्याएँ जोड़ें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "Add three numbers by joining two numbers that are easy to add first. Then add the third number to that total.",
+        "hi": "तीन संख्याओं में पहले उन दो संख्याओं को जोड़ें जिन्हें जोड़ना आसान हो। फिर उस कुल में तीसरी संख्या जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "2 + 8 + 3 = 10 + 3 = 13.",
+          "hi": "2 + 8 + 3 = 10 + 3 = 13।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Find 4 + 6 + 5.",
+          "hi": "4 + 6 + 5 निकालें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "15.",
+          "hi": "15।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Missing Number in a Subtraction",
+        "hi": "घटाव में गायब संख्या खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "A subtraction sentence may have a missing number. Think about the starting number and the answer to find how many were taken away.",
+        "hi": "घटाव के वाक्य में एक संख्या गायब हो सकती है। शुरुआती संख्या और उत्तर देखकर पता करें कि कितनी वस्तुएँ घटाई गईं।"
+      },
+      "examples": [
+        {
+          "en": "10 − __ = 6. Four were taken away.",
+          "hi": "10 − __ = 6। चार घटाए गए।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete 12 − __ = 8.",
+          "hi": "12 − __ = 8 पूरा करें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4.",
+          "hi": "4।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Compare Two Ways to Reach a Total",
+        "hi": "एक कुल तक पहुँचने के दो तरीकों की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "Different addition sentences can make the same total. Work out each sentence and compare the results.",
+        "hi": "जोड़ के अलग-अलग वाक्य एक ही कुल दे सकते हैं। प्रत्येक वाक्य हल करें और उत्तरों की तुलना करें।"
+      },
+      "examples": [
+        {
+          "en": "6 + 4 and 7 + 3 both make 10.",
+          "hi": "6 + 4 और 7 + 3 दोनों का कुल 10 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Do 5 + 5 and 8 + 2 make the same total?",
+          "hi": "क्या 5 + 5 और 8 + 2 का कुल समान है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes. Both make 10.",
+          "hi": "हाँ। दोनों का कुल 10 है।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Solve a Take-Away Story with Two Groups",
+        "hi": "दो समूहों वाली घटाव कहानी हल करें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "First combine the groups to find the total. Then subtract the number that is taken away. Follow the story in the correct order.",
+        "hi": "पहले दोनों समूहों को जोड़कर कुल निकालें। फिर हटाई गई संख्या घटाएँ। कहानी में दिए क्रम का पालन करें।"
+      },
+      "examples": [
+        {
+          "en": "There are 5 red and 4 blue balloons. If 3 balloons pop, 5 + 4 − 3 = 6 remain.",
+          "hi": "5 लाल और 4 नीले गुब्बारे हैं। यदि 3 गुब्बारे फूट जाएँ, तो 5 + 4 − 3 = 6 बचेंगे।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 6 birds on one tree and 3 on another. Two fly away. How many remain?",
+          "hi": "एक पेड़ पर 6 और दूसरे पर 3 पक्षी हैं। 2 उड़ जाते हैं। कितने बचेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7 birds.",
+          "hi": "7 पक्षी।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Choose Addition or Subtraction",
+        "hi": "जोड़ या घटाव चुनें"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "Read what happens in the story. Use addition when groups join or increase. Use subtraction when some are taken away or you need to find how many remain.",
+        "hi": "कहानी में क्या हो रहा है, ध्यान से पढ़ें। समूह जुड़ें या बढ़ें तो जोड़ करें। कुछ हटें या बचे हुए जानने हों तो घटाव करें।"
+      },
+      "examples": [
+        {
+          "en": "If 4 more books arrive, add. If 4 books are given away, subtract.",
+          "hi": "यदि 4 किताबें और आएँ, तो जोड़ें। यदि 4 किताबें दे दी जाएँ, तो घटाएँ।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A child has 9 stickers and gives away 2. Which operation should be used?",
+          "hi": "एक बच्चे के पास 9 स्टिकर हैं और वह 2 दे देता है। कौन-सी संक्रिया करेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Subtraction.",
+          "hi": "घटाव।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NO-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Write a Number Story from an Equation",
+        "hi": "समीकरण से संख्या-कहानी बनाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Select a useful addition or subtraction strategy for a simple problem.",
+          "Use number relationships to calculate and check an answer."
+        ],
+        "hi": [
+          "सरल प्रश्न के लिए जोड़ या घटाव की उपयोगी विधि चुनना।",
+          "संख्या संबंधों से गणना करना और उत्तर की जाँच करना।"
+        ]
+      },
+      "content": {
+        "en": "A number sentence can describe a real event. For addition, make a story where groups join. For subtraction, describe something being taken away.",
+        "hi": "एक गणितीय वाक्य किसी वास्तविक घटना को बता सकता है। जोड़ के लिए समूहों के मिलने की कहानी बनाएँ। घटाव के लिए कुछ वस्तुओं के हटने की कहानी बनाएँ।"
+      },
+      "examples": [
+        {
+          "en": "For 5 + 3 = 8: I have 5 shells and find 3 more. Now I have 8.",
+          "hi": "5 + 3 = 8 के लिए: मेरे पास 5 सीपियाँ हैं और 3 और मिलती हैं। अब 8 हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Make a short take-away story for 7 − 2 = 5.",
+          "hi": "7 − 2 = 5 के लिए घटाव की छोटी कहानी बनाएँ।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Example: I had 7 mangoes and gave away 2. I have 5 left.",
+          "hi": "उदाहरण: मेरे पास 7 आम थे और मैंने 2 दे दिए। मेरे पास 5 बचे।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

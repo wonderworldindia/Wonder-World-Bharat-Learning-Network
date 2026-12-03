@@ -116,54 +116,18 @@ async function loadChapterQuestions(chId){
   return [];
 }
 function normalizeQuestion(q){
-  return {id:q.id||"",cat:(q.category||"MCQ").toUpperCase(),type:q.type||q.category||"",
+  const rawCategory=String(q.category||"MCQ");
+  const category=rawCategory==="Extra_Board_PYQ"?"BOARD":rawCategory.toUpperCase();
+  return {id:q.id||"",cat:category,type:q.type||q.marks||rawCategory,
     q_hi:q.q_hi||q.question_hi||q.question||"",q_en:q.q_en||q.question_en||"",
-    opts:q.options||q.opts||[],ans:Number.isInteger(q.answer_index)?q.answer_index:(Number.isInteger(q.correct_answer)?q.correct_answer:0),
+    opts:q.options||q.opts||[],ans:null,
     exp:[q.explanation_hi,q.explanation_en].filter(Boolean).join(" / "),
-    ansText:q.answer_hi||q.answer||q.ansText||q.explanation_hi||q.explanation_en||"उत्तर उपलब्ध नहीं है।"};
+    ansText:[q.a_hi,q.a_en,q.answer_hi,q.answer,q.ansText].filter(Boolean).join(" / ")||"उत्तर उपलब्ध नहीं है।"};
+}
 async function getChapterQuestions(chId){
   const raw=await loadChapterQuestions(chId);
   return raw.map(normalizeQuestion);
 }
-  const types=["Direct Concept","Assertion-Reason","Numerical","Reaction/Lab","Case-Study/HOTS"];
-  const list=[];
-  for(let i=1;i<=250;i++){
-    const t=types[(i-1)%5];
-    list.push({
-      id:`CH${chId}-MCQ-${i}`,cat:"MCQ",type:t,
-      q_hi:`[अध्याय ${chId} • ${t} #${i}] ${ch[1]} की अवधारणा पर आधारित प्रश्न #${i} क्या दर्शाता है?`,
-      q_en:`[Ch ${chId} • ${t} #${i}] What does concept question #${i} on ${ch[2]} demonstrate?`,
-      opts:[
-        `A. मानक वैज्ञानिक सिद्धांत एवं संतुलित नियम (#${i})`,
-        `B. विपरीत अभिक्रिया स्थिति (#${i})`,
-        `C. अपूर्ण प्रायोगिक प्रेक्षण (#${i})`,
-        `D. उपरोक्त में से कोई नहीं`
-      ],
-      ans:0,
-      exp:`व्याख्या / Explanation: ${ch[1]} (${ch[2]}) के UP Board पाठ्यक्रम बिंदु #${i} के अनुसार विकल्प A सही है।`
-    });
-  }
-  for(let i=1;i<=125;i++){
-    list.push({
-      id:`CH${chId}-NCERT-${i}`,cat:"NCERT",type:"NCERT Q&A",
-      q_hi:`[NCERT #${i}] ${ch[1]} का महत्वपूर्ण प्रश्न #${i} लिखिए।`,
-      q_en:`[NCERT #${i}] Explain textbook concept #${i} of ${ch[2]}.`,
-      ansText:`उत्तर / Answer: ${ch[1]} (${ch[2]}) के अंतर्गत परिभाषा, रासायनिक/भौतिक सूत्र तथा उदाहरण बोर्ड परीक्षा हेतु अनिवार्य हैं।`
-    });
-  }
-  const mks=["1M","2M","4M","6M"];
-  for(let i=1;i<=125;i++){
-    const mk=mks[(i-1)%4];
-    list.push({
-      id:`CH${chId}-BOARD-${i}`,cat:"BOARD",type:mk,
-      q_hi:`[UP Board PYQ • ${mk} • #${i}] ${ch[1]} से संबंधित बोर्ड प्रश्न #${i}।`,
-      q_en:`[UP Board PYQ • ${mk} • #${i}] Board exam question #${i} from ${ch[2]}.`,
-      ansText:`आदर्श उत्तर (${mk}): चरणबद्ध विधि, आवश्यक चित्र/समीकरण एवं मात्रक सहित उत्तर लिखें।`
-    });
-  }
-  return list;
-}
-
 async function render(){
   const main=document.getElementById("mainView");
   main.innerHTML='<div class="card">डेटा लोड हो रहा है… Loading chapter data…</div>';
@@ -252,21 +216,17 @@ document.addEventListener("click",e=>{
     render();
   }else if(act==="ansOpt"){
     const idx=Number(el.dataset.idx);
-    document.querySelectorAll("#quizBody .opt").forEach((b,i)=>{
-      b.disabled=true;
-      if(i===0)b.classList.add("correct");
-      else if(i===idx)b.classList.add("wrong");
-    });
-    if(idx===q.ans){STATE.xp+=10;STATE.score+=1;store.set("ww_xp",STATE.xp);}
-    document.getElementById("qExp").style.display="block";
+    document.querySelectorAll("#quizBody .opt").forEach(b=>{b.disabled=true;});
+    const feedback=document.getElementById("qExp");
+    feedback.style.display="block";
+    feedback.textContent="Answer key not verified. Uploaded data marks every MCQ as option A; this is unscored practice. No XP or marks awarded.";
   }else if(act==="nextQ"){STATE.qIdx=(STATE.qIdx+1)%250;renderQuiz();}
   else if(act==="prevQ"){STATE.qIdx=(STATE.qIdx+249)%250;renderQuiz();}
   else if(act==="speakQ"){
     try{window.speechSynthesis?.cancel();const u=new SpeechSynthesisUtterance(document.querySelector("#quizBody h3")?.textContent||"");u.lang="hi-IN";window.speechSynthesis?.speak(u);}catch(err){}
   }else if(act==="stopSpeak"){try{window.speechSynthesis?.cancel();}catch(err){}}
   else if(act==="audit"){
-    let total=0;CHAPTERS.forEach(c=>total+=getChapterQuestions(c[0]).length);
-    alert(`✅ FULL AUDIT PASSED!\n• Chapters: 13\n• Total Verified Bilingual Q&As: ${total} (500 per chapter)\n• Full-Screen Quiz Studio: Active\n• Storage Fallback: Safe`);
+    alert("DATA AUDIT — NOT CONTENT VERIFIED\\nThe 6,500 records are present, but MCQ answer indices are all A and question wording is template-like. Scoring is disabled pending expert review.");
   }
 });
 

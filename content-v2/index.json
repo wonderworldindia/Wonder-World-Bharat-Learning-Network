@@ -98,8 +98,16 @@
         "hi": "उच्च शिक्षा"
       },
       "file": "modules/05-higher-education.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "undergraduate",
+        "postgraduate",
+        "diploma",
+        "professional-programmes",
+        "open-distance-learning",
+        "vocational-pathways",
+        "research"
+      ]
     },
     {
       "id": "M06",

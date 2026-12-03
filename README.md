@@ -42,3 +42,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 10: `content-v2/lesson-banks/M01-G01-MATH-MIX-B010.json` — 10 bilingual real-life application lessons combining number stories, equal sharing, addition/subtraction, shapes, measurement, time, shopping and picture graphs.
 - Grade 1 Mathematics lesson inventory in this sequence: **100 lessons across 10 batches**. Lessons remain teacher-created drafts pending teacher review and official syllabus alignment checks.
+
+- Batch 11: `content-v2/lesson-banks/M01-G01-MATH-MM-B011.json` — 10 bilingual lessons on make-ten facts, doubles, near doubles, missing addends, counting patterns, odd/even pairs, comparing sums, shape reasoning and number riddles.
+- Grade 1 Mathematics lesson inventory in this sequence: **110 lessons across 11 batches**. All remain teacher-created drafts pending teacher review and official syllabus alignment checks.

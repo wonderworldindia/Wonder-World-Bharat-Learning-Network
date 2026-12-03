@@ -180,7 +180,7 @@ async function render(){
   }
 }
 
-async function renderQuiz(){
+async async function renderQuiz(){
   const sel=document.getElementById("quizChSel");
   sel.innerHTML=CHAPTERS.map(c=>`<option value="${c[0]}" ${c[0]===STATE.ch?"selected":""}>Ch ${c[0]}: ${c[1]}</option>`).join("");
   const mcqs=(await getChapterQuestions(STATE.ch)).filter(x=>x.cat==="MCQ");

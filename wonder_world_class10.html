@@ -1,252 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WONDER WORLD • UP Board Class 10 Science (6,500 Qs)</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wonder World • Class 10 Science</title>
 <style>
-:root{--bg:#f4f7ff;--card:#ffffff;--primary:#2563eb;--secondary:#7c3aed;--text:#0f172a;--muted:#475569;--border:#cbd5e1;--ok:#059669;--err:#dc2626;}
-body.theme-purple{--bg:#f5f3ff;--primary:#6d28d9;--secondary:#2563eb;}
-body.theme-teal{--bg:#f0fdfa;--primary:#0d9488;--secondary:#0284c7;}
-body.theme-dark{--bg:#0f172a;--card:#1e293b;--primary:#38bdf8;--secondary:#a78bfa;--text:#f8fafc;--muted:#94a3b8;--border:#334155;}
-body.theme-gold{--bg:#fffbeb;--primary:#b45309;--secondary:#1d4ed8;}
-*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;}
-body{margin:0;background:var(--bg);color:var(--text);transition:.2s;}
-.topbar{position:sticky;top:0;z-index:50;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 4px 14px rgba(0,0,0,.15);}
-.brand{font-weight:800;font-size:1.1rem;}
-.nav{display:flex;flex-wrap:wrap;gap:6px;}
-.btn{border:none;border-radius:10px;padding:8px 12px;font-weight:700;cursor:pointer;background:rgba(255,255,255,.18);color:#fff;font-size:.85rem;}
-.btn.active,.btn-primary{background:#fff;color:var(--primary);}
-.btn-solid{background:var(--primary);color:#fff;}
-.btn-danger{background:var(--err);color:#fff;}
-.container{max-width:1100px;margin:16px auto;padding:0 14px;}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,.05);}
-.badge{display:inline-block;padding:3px 8px;border-radius:999px;font-size:.75rem;font-weight:700;background:rgba(37,99,235,.12);color:var(--primary);}
-.opt{display:block;width:100%;text-align:left;padding:10px 12px;margin:7px 0;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);cursor:pointer;font-weight:600;}
-.opt.correct{background:#d1fae5;border-color:#059669;color:#065f46;}
-.opt.wrong{background:#fee2e2;border-color:#dc2626;color:#991b1b;}
-body.quiz-fullscreen .topbar,body.quiz-fullscreen #mainView{display:none!important;}
-#quizOverlay{display:none;position:fixed;inset:0;z-index:9999;background:var(--bg);overflow-y:auto;padding:14px;}
-body.quiz-fullscreen #quizOverlay{display:block;}
-.quiz-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:12px 16px;border-radius:14px;margin-bottom:14px;}
-input,select{padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--text);}
+:root{--blue:#2563eb;--violet:#6d28d9;--bg:#f3f6ff;--ink:#172033;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,Arial,sans-serif}
+header{background:linear-gradient(120deg,#2563eb,#713fe8);color:#fff;padding:20px 16px;box-shadow:0 3px 14px #0002}
+h1{font-size:1.35rem;margin:0 0 14px}.nav{display:flex;gap:8px;flex-wrap:wrap}
+button,select{border:0;border-radius:12px;padding:11px 14px;font-size:1rem;font-weight:700}
+button{background:#ffffff2b;color:white}button.primary{background:white;color:#2563eb}
+select{background:#fff;color:#172033}
+main{max-width:1000px;margin:16px auto;padding:0 12px}
+.card{background:var(--card);border:1px solid #dbe3f2;border-radius:14px;padding:15px;margin-bottom:12px;box-shadow:0 2px 8px #18264a0c}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tabs button{background:#e1eaff;color:#1e40af}.tabs button.active{background:#2563eb;color:white}
+.meta{color:#64748b;font-size:.88rem}.question{font-weight:700;line-height:1.55}.answer{margin-top:10px;padding:10px;background:#f0f7ff;border-radius:10px;white-space:pre-wrap}
+.pager{display:flex;justify-content:center;align-items:center;gap:12px;margin:18px 0}.pager button{background:#2563eb;color:white}
+.status{padding:14px;border-radius:12px;background:#fff7ed;color:#9a3412;white-space:pre-wrap}
+@media(max-width:540px){h1{font-size:1.18rem}button,select{font-size:.92rem;padding:10px}.card{padding:12px}}
 </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="brand">WONDER WORLD • UP Board Class 10 Science (6,500 Qs)</div>
-  <div class="nav">
-    <button class="btn active" data-action="view" data-val="chapters">📚 Chapters (13)</button>
-    <button class="btn" data-action="openQuiz" data-ch="1">🎯 Full-Screen Quiz Studio</button>
-    <button class="btn" data-action="view" data-val="paper">🏛️ 70M Simulator</button>
-    <button class="btn" data-action="view" data-val="lab">🔬 30M Lab</button>
-    <button class="btn" data-action="audit">🩺 Full Audit</button>
-    <select data-action="theme" aria-label="Theme">
-      <option value="">Royal Blue</option>
-      <option value="theme-purple">Violet</option>
-      <option value="theme-teal">Ocean Teal</option>
-      <option value="theme-gold">Amber Gold</option>
-      <option value="theme-dark">Dark Mode</option>
-    </select>
-  </div>
-</header>
-
-<main id="mainView" class="container"></main>
-
-<section id="quizOverlay">
-  <div class="container" style="margin-top:0;">
-    <div class="quiz-head">
-      <div><strong>🎯 FULL-SCREEN QUIZ STUDIO</strong> • <span id="qStat">XP: 0 | Score: 0</span></div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <select id="quizChSel" data-action="quizCh"></select>
-        <button class="btn" data-action="speakQ">🔊 Read Q</button>
-        <button class="btn" data-action="stopSpeak">⏹ Stop</button>
-        <button class="btn-danger btn" data-action="exitQuiz">✕ Exit Quiz (बाहर निकलें)</button>
-      </div>
-    </div>
-    <div id="quizBody" class="card"></div>
-  </div>
-</section>
-
+<header><h1>WONDER WORLD • UP Board Class 10 Science (6,500 Qs)</h1>
+<div class="nav">
+<button class="primary" id="chaptersBtn">📚 Chapters (13)</button>
+<button id="quizBtn">🎯 Quiz Studio</button>
+<button id="paperBtn">🏛️ 70M Simulator</button>
+<button id="labBtn">🔬 30M Lab</button>
+<button id="auditBtn">🩺 Data Audit</button>
+<select id="theme"><option value="">Royal Blue</option><option value="purple">Violet</option><option value="teal">Teal</option><option value="dark">Dark</option></select>
+</div></header>
+<main id="app"><div class="card">⏳ Loading chapter list…</div></main>
 <script>
-const MEM={};
-const store={
-  get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return MEM[k]!==undefined?MEM[k]:d;}},
-  set(k,v){MEM[k]=v;try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
-};
-const CHAPTERS=[
-  [1,"रासायनिक अभिक्रियाएँ एवं समीकरण","Chemical Reactions & Equations","Chemistry"],
-  [2,"अम्ल, क्षारक एवं लवण","Acids, Bases & Salts","Chemistry"],
-  [3,"धातु एवं अधातु","Metals & Non-metals","Chemistry"],
-  [4,"कार्बन एवं उसके यौगिक","Carbon & Its Compounds","Chemistry"],
-  [5,"जैव प्रक्रम","Life Processes","Biology"],
-  [6,"नियंत्रण एवं समन्वय","Control & Coordination","Biology"],
-  [7,"जीव जनन कैसे करते हैं","How Do Organisms Reproduce?","Biology"],
-  [8,"आनुवंशिकता एवं जैव विकास","Heredity & Evolution","Biology"],
-  [9,"प्रकाश – परावर्तन तथा अपवर्तन","Light – Reflection & Refraction","Physics"],
-  [10,"मानव नेत्र तथा रंगबिरंगा संसार","Human Eye & Colourful World","Physics"],
-  [11,"विद्युत","Electricity","Physics"],
-  [12,"विद्युत धारा के चुम्बकीय प्रभाव","Magnetic Effects of Current","Physics"],
-  [13,"हमारा पर्यावरण","Our Environment","Biology"]
-];
-let STATE={view:"chapters",ch:1,tab:"MCQ",page:1,qIdx:0,xp:store.get("ww_xp",0),score:0,answered:false};
-
-const DATA_CACHE={};
-async function loadChapterQuestions(chId){
-  if(DATA_CACHE[chId]) return DATA_CACHE[chId];
-  const file=`chapter_${String(chId).padStart(2,"0")}.json`;
-  const candidates=[`/Wonder-World-Bharat-Learning-Network/${file}`,file,`data/${file}`];
-  for(const path of candidates){
-    try{
-      const res=await fetch(path,{cache:"no-store"});
-      if(!res.ok) continue;
-      const data=await res.json();
-      const rows=Array.isArray(data.questions)?data.questions:[];
-      if(rows.length){DATA_CACHE[chId]=rows;return rows;}
-    }catch(e){}
-  }
-  try{
-    const res=await fetch("/Wonder-World-Bharat-Learning-Network/wonder_world_class10_all_6500_questions.json",{cache:"no-store"});
-    if(res.ok){
-      const master=await res.json();
-      const chapter=(master.chapters||[]).find(c=>Number(c.chapter_id)===Number(chId));
-      if(chapter && Array.isArray(chapter.questions)){DATA_CACHE[chId]=chapter.questions;return chapter.questions;}
-    }
-  }catch(e){}
-  return [];
+"use strict";
+const app=document.getElementById("app");
+const chapters=[
+[1,"रासायनिक अभिक्रियाएँ एवं समीकरण","Chemical Reactions & Equations","Chemistry"],
+[2,"अम्ल, क्षारक एवं लवण","Acids, Bases & Salts","Chemistry"],
+[3,"धातु एवं अधातु","Metals & Non-metals","Chemistry"],
+[4,"कार्बन एवं उसके यौगिक","Carbon & Its Compounds","Chemistry"],
+[5,"जैव प्रक्रम","Life Processes","Biology"],
+[6,"नियंत्रण एवं समन्वय","Control & Coordination","Biology"],
+[7,"जीव जनन कैसे करते हैं","How Do Organisms Reproduce?","Biology"],
+[8,"आनुवंशिकता एवं जैव विकास","Heredity & Evolution","Biology"],
+[9,"प्रकाश – परावर्तन तथा अपवर्तन","Light – Reflection & Refraction","Physics"],
+[10,"मानव नेत्र तथा रंगबिरंगा संसार","Human Eye & Colourful World","Physics"],
+[11,"विद्युत","Electricity","Physics"],
+[12,"विद्युत धारा के चुम्बकीय प्रभाव","Magnetic Effects of Current","Physics"],
+[13,"हमारा पर्यावरण","Our Environment","Biology"]];
+let selected=1,tab="MCQ",page=1,mode="chapters",master=null,cache={};
+const esc=v=>String(v??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+function category(q){return q.category==="Extra_Board_PYQ"?"BOARD":String(q.category||"MCQ").toUpperCase();}
+async function loadChapter(n){
+ if(cache[n])return cache[n];
+ const name="chapter_"+String(n).padStart(2,"0")+".json";
+ const urls=["./"+name,"./data/"+name];
+ for(const url of urls){try{const res=await fetch(new URL(url,location.href),{cache:"no-store"});if(res.ok){const d=await res.json();if(Array.isArray(d.questions)&&d.questions.length){cache[n]=d.questions;return cache[n];}}}catch(e){}}
+ if(!master){const res=await fetch(new URL("./wonder_world_class10_all_6500_questions.json",location.href),{cache:"no-store"});if(!res.ok)throw new Error("Master JSON HTTP "+res.status);master=await res.json();}
+ const ch=(master.chapters||[]).find(x=>Number(x.chapter_id)===n);
+ if(!ch||!Array.isArray(ch.questions))throw new Error("Chapter "+n+" not found in master JSON");
+ cache[n]=ch.questions;return cache[n];
 }
-function normalizeQuestion(q){
-  const rawCategory=String(q.category||"MCQ");
-  const category=rawCategory==="Extra_Board_PYQ"?"BOARD":rawCategory.toUpperCase();
-  return {id:q.id||"",cat:category,type:q.type||q.marks||rawCategory,
-    q_hi:q.q_hi||q.question_hi||q.question||"",q_en:q.q_en||q.question_en||"",
-    opts:q.options||q.opts||[],ans:null,
-    exp:[q.explanation_hi,q.explanation_en].filter(Boolean).join(" / "),
-    ansText:[q.a_hi,q.a_en,q.answer_hi,q.answer,q.ansText].filter(Boolean).join(" / ")||"उत्तर उपलब्ध नहीं है।"};
-}
-async function getChapterQuestions(chId){
-  const raw=await loadChapterQuestions(chId);
-  return raw.map(normalizeQuestion);
-}
+function titleBlock(ch,total){return '<div class="card"><div class="meta">'+esc(ch[3])+' • Loaded '+total+' / 500 records</div><h2>अध्याय '+ch[0]+': '+esc(ch[1])+'</h2><div class="meta">'+esc(ch[2])+'</div><label>Chapter: <select id="chapterSelect">'+chapters.map(x=>'<option value="'+x[0]+'" '+(x[0]===selected?'selected':'')+'>Chapter '+x[0]+' — '+esc(x[2])+'</option>').join("")+'</select></label><div class="tabs"><button data-tab="MCQ" class="'+(tab==="MCQ"?"active":"")+'">MCQ</button><button data-tab="NCERT" class="'+(tab==="NCERT"?"active":"")+'">NCERT Q&A</button><button data-tab="BOARD" class="'+(tab==="BOARD"?"active":"")+'">Board Questions</button></div></div>';}
 async function render(){
-  const main=document.getElementById("mainView");
-  main.innerHTML='<div class="card">डेटा लोड हो रहा है… Loading chapter data…</div>';
-  if(STATE.view==="chapters"){
-    const ch=CHAPTERS.find(c=>c[0]===STATE.ch);
-    const allQuestions=await getChapterQuestions(STATE.ch);
-    if(!allQuestions.length){main.innerHTML=`<div class="card"><h2>⚠️ Question data could not be loaded</h2><p>Chapter ${STATE.ch} data file was not found at the published site path.</p><p>Refresh the page. If the problem continues, check GitHub Pages file paths.</p><button class="btn btn-solid" onclick="location.reload()">Retry loading</button></div>`;return;}
-    const qs=allQuestions.filter(x=>x.cat===STATE.tab || (STATE.tab==="BOARD" && x.cat.includes("BOARD")));
-    const perPage=20;
-    const totalPages=Math.max(1,Math.ceil(qs.length/perPage));
-    const slice=qs.slice((STATE.page-1)*perPage,STATE.page*perPage);
-    main.innerHTML=`
-      <div class="card" style="margin-bottom:14px;">
-        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
-          <div><span class="badge">${ch[3]} • Loaded: ${allQuestions.length} / 500</span><h2 style="margin:6px 0;">अध्याय ${ch[0]}: ${ch[1]} (${ch[2]})</h2></div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <select data-action="selCh">${CHAPTERS.map(c=>`<option value="${c[0]}" ${c[0]===STATE.ch?"selected":""}>Ch ${c[0]}: ${c[1]}</option>`).join("")}</select>
-            <button class="btn btn-solid" data-action="openQuiz" data-ch="${ch[0]}">🎯 Full-Screen Quiz (250 MCQs)</button>
-          </div>
-        </div>
-        <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;">
-          <button class="btn ${STATE.tab==="MCQ"?"btn-solid":""}" style="${STATE.tab!=="MCQ"?"background:#e2e8f0;color:#0f172a;":""}" data-action="tab" data-val="MCQ">MCQs (250)</button>
-          <button class="btn ${STATE.tab==="NCERT"?"btn-solid":""}" style="${STATE.tab!=="NCERT"?"background:#e2e8f0;color:#0f172a;":""}" data-action="tab" data-val="NCERT">NCERT Q&A (125)</button>
-          <button class="btn ${STATE.tab==="BOARD"?"btn-solid":""}" style="${STATE.tab!=="BOARD"?"background:#e2e8f0;color:#0f172a;":""}" data-action="tab" data-val="BOARD">Board PYQs (125)</button>
-        </div>
-      </div>
-      <div class="grid">
-        ${slice.map(item=>`
-          <div class="card">
-            <span class="badge">${item.id} • ${item.type}</span>
-            <p style="font-weight:700;margin:8px 0 4px;">${item.q_hi}</p>
-            <p style="color:var(--muted);font-size:.9rem;margin:0 0 8px;">${item.q_en}</p>
-            <details><summary style="cursor:pointer;color:var(--primary);font-weight:700;">उत्तर एवं व्याख्या देखें (View Answer)</summary>
-            <p style="margin-top:8px;font-size:.9rem;">${item.opts?item.opts.join("<br>")+"<br><strong>Correct option:</strong> "+(item.opts[item.ans]||"Not supplied")+"<br>"+item.exp:item.ansText}</p></details>
-          </div>
-        `).join("")}
-      </div>
-      <div style="margin:16px 0;display:flex;gap:8px;align-items:center;justify-content:center;">
-        <button class="btn btn-solid" data-action="page" data-val="${Math.max(1,STATE.page-1)}">← Prev</button>
-        <span>Page ${STATE.page} / ${totalPages}</span>
-        <button class="btn btn-solid" data-action="page" data-val="${Math.min(totalPages,STATE.page+1)}">Next →</button>
-      </div>`;
-  } else if(STATE.view==="paper"){
-    main.innerHTML=`<div class="card"><h2>🏛️ UP Board 70-Mark Model Paper Simulator (2026–27)</h2>
-      <p><strong>खंड-अ (Section A):</strong> 20 बहुविकल्पीय प्रश्न (OMR - 7 Physics + 6 Chemistry + 7 Biology = 20 अंक)</p>
-      <p><strong>खंड-ब (Section B):</strong> वर्णनात्मक प्रश्न (उप-खंड क, ख, ग — आंतरिक विकल्प 'अथवा' सहित = 50 अंक)</p>
-      <button class="btn btn-solid" data-action="openQuiz" data-ch="1">▶ Start Section-A Full-Screen OMR Practice</button></div>`;
-  } else if(STATE.view==="lab"){
-    main.innerHTML=`<div class="card"><h2>🔬 30-Mark Practical, Viva & Live Calculators</h2>
-      <label><strong>pH Scale Tester (0–14):</strong> <input type="number" id="phIn" min="0" max="14" step="0.5" value="7" data-action="calcPh"></label>
-      <p id="phOut" style="font-weight:700;color:var(--primary);">pH 7.0 → उदासीन विलयन (Neutral Solution - Pure Water)</p></div>`;
-  }
+ mode="chapters";app.innerHTML='<div class="card">⏳ अध्याय का डेटा लोड हो रहा है…</div>';
+ try{
+ const ch=chapters.find(x=>x[0]===selected);const rows=await loadChapter(selected);
+ const filtered=rows.filter(q=>category(q)===tab||(tab==="BOARD"&&category(q).includes("BOARD")));
+ const pages=Math.max(1,Math.ceil(filtered.length/20));page=Math.min(page,pages);
+ const slice=filtered.slice((page-1)*20,page*20);
+ let html=titleBlock(ch,rows.length);
+ if(!slice.length)html+='<div class="status">इस श्रेणी में प्रश्न नहीं मिले। Data category: '+esc(tab)+'</div>';
+ html+='<div>'+slice.map(q=>{const opts=Array.isArray(q.options)?q.options:[];const ans=[q.a_hi,q.a_en,q.answer_hi,q.answer].filter(Boolean).join("\n");return '<article class="card"><div class="meta">'+esc(q.id)+' • '+esc(q.type||q.marks||q.category)+'</div><p class="question">'+esc(q.q_hi)+'</p><p>'+esc(q.q_en)+'</p><details><summary>उत्तर देखें / View Answer</summary><div class="answer">'+(opts.length?opts.map(esc).join("\n"):esc(ans||"उत्तर उपलब्ध नहीं है।"))+'</div></details></article>';}).join("")+'</div>';
+ html+='<div class="pager"><button id="prev" '+(page<=1?'disabled':'')+'>← Prev</button><span>Page '+page+' / '+pages+'</span><button id="next" '+(page>=pages?'disabled':'')+'>Next →</button></div>';
+ app.innerHTML=html;
+ document.getElementById("chapterSelect").onchange=e=>{selected=Number(e.target.value);page=1;render();};
+ app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;page=1;render();});
+ document.getElementById("prev").onclick=()=>{page--;render();};document.getElementById("next").onclick=()=>{page++;render();};
+ }catch(e){app.innerHTML='<div class="status"><b>Question data load failed</b><br>'+esc(e.message)+'<br><br>Expected file: '+esc(new URL("./chapter_"+String(selected).padStart(2,"0")+".json",location.href).href)+'<br><button id="retry" style="background:#2563eb;color:white;margin-top:12px">Retry</button></div>';document.getElementById("retry").onclick=render;}
 }
-
-async function renderQuiz(){
-  const sel=document.getElementById("quizChSel");
-  sel.innerHTML=CHAPTERS.map(c=>`<option value="${c[0]}" ${c[0]===STATE.ch?"selected":""}>Ch ${c[0]}: ${c[1]}</option>`).join("");
-  const mcqs=(await getChapterQuestions(STATE.ch)).filter(x=>x.cat==="MCQ");
-  if(!mcqs.length){document.getElementById("quizBody").innerHTML="<p>इस अध्याय में MCQ डेटा नहीं मिला।</p>";return;}
-  const q=mcqs[STATE.qIdx%mcqs.length];
-  document.getElementById("qStat").textContent=`XP: ${STATE.xp} | Score: ${STATE.score} | Q ${STATE.qIdx+1}/${mcqs.length}`;
-  document.getElementById("quizBody").innerHTML=`
-    <span class="badge">${q.id} • ${q.type}</span>
-    <h3 style="margin:10px 0 6px;">${q.q_hi}</h3>
-    <p style="color:var(--muted);margin-top:0;">${q.q_en}</p>
-    <div>${q.opts.map((o,idx)=>`<button class="opt" data-action="ansOpt" data-idx="${idx}">${o}</button>`).join("")}</div>
-    <div id="qExp" style="display:none;margin-top:10px;padding:10px;border-radius:10px;background:rgba(5,150,105,.12);font-weight:600;">${q.exp}</div>
-    <div style="margin-top:14px;display:flex;justify-content:space-between;">
-      <button class="btn btn-solid" data-action="prevQ">← Prev</button>
-      <button class="btn btn-solid" data-action="nextQ">Next →</button>
-    </div>`;
-}
-
-document.addEventListener("click",e=>{
-  const el=e.target.closest("[data-action]");
-  if(!el)return;
-  const act=el.dataset.action;
-  if(act==="view"){STATE.view=el.dataset.val;render();}
-  else if(act==="tab"){STATE.tab=el.dataset.val;STATE.page=1;render();}
-  else if(act==="page"){STATE.page=Number(el.dataset.val);render();}
-  else if(act==="openQuiz"){
-    STATE.ch=Number(el.dataset.ch||STATE.ch);STATE.qIdx=0;
-    document.body.classList.add("quiz-fullscreen");
-    try{document.documentElement.requestFullscreen?.().catch(()=>{});}catch(err){}
-    renderQuiz();
-  }else if(act==="exitQuiz"){
-    document.body.classList.remove("quiz-fullscreen");
-    try{if(document.fullscreenElement)document.exitFullscreen?.().catch(()=>{});}catch(err){}
-    render();
-  }else if(act==="ansOpt"){
-    const idx=Number(el.dataset.idx);
-    document.querySelectorAll("#quizBody .opt").forEach(b=>{b.disabled=true;});
-    const feedback=document.getElementById("qExp");
-    feedback.style.display="block";
-    feedback.textContent="Answer key not verified. Uploaded data marks every MCQ as option A; this is unscored practice. No XP or marks awarded.";
-  }else if(act==="nextQ"){STATE.qIdx=(STATE.qIdx+1)%250;renderQuiz();}
-  else if(act==="prevQ"){STATE.qIdx=(STATE.qIdx+249)%250;renderQuiz();}
-  else if(act==="speakQ"){
-    try{window.speechSynthesis?.cancel();const u=new SpeechSynthesisUtterance(document.querySelector("#quizBody h3")?.textContent||"");u.lang="hi-IN";window.speechSynthesis?.speak(u);}catch(err){}
-  }else if(act==="stopSpeak"){try{window.speechSynthesis?.cancel();}catch(err){}}
-  else if(act==="audit"){
-    alert("DATA AUDIT — NOT CONTENT VERIFIED\\nThe 6,500 records are present, but MCQ answer indices are all A and question wording is template-like. Scoring is disabled pending expert review.");
-  }
-});
-
-document.addEventListener("change",e=>{
-  const el=e.target.closest("[data-action]");
-  if(!el)return;
-  if(el.dataset.action==="selCh"){STATE.ch=Number(el.value);STATE.page=1;render();}
-  else if(el.dataset.action==="quizCh"){STATE.ch=Number(el.value);STATE.qIdx=0;renderQuiz();}
-  else if(el.dataset.action==="theme"){document.body.className=el.value;}
-  else if(el.dataset.action==="calcPh"){
-    const v=parseFloat(el.value);
-    const out=document.getElementById("phOut");
-    if(out)out.textContent=v<7?`pH ${v} → अम्लीय विलयन (Acidic - Turns Blue Litmus Red)`:v>7?`pH ${v} → क्षारीय विलयन (Basic - Turns Red Litmus Blue)`:`pH 7.0 → उदासीन विलयन (Neutral Solution)`;
-  }
-});
+function showQuiz(){app.innerHTML='<div class="card"><h2>Quiz Studio</h2><p>इस डेटासेट की सभी MCQ answer keys Option A पर हैं और independently verified नहीं हैं। इसलिए अभी केवल unscored practice उपलब्ध है।</p><button id="startPractice" style="background:#2563eb;color:white">Start Unscored Practice</button></div>';document.getElementById("startPractice").onclick=async()=>{try{const rows=await loadChapter(selected);const qs=rows.filter(q=>category(q)==="MCQ");let i=0;function draw(){const q=qs[i];app.innerHTML='<div class="card"><h2>Practice • '+(i+1)+' / '+qs.length+'</h2><p class="question">'+esc(q.q_hi)+'</p><p>'+esc(q.q_en)+'</p>'+(q.options||[]).map(o=>'<button class="choice" style="display:block;background:#2563eb;color:white;margin:8px 0;width:100%;text-align:left">'+esc(o)+'</button>').join("")+'<p class="status">Answer key not verified — no score awarded.</p><button id="nextQ" style="background:#2563eb;color:white">Next →</button></div>';document.getElementById("nextQ").onclick=()=>{i=(i+1)%qs.length;draw();};app.querySelectorAll(".choice").forEach(b=>b.onclick=()=>{app.querySelectorAll(".choice").forEach(x=>x.disabled=true);});}draw();}catch(e){app.innerHTML='<div class="status">'+esc(e.message)+'</div>';}};}
+document.getElementById("chaptersBtn").onclick=render;
+document.getElementById("quizBtn").onclick=showQuiz;
+document.getElementById("paperBtn").onclick=()=>{app.innerHTML='<div class="card"><h2>70M Model Paper Simulator</h2><p>Question bank audit के बाद verified paper generation जोड़ा जाएगा।</p></div>';};
+document.getElementById("labBtn").onclick=()=>{app.innerHTML='<div class="card"><h2>30M Lab • pH Calculator</h2><input id="ph" type="number" min="0" max="14" step=".1" value="7"><p id="phout">pH 7 — Neutral</p></div>';document.getElementById("ph").oninput=e=>{const v=Number(e.target.value);document.getElementById("phout").textContent=v<7?"Acidic":v>7?"Basic":"Neutral";};};
+document.getElementById("auditBtn").onclick=async()=>{try{const rows=await loadChapter(selected);const mcq=rows.filter(q=>category(q)==="MCQ");const counts=mcq.reduce((a,q)=>{const k=q.answer_index??"missing";a[k]=(a[k]||0)+1;return a;},{});app.innerHTML='<div class="card"><h2>Data Audit — Chapter '+selected+'</h2><p>Total records: '+rows.length+'</p><p>MCQ records: '+mcq.length+'</p><p>Answer index distribution: '+esc(JSON.stringify(counts))+'</p><p class="status">Question quality and answer keys still require subject-expert review.</p></div>';}catch(e){app.innerHTML='<div class="status">'+esc(e.message)+'</div>';};};
+document.getElementById("theme").onchange=e=>{document.body.className=e.target.value?"theme-"+e.target.value:"";};
 render();
-</script>
-</body>
-</html>
+</script></body></html>

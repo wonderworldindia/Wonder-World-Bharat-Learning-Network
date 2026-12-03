@@ -1,0 +1,493 @@
+{
+  "moduleId": "M07",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Assessment & Question Bank",
+    "hi": "मूल्यांकन एवं प्रश्न बैंक"
+  },
+  "description": {
+    "en": "A reusable assessment data model for topic practice, chapter tests, mock examinations and learner analytics across the Wonder World platform.",
+    "hi": "Wonder World प्लेटफॉर्म के लिए विषय अभ्यास, अध्याय परीक्षा, मॉक टेस्ट और विद्यार्थी प्रगति विश्लेषण हेतु पुन: उपयोग योग्य मूल्यांकन डेटा मॉडल।"
+  },
+  "supportedQuestionTypes": [
+    {
+      "id": "mcq-single",
+      "title": {
+        "en": "Single-answer MCQ",
+        "hi": "एक सही उत्तर वाला बहुविकल्पीय प्रश्न"
+      },
+      "answerRule": "Exactly one correct option"
+    },
+    {
+      "id": "mcq-multiple",
+      "title": {
+        "en": "Multiple-answer MCQ",
+        "hi": "एक से अधिक सही उत्तर वाला प्रश्न"
+      },
+      "answerRule": "Two or more explicitly marked correct options"
+    },
+    {
+      "id": "true-false",
+      "title": {
+        "en": "True / False",
+        "hi": "सत्य / असत्य"
+      },
+      "answerRule": "One boolean answer"
+    },
+    {
+      "id": "fill-blank",
+      "title": {
+        "en": "Fill in the blank",
+        "hi": "रिक्त स्थान भरें"
+      },
+      "answerRule": "Accepted answer list with normalization rules"
+    },
+    {
+      "id": "short-answer",
+      "title": {
+        "en": "Short answer",
+        "hi": "लघु उत्तरीय"
+      },
+      "answerRule": "Rubric or manually reviewed answer"
+    },
+    {
+      "id": "matching",
+      "title": {
+        "en": "Match the following",
+        "hi": "सुमेलित कीजिए"
+      },
+      "answerRule": "Validated one-to-one or many-to-one pair mapping"
+    },
+    {
+      "id": "case-based",
+      "title": {
+        "en": "Case-based",
+        "hi": "प्रकरण आधारित"
+      },
+      "answerRule": "Each sub-question has its own answer and explanation"
+    }
+  ],
+  "questionSchema": {
+    "required": [
+      "id",
+      "moduleId",
+      "subjectId",
+      "topicId",
+      "grade",
+      "questionType",
+      "stem",
+      "language",
+      "difficulty",
+      "marks",
+      "answer",
+      "explanation",
+      "source",
+      "reviewStatus"
+    ],
+    "properties": {
+      "id": "Globally unique stable ID, e.g. WW-MATH-G05-FRACTIONS-0001",
+      "stem": "Bilingual object with en and hi, or an explicitly declared single language",
+      "options": "Required for MCQ; each option has a stable id and bilingual text",
+      "answer": "Correct option IDs, boolean, accepted strings, matching pairs or rubric depending on questionType",
+      "explanation": "Bilingual explanation; include calculation steps for numerical items",
+      "difficulty": "easy | medium | hard",
+      "marks": "Positive numeric score",
+      "negativeMarks": "Optional non-negative penalty; never assume a default",
+      "source": {
+        "sourceType": "official-textbook | official-syllabus | teacher-created | verified-reference",
+        "sourceTitle": "Source title",
+        "sourceUrl": "Optional official or reference URL",
+        "lastReviewed": "YYYY-MM-DD",
+        "verified": false
+      },
+      "reviewStatus": "draft | needs-review | approved | retired"
+    }
+  },
+  "assessmentBlueprint": {
+    "testTypes": [
+      "topic-practice",
+      "chapter-test",
+      "unit-test",
+      "weekly-test",
+      "full-mock",
+      "diagnostic",
+      "revision-test"
+    ],
+    "configFields": [
+      "testId",
+      "title",
+      "grade",
+      "subjectId",
+      "topicIds",
+      "questionIds",
+      "durationSeconds",
+      "totalMarks",
+      "shuffleQuestions",
+      "shuffleOptions",
+      "attemptLimit",
+      "negativeMarking",
+      "availability"
+    ],
+    "rules": [
+      "Test total marks must equal the sum of question marks minus any explicitly configured penalties.",
+      "Duration is stored in seconds and must be positive for timed tests.",
+      "Do not shuffle matching pairs independently from their prompt.",
+      "Store a test-version snapshot so later bank edits do not alter a learner's past attempt.",
+      "Show answer explanations only after submission unless the test is configured as practice mode."
+    ]
+  },
+  "scoring": {
+    "singleCorrect": "Award question marks for the correct answer; otherwise zero unless explicit negative marking is configured.",
+    "multipleCorrect": "Use an explicit scoring policy such as all-or-nothing; do not silently award partial marks.",
+    "subjective": "Use a rubric or teacher review; do not auto-claim exact correctness from keyword matching alone.",
+    "accuracyFormula": "correctAnswers / attemptedQuestions * 100; report separately from score percentage.",
+    "reportFields": [
+      "attemptId",
+      "learnerLocalId",
+      "testId",
+      "testVersion",
+      "startedAt",
+      "submittedAt",
+      "score",
+      "maxScore",
+      "accuracy",
+      "timeTakenSeconds",
+      "topicBreakdown",
+      "incorrectQuestionIds",
+      "unattemptedQuestionIds"
+    ]
+  },
+  "deduplication": {
+    "normalization": [
+      "unicode-normalize",
+      "lowercase",
+      "trim-whitespace",
+      "collapse-whitespace",
+      "normalize-punctuation",
+      "normalize-numerals-where-safe"
+    ],
+    "comparisonSignals": [
+      "normalized-question-stem",
+      "normalized-correct-answer",
+      "topicId",
+      "learning-objective",
+      "diagram-alt-description"
+    ],
+    "decision": "Exact matches are blocked; near matches are flagged for human review. Do not delete a question solely because its topic is similar.",
+    "crossLanguage": "Compare bilingual pairs by shared question ID and learning objective; translation differences must not create false duplicates.",
+    "scope": "Run across all modules and all grade bands before publishing a new batch."
+  },
+  "starterBank": [
+    {
+      "id": "WW-G05-MATH-FRACTIONS-0001",
+      "grade": "5",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which fraction is equivalent to 1/2?",
+        "hi": "कौन-सी भिन्न 1/2 के बराबर है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2/4",
+            "hi": "2/4"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2/3",
+            "hi": "2/3"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "3/5",
+            "hi": "3/5"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/3",
+            "hi": "1/3"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Multiplying numerator and denominator of 1/2 by 2 gives 2/4.",
+        "hi": "1/2 के अंश और हर को 2 से गुणा करने पर 2/4 मिलता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G06-SCI-LIVING-0001",
+      "grade": "6",
+      "subjectId": "science",
+      "topicId": "SCI-01",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which part of a plant mainly absorbs water from the soil?",
+        "hi": "पौधे का कौन-सा भाग मुख्य रूप से मिट्टी से जल अवशोषित करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Root",
+            "hi": "जड़"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Flower",
+            "hi": "फूल"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Fruit",
+            "hi": "फल"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Stem tip",
+            "hi": "तने का शीर्ष"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Roots, especially root hairs, absorb water and minerals from the soil.",
+        "hi": "जड़ें, विशेषकर मूल रोम, मिट्टी से जल और खनिजों का अवशोषण करती हैं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G07-GEO-EARTH-0001",
+      "grade": "7",
+      "subjectId": "social-science",
+      "topicId": "SOC-02",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "What is the imaginary line at 0° latitude called?",
+        "hi": "0° अक्षांश पर स्थित काल्पनिक रेखा क्या कहलाती है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Equator",
+            "hi": "भूमध्य रेखा"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Prime Meridian",
+            "hi": "प्रधान मध्याह्न रेखा"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Arctic Circle",
+            "hi": "आर्कटिक वृत्त"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Tropic of Capricorn",
+            "hi": "मकर रेखा"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The Equator is the reference line at 0° latitude.",
+        "hi": "भूमध्य रेखा 0° अक्षांश की संदर्भ रेखा है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G08-MATH-ALGEBRA-0001",
+      "grade": "8",
+      "subjectId": "mathematics",
+      "topicId": "MATH-05",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "If x + 7 = 12, what is x?",
+        "hi": "यदि x + 7 = 12, तो x का मान क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "5",
+            "hi": "5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "19",
+            "hi": "19"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "7",
+            "hi": "7"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "4",
+            "hi": "4"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Subtract 7 from both sides: x = 12 − 7 = 5.",
+        "hi": "दोनों पक्षों से 7 घटाएँ: x = 12 − 7 = 5।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G09-SCI-MATTER-0001",
+      "grade": "9",
+      "subjectId": "science",
+      "topicId": "SCI-02",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "What is the SI unit of amount of substance?",
+        "hi": "पदार्थ की मात्रा का SI मात्रक क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Mole",
+            "hi": "मोल"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Kilogram",
+            "hi": "किलोग्राम"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Newton",
+            "hi": "न्यूटन"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Pascal",
+            "hi": "पास्कल"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The mole (mol) is the SI base unit for amount of substance.",
+        "hi": "मोल (mol), पदार्थ की मात्रा का SI मूल मात्रक है।"
+      },
+      "difficulty": "medium",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    }
+  ],
+  "qualityGates": [
+    "All IDs must be unique across the complete repository question bank.",
+    "All MCQ options must be plausible, distinct and grammatically aligned with the stem.",
+    "Every answer must be checked independently; explanations must support the keyed answer.",
+    "Bilingual question and answer meanings must match.",
+    "Store source and review status; teacher-created questions must not be labelled official.",
+    "Keep learner personal data minimal; use local pseudonymous IDs in exported reports.",
+    "Never expose answer keys before submission in exam mode.",
+    "Archive superseded questions instead of reusing their IDs."
+  ],
+  "status": "assessment-schema-published; starter bank requires editorial approval"
+}

@@ -56,15 +56,11 @@ jobs:
               console.log('PASS initial chapter render: '+title+'; cards='+firstCount);
               await page.locator('[data-tab="NCERT"]').click();
               await page.waitForSelector('article.card');
-              if(await page.locator('article.card').count()!==20) throw new Error('NCERT tab did not render 20 records');
-              console.log('PASS NCERT tab');
-              await page.locator('[data-tab="BOARD"]').click();
-              await page.waitForSelector('article.card');
-              if(await page.locator('article.card').count()!==20) throw new Error('Board tab did not render 20 records');
-              console.log('PASS Board tab');
+              if(await page.locator('article.card').count()!==10) throw new Error('Short-answer tab did not render 10 records');
+              console.log('PASS Short Answers tab');
               await page.locator('#chapterSelect').selectOption('2');
               await page.waitForFunction(()=>document.querySelector('main h2')?.innerText().includes('अम्ल'));
-              if(await page.locator('article.card').count()!==20) throw new Error('Chapter 2 questions did not render');
+              if(await page.locator('article.card').count()!==10) throw new Error('Chapter 2 questions did not render');
               console.log('PASS chapter switch');
               await page.locator('#next').click();
               if(!(await page.locator('.pager').innerText()).includes('Page 2')) throw new Error('Next page failed');

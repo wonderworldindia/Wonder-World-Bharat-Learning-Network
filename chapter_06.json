@@ -13,11 +13,11 @@
       "q_en": "The structural unit of the nervous system is:",
       "options": [
         "नेफ्रॉन",
-        "न्यूरॉन",
         "विलस",
+        "न्यूरॉन",
         "हार्मोन"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "न्यूरॉन तंत्रिका आवेगों का संचार करता है।",
       "explanation_en": "A neuron transmits nerve impulses."
     },
@@ -45,11 +45,11 @@
       "q_en": "Which part of the brain coordinates balance?",
       "options": [
         "प्रमस्तिष्क",
-        "अनुमस्तिष्क",
         "मेडुला",
-        "हाइपोथैलेमस"
+        "हाइपोथैलेमस",
+        "अनुमस्तिष्क"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "अनुमस्तिष्क मुद्रा और संतुलन के समन्वय में मदद करता है।",
       "explanation_en": "The cerebellum helps coordinate posture and balance."
     },
@@ -76,12 +76,12 @@
       "q_hi": "तने की वृद्धि में प्रमुख भूमिका वाला पादप हार्मोन है—",
       "q_en": "The plant hormone mainly promoting shoot growth is:",
       "options": [
-        "ऑक्सिन",
         "एब्सिसिक अम्ल",
         "इंसुलिन",
+        "ऑक्सिन",
         "थायरॉक्सिन"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "ऑक्सिन कोशिकाओं की लंबाई बढ़ाने में सहायता करता है।",
       "explanation_en": "Auxin helps promote cell elongation."
     },
@@ -92,12 +92,12 @@
       "q_hi": "रक्त में शर्करा का स्तर कौन-सा हार्मोन घटाता है?",
       "q_en": "Which hormone lowers blood glucose?",
       "options": [
-        "एड्रेनालिन",
         "इंसुलिन",
+        "एड्रेनालिन",
         "थायरॉक्सिन",
         "वृद्धि हार्मोन"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "अग्न्याशय से स्रावित इंसुलिन रक्त ग्लूकोज घटाता है।",
       "explanation_en": "Insulin secreted by the pancreas lowers blood glucose."
     },
@@ -109,11 +109,11 @@
       "q_en": "Which element is needed to make thyroxine?",
       "options": [
         "लोहा",
-        "आयोडीन",
         "कैल्शियम",
-        "सोडियम"
+        "सोडियम",
+        "आयोडीन"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "आयोडीन की कमी से घेंघा हो सकता है।",
       "explanation_en": "Iodine deficiency can cause goitre."
     },
@@ -141,11 +141,11 @@
       "q_en": "Chemical messengers are called:",
       "options": [
         "एंजाइम",
-        "हार्मोन",
         "न्यूरॉन",
+        "हार्मोन",
         "रक्त प्लेटलेट"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "अंतःस्रावी ग्रंथियाँ हार्मोन रक्त में छोड़ती हैं।",
       "explanation_en": "Endocrine glands release hormones into the blood."
     },
@@ -156,12 +156,12 @@
       "q_hi": "छुईमुई की पत्तियों का स्पर्श पर बंद होना किसका उदाहरण है?",
       "q_en": "Mimosa leaves folding on touch is an example of:",
       "options": [
-        "वृद्धि आधारित गति",
         "तurgor परिवर्तन आधारित नैस्टिक गति",
+        "वृद्धि आधारित गति",
         "प्रकाश संश्लेषण",
         "परागण"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "यह तुर्गर दाब में परिवर्तन से होने वाली तीव्र नैस्टिक गति है।",
       "explanation_en": "It is a rapid nastic movement caused by changes in turgor pressure."
     },

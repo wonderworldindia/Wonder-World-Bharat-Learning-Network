@@ -58,8 +58,19 @@
         "hi": "प्रतियोगी परीक्षाएँ"
       },
       "file": "modules/03-competitive-exams.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "ssc",
+        "railway",
+        "banking",
+        "upsc",
+        "state-psc",
+        "police",
+        "defence",
+        "teaching-eligibility",
+        "cuet",
+        "general-aptitude"
+      ]
     },
     {
       "id": "M04",

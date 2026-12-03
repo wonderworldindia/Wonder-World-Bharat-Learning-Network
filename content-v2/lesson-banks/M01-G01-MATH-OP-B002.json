@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-OP-B002",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Operations & Calculation Batch 2",
+    "hi": "कक्षा 1 गणित — संक्रियाएँ एवं गणना बैच 2"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-OP-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Counting On to Add",
+        "hi": "जोड़ने के लिए आगे गिनना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Start at the first number and count on the second number of steps.",
+        "hi": "पहली संख्या से शुरू करें और दूसरी संख्या जितने कदम आगे गिनें।"
+      },
+      "examples": [
+        {
+          "en": "Start at 4 and count 3 more: 5, 6, 7.",
+          "hi": "4 से शुरू करके 3 आगे गिनें: 5, 6, 7।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "4 + 3 = ?",
+          "hi": "4 + 3 = ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Adding with Objects",
+        "hi": "वस्तुओं से जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Put two groups together and count all the objects.",
+        "hi": "दो समूहों को एक साथ रखें और सभी वस्तुओं को गिनें।"
+      },
+      "examples": [
+        {
+          "en": "2 red blocks and 3 blue blocks make 5 blocks.",
+          "hi": "2 लाल और 3 नीले ब्लॉक मिलाकर 5 ब्लॉक होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 4 buttons and 2 more are added. How many buttons now?",
+          "hi": "4 बटन हैं और 2 और जोड़ दिए। अब कुल कितने बटन हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Writing an Addition Sentence",
+        "hi": "जोड़ का वाक्य लिखना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "The plus sign (+) means put together. The equals sign (=) shows the total.",
+        "hi": "जोड़ का चिह्न (+) मिलाने का अर्थ बताता है। बराबर (=) कुल परिणाम दिखाता है।"
+      },
+      "examples": [
+        {
+          "en": "3 + 2 = 5 means 3 and 2 make 5.",
+          "hi": "3 + 2 = 5 का अर्थ है 3 और 2 मिलकर 5 होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: 5 + 1 = __",
+          "hi": "पूरा करें: 5 + 1 = __",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Adding Zero",
+        "hi": "शून्य जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Adding zero does not change a number because no objects are added.",
+        "hi": "शून्य जोड़ने से संख्या नहीं बदलती क्योंकि कोई वस्तु अतिरिक्त नहीं जुड़ती।"
+      },
+      "examples": [
+        {
+          "en": "6 + 0 = 6.",
+          "hi": "6 + 0 = 6।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is 3 + 0?",
+          "hi": "3 + 0 कितना होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Adding One More",
+        "hi": "एक और जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Adding one makes the next number in the counting sequence.",
+        "hi": "एक जोड़ने पर गिनती की अगली संख्या मिलती है।"
+      },
+      "examples": [
+        {
+          "en": "8 + 1 = 9.",
+          "hi": "8 + 1 = 9।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is 6 + 1?",
+          "hi": "6 + 1 कितना होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Addition Within Ten",
+        "hi": "10 तक जोड़"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Combine two small groups and find a total not greater than 10.",
+        "hi": "दो छोटे समूहों को मिलाकर 10 से अधिक न होने वाला कुल ज्ञात करें।"
+      },
+      "examples": [
+        {
+          "en": "4 + 5 = 9.",
+          "hi": "4 + 5 = 9।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Solve: 3 + 4 = __",
+          "hi": "हल करें: 3 + 4 = __",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Subtraction as Taking Away",
+        "hi": "घटाना यानी कम करना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Subtraction means taking some objects away from a group.",
+        "hi": "घटाने का अर्थ किसी समूह में से कुछ वस्तुएँ हटाना है।"
+      },
+      "examples": [
+        {
+          "en": "5 balloons take away 2 balloons leaves 3.",
+          "hi": "5 गुब्बारों में से 2 हटाने पर 3 बचते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 7 mangoes. 2 are eaten. How many remain?",
+          "hi": "7 आम हैं। 2 खा लिए गए। कितने बचे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Subtracting Zero",
+        "hi": "शून्य घटाना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Taking away zero leaves the number unchanged.",
+        "hi": "शून्य हटाने पर संख्या में कोई बदलाव नहीं होता।"
+      },
+      "examples": [
+        {
+          "en": "4 − 0 = 4.",
+          "hi": "4 − 0 = 4।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is 8 − 0?",
+          "hi": "8 − 0 कितना होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Taking Away One",
+        "hi": "एक घटाना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Taking away one gives the number just before it.",
+        "hi": "एक घटाने पर उससे ठीक पहले वाली संख्या मिलती है।"
+      },
+      "examples": [
+        {
+          "en": "7 − 1 = 6.",
+          "hi": "7 − 1 = 6।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is 5 − 1?",
+          "hi": "5 − 1 कितना होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Simple Addition and Subtraction Stories",
+        "hi": "जोड़-घटाव की सरल कहानियाँ"
+      },
+      "objectives": {
+        "en": [
+          "Recognise the operation in a familiar situation.",
+          "Solve a simple addition or subtraction task."
+        ],
+        "hi": [
+          "परिचित परिस्थिति में संक्रिया पहचानना।",
+          "जोड़ या घटाव का सरल प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Listen to the story: joining means add; taking away means subtract.",
+        "hi": "कहानी समझें: मिलाने पर जोड़ और हटाने पर घटाव करते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Ria has 3 pencils and gets 2 more: 3 + 2 = 5.",
+          "hi": "रिया के पास 3 पेंसिल हैं और 2 और मिलती हैं: 3 + 2 = 5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A basket has 6 oranges. 1 is taken out. How many are left?",
+          "hi": "टोकरी में 6 संतरे हैं। 1 निकाल लिया। कितने बचे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5",
+          "hi": "5"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

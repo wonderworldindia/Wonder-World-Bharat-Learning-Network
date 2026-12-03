@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-FR-B014",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-03",
+  "title": {
+    "en": "Grade 1 Mathematics — Fractions, Sharing & Equal Parts Foundation Batch 14",
+    "hi": "कक्षा 1 गणित — भिन्न, बाँटना एवं बराबर भाग आधार बैच 14"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-FR-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "A Whole and Its Parts",
+        "hi": "पूरा और उसके भाग"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "A whole is one complete object. When it is separated into parts, the parts together can make the whole again.",
+        "hi": "पूरा एक संपूर्ण वस्तु होती है। जब उसे भागों में बाँटा जाता है, तो सभी भाग मिलकर फिर से पूरा बना सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Two matching halves of one paper circle can be joined to make the whole circle.",
+          "hi": "कागज़ के एक वृत्त के दो समान आधे भाग मिलाकर पूरा वृत्त बनाया जा सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If two matching parts join to make one complete shape, what do they make?",
+          "hi": "यदि दो समान भाग जुड़कर एक पूरी आकृति बनाते हैं, तो क्या बनता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A whole.",
+          "hi": "एक पूरा।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Understand One Half",
+        "hi": "एक आधा समझें"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "When one whole is divided into two equal parts, each part is called one half. The two halves are the same size.",
+        "hi": "जब एक पूरी वस्तु को दो बराबर भागों में बाँटा जाता है, तो प्रत्येक भाग आधा कहलाता है। दोनों आधे एक ही आकार के होते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Cut a paper strip into two equal pieces. Each piece is one half.",
+          "hi": "कागज़ की पट्टी को दो बराबर टुकड़ों में बाँटें। प्रत्येक टुकड़ा आधा है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A roti is divided into two equal pieces. What is each piece called?",
+          "hi": "एक रोटी को दो बराबर टुकड़ों में बाँटा गया। प्रत्येक टुकड़ा क्या कहलाएगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "One half.",
+          "hi": "एक आधा।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Equal Parts and Unequal Parts",
+        "hi": "बराबर और असमान भाग"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "Parts are equal when they have the same size or amount. If one part is bigger than another, the parts are unequal.",
+        "hi": "जब भागों का आकार या मात्रा समान हो, तो वे बराबर होते हैं। यदि एक भाग दूसरे से बड़ा हो, तो वे असमान होते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Two same-sized pieces are equal parts; one large piece and one small piece are unequal parts.",
+          "hi": "एक ही आकार के दो टुकड़े बराबर भाग हैं; एक बड़ा और एक छोटा टुकड़ा असमान भाग हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A paper strip is cut into one long piece and one short piece. Are the parts equal?",
+          "hi": "एक कागज़ की पट्टी को एक लंबे और एक छोटे टुकड़े में काटा गया। क्या भाग बराबर हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "No, they are unequal.",
+          "hi": "नहीं, वे असमान हैं।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Find Half by Folding",
+        "hi": "मोड़कर आधा बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "Fold a paper shape so that matching edges meet. If both sides match, the fold can divide the shape into two equal halves.",
+        "hi": "कागज़ की आकृति को इस तरह मोड़ें कि उसके मिलते-जुलते किनारे आपस में मिलें। यदि दोनों हिस्से समान हों, तो मोड़ आकृति को दो बराबर आधों में बाँट सकता है।"
+      },
+      "examples": [
+        {
+          "en": "Folding a rectangular paper exactly in the middle makes two equal parts.",
+          "hi": "आयताकार कागज़ को ठीक बीच से मोड़ने पर दो बराबर भाग बनते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If both sides of a folded paper match exactly, are they equal halves?",
+          "hi": "यदि मुड़े हुए कागज़ के दोनों भाग बिल्कुल मिलते हैं, तो क्या वे बराबर आधे हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes.",
+          "hi": "हाँ।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Half of a Group of Six",
+        "hi": "छह वस्तुओं के समूह का आधा"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "To find half of a group, share the objects equally into two groups. Count the objects in one group.",
+        "hi": "किसी समूह का आधा जानने के लिए वस्तुओं को दो बराबर समूहों में बाँटें। एक समूह में वस्तुएँ गिनें।"
+      },
+      "examples": [
+        {
+          "en": "Six buttons shared equally into two groups gives three in each group. Half of 6 is 3.",
+          "hi": "छह बटन दो बराबर समूहों में बाँटने पर प्रत्येक में तीन बटन होंगे। 6 का आधा 3 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Share 8 counters equally into two groups. How many are in one group?",
+          "hi": "8 गिनती की वस्तुओं को दो बराबर समूहों में बाँटें। एक समूह में कितनी होंगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4.",
+          "hi": "4।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Share Four Objects Fairly",
+        "hi": "चार वस्तुओं को बराबर बाँटना"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "A fair share gives each person the same number of objects. Deal one object at a time until all objects are shared.",
+        "hi": "निष्पक्ष बाँटने में प्रत्येक व्यक्ति को वस्तुओं की समान संख्या मिलती है। सभी वस्तुएँ बाँटने तक एक-एक करके दें।"
+      },
+      "examples": [
+        {
+          "en": "Four oranges shared between two children gives two oranges to each child.",
+          "hi": "चार संतरे दो बच्चों में बाँटने पर प्रत्येक बच्चे को दो संतरे मिलेंगे।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Share 6 pencils equally between two children. How many pencils does each get?",
+          "hi": "6 पेंसिल दो बच्चों में बराबर बाँटें। प्रत्येक को कितनी पेंसिल मिलेंगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3 pencils each.",
+          "hi": "प्रत्येक को 3 पेंसिल।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "One Half in Pictures",
+        "hi": "चित्रों में एक आधा"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "A picture can show one half when it is divided into two equal parts and one of those parts is selected or shaded.",
+        "hi": "जब किसी चित्र को दो बराबर भागों में बाँटकर उनमें से एक भाग चुना या रंगा जाता है, तो वह एक आधा दिखा सकता है।"
+      },
+      "examples": [
+        {
+          "en": "If a rectangle has two equal parts and one part is shaded, one half is shaded.",
+          "hi": "यदि आयत के दो बराबर भाग हैं और एक भाग रंगा है, तो आधा भाग रंगा है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A shape has two equal parts. One part is shaded. What fraction of the shape is shaded?",
+          "hi": "एक आकृति के दो बराबर भाग हैं। एक भाग रंगा है। आकृति का कितना भाग रंगा है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "One half.",
+          "hi": "एक आधा।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Recognise Half and Not Half",
+        "hi": "आधा और आधा नहीं पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "A shape shows halves only when it is divided into two equal parts. Two parts that are different sizes are not halves.",
+        "hi": "कोई आकृति तभी आधे भाग दिखाती है जब उसे दो बराबर भागों में बाँटा गया हो। अलग-अलग आकार के दो भाग आधे नहीं होते।"
+      },
+      "examples": [
+        {
+          "en": "A square split down the middle into two matching rectangles shows halves; an off-centre split may not.",
+          "hi": "वर्ग को बीच से दो समान आयतों में बाँटने पर आधे बनते हैं; बीच से हटकर काटने पर भाग समान नहीं भी हो सकते।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A cake is cut into two pieces, one much bigger than the other. Are these halves?",
+          "hi": "केक को दो टुकड़ों में काटा गया, जिनमें एक दूसरे से बहुत बड़ा है। क्या ये आधे हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "No.",
+          "hi": "नहीं।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Join Two Halves",
+        "hi": "दो आधे मिलाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "Two equal halves of the same whole fit together to make one whole. Check that the pieces belong to the same shape and fit without gaps.",
+        "hi": "एक ही पूरी वस्तु के दो बराबर आधे भाग मिलकर पूरा बनाते हैं। जाँचें कि दोनों टुकड़े उसी आकृति के हैं और बिना खाली जगह के जुड़ते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Two halves of the same paper heart join to make one whole heart.",
+          "hi": "एक ही कागज़ के दिल के दो आधे भाग मिलकर पूरा दिल बनाते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many equal halves are needed to make one whole?",
+          "hi": "एक पूरा बनाने के लिए कितने बराबर आधे भाग चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Two.",
+          "hi": "दो।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-FR-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "title": {
+        "en": "Choose a Fair Sharing Plan",
+        "hi": "बराबर बाँटने का सही तरीका चुनें"
+      },
+      "objectives": {
+        "en": [
+          "Recognise a whole and equal or unequal parts in familiar objects.",
+          "Share small groups fairly and identify one half using objects or pictures."
+        ],
+        "hi": [
+          "परिचित वस्तुओं में पूरे तथा बराबर या असमान भाग पहचानना।",
+          "छोटे समूहों को बराबर बाँटना और वस्तुओं या चित्रों से आधा पहचानना।"
+        ]
+      },
+      "content": {
+        "en": "To share fairly, make sure every person receives the same number. Count each person's share to check that the sharing is equal.",
+        "hi": "बराबर बाँटने के लिए सुनिश्चित करें कि हर व्यक्ति को समान संख्या मिले। बाँटने के बाद प्रत्येक का हिस्सा गिनकर जाँचें।"
+      },
+      "examples": [
+        {
+          "en": "Eight biscuits shared among four children gives two biscuits to each child.",
+          "hi": "आठ बिस्कुट चार बच्चों में बाँटने पर प्रत्येक बच्चे को दो बिस्कुट मिलेंगे।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 6 story cards for 3 children. How many cards should each child get if shared equally?",
+          "hi": "3 बच्चों के लिए 6 कहानी कार्ड हैं। बराबर बाँटने पर प्रत्येक बच्चे को कितने कार्ड मिलेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2 cards each.",
+          "hi": "प्रत्येक को 2 कार्ड।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

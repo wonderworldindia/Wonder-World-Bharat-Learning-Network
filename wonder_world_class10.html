@@ -56,10 +56,7 @@ async function loadChapter(n){
  const name="chapter_"+String(n).padStart(2,"0")+".json";
  const urls=["./"+name,"./data/"+name];
  for(const url of urls){try{const res=await fetch(new URL(url,location.href),{cache:"no-store"});if(res.ok){const d=await res.json();if(Array.isArray(d.questions)&&d.questions.length){cache[n]=d.questions;return cache[n];}}}catch(e){}}
- if(!master){const res=await fetch(new URL("./wonder_world_class10_all_6500_questions.json",location.href),{cache:"no-store"});if(!res.ok)throw new Error("Master JSON HTTP "+res.status);master=await res.json();}
- const ch=(master.chapters||[]).find(x=>Number(x.chapter_id)===n);
- if(!ch||!Array.isArray(ch.questions))throw new Error("Chapter "+n+" not found in master JSON");
- cache[n]=ch.questions;return cache[n];
+ throw new Error("Chapter "+n+" JSON file could not be loaded. Please retry after deployment.");
 }
 function titleBlock(ch,total){return '<div class="card"><div class="meta">'+esc(ch[3])+' • '+total+' curated questions available</div><h2>अध्याय '+ch[0]+': '+esc(ch[1])+'</h2><div class="meta">'+esc(ch[2])+'</div><label>Chapter: <select id="chapterSelect">'+chapters.map(x=>'<option value="'+x[0]+'" '+(x[0]===selected?'selected':'')+'>Chapter '+x[0]+' — '+esc(x[2])+'</option>').join("")+'</select></label><div class="tabs"><button data-tab="MCQ" class="'+(tab==="MCQ"?"active":"")+'">MCQ</button><button data-tab="NCERT" class="'+(tab==="NCERT"?"active":"")+'">NCERT Q&A</div></div>';}
 async function render(){

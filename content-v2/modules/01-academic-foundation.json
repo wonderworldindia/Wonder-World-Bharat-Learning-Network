@@ -1,0 +1,560 @@
+{
+  "moduleId": "M01",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Academic Foundation",
+    "hi": "शैक्षणिक आधार"
+  },
+  "description": {
+    "en": "A structured curriculum map for school learning from foundational grades through senior secondary.",
+    "hi": "प्रारंभिक कक्षाओं से उच्च माध्यमिक स्तर तक व्यवस्थित अध्ययन सामग्री और पाठ्यक्रम मानचित्र।"
+  },
+  "coverage": {
+    "grades": [
+      "Pre-Primary",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "curriculumFrameworks": [
+      "NCERT",
+      "CBSE",
+      "ICSE",
+      "State Boards"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "subjectsByStage": {
+      "foundational": [
+        "Hindi",
+        "English",
+        "Mathematics",
+        "Environmental Studies",
+        "Art",
+        "General Awareness"
+      ],
+      "preparatory": [
+        "Hindi",
+        "English",
+        "Mathematics",
+        "Environmental Studies",
+        "General Knowledge",
+        "Computer Basics"
+      ],
+      "middle": [
+        "Hindi",
+        "English",
+        "Mathematics",
+        "Science",
+        "Social Science",
+        "Sanskrit",
+        "Computer"
+      ],
+      "secondary": [
+        "Hindi",
+        "English",
+        "Mathematics",
+        "Science",
+        "Social Science",
+        "Computer Applications"
+      ],
+      "seniorSecondary": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Biology",
+        "English",
+        "Hindi",
+        "Computer Science",
+        "Accountancy",
+        "Business Studies",
+        "Economics",
+        "History",
+        "Geography",
+        "Political Science"
+      ]
+    }
+  },
+  "learningUnits": [
+    {
+      "id": "M01-U01",
+      "title": {
+        "en": "Mathematics",
+        "hi": "गणित"
+      },
+      "topics": [
+        {
+          "id": "MATH-01",
+          "name": {
+            "en": "Number Sense & Numeration",
+            "hi": "संख्या बोध एवं अंक पद्धति"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "MATH-02",
+          "name": {
+            "en": "Operations & Calculation",
+            "hi": "संक्रियाएँ एवं गणना"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "MATH-03",
+          "name": {
+            "en": "Fractions & Decimals",
+            "hi": "भिन्न एवं दशमलव"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "MATH-04",
+          "name": {
+            "en": "Geometry & Mensuration",
+            "hi": "ज्यामिति एवं क्षेत्रमिति"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "MATH-05",
+          "name": {
+            "en": "Algebra",
+            "hi": "बीजगणित"
+          },
+          "grades": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "MATH-06",
+          "name": {
+            "en": "Data Handling & Statistics",
+            "hi": "आँकड़ा प्रबंधन एवं सांख्यिकी"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "MATH-07",
+          "name": {
+            "en": "Trigonometry & Coordinate Geometry",
+            "hi": "त्रिकोणमिति एवं निर्देशांक ज्यामिति"
+          },
+          "grades": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M01-U02",
+      "title": {
+        "en": "Science",
+        "hi": "विज्ञान"
+      },
+      "topics": [
+        {
+          "id": "SCI-01",
+          "name": {
+            "en": "Living World",
+            "hi": "जीव-जगत"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SCI-02",
+          "name": {
+            "en": "Matter & Materials",
+            "hi": "पदार्थ एवं सामग्री"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SCI-03",
+          "name": {
+            "en": "Force, Motion & Energy",
+            "hi": "बल, गति एवं ऊर्जा"
+          },
+          "grades": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SCI-04",
+          "name": {
+            "en": "Environment & Earth",
+            "hi": "पर्यावरण एवं पृथ्वी"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "SCI-05",
+          "name": {
+            "en": "Human Body & Health",
+            "hi": "मानव शरीर एवं स्वास्थ्य"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "SCI-06",
+          "name": {
+            "en": "Physics",
+            "hi": "भौतिक विज्ञान"
+          },
+          "grades": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SCI-07",
+          "name": {
+            "en": "Chemistry",
+            "hi": "रसायन विज्ञान"
+          },
+          "grades": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SCI-08",
+          "name": {
+            "en": "Biology",
+            "hi": "जीव विज्ञान"
+          },
+          "grades": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M01-U03",
+      "title": {
+        "en": "Languages",
+        "hi": "भाषाएँ"
+      },
+      "topics": [
+        {
+          "id": "LANG-01",
+          "name": {
+            "en": "Reading & Comprehension",
+            "hi": "पठन एवं बोध"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "LANG-02",
+          "name": {
+            "en": "Grammar & Vocabulary",
+            "hi": "व्याकरण एवं शब्दावली"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "LANG-03",
+          "name": {
+            "en": "Writing & Communication",
+            "hi": "लेखन एवं संचार"
+          },
+          "grades": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M01-U04",
+      "title": {
+        "en": "Social Science & General Awareness",
+        "hi": "सामाजिक विज्ञान एवं सामान्य जागरूकता"
+      },
+      "topics": [
+        {
+          "id": "SOC-01",
+          "name": {
+            "en": "History & Culture",
+            "hi": "इतिहास एवं संस्कृति"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SOC-02",
+          "name": {
+            "en": "Geography & Environment",
+            "hi": "भूगोल एवं पर्यावरण"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SOC-03",
+          "name": {
+            "en": "Civics & Constitution",
+            "hi": "नागरिक शास्त्र एवं संविधान"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "SOC-04",
+          "name": {
+            "en": "Economics & Society",
+            "hi": "अर्थशास्त्र एवं समाज"
+          },
+          "grades": [
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    }
+  ],
+  "lessonSchema": {
+    "required": [
+      "id",
+      "grade",
+      "subjectId",
+      "topicId",
+      "title",
+      "objectives",
+      "content",
+      "examples",
+      "practice",
+      "answers",
+      "difficulty",
+      "language",
+      "review"
+    ],
+    "reviewFields": [
+      "sourceType",
+      "sourceTitle",
+      "lastReviewed",
+      "verified"
+    ],
+    "difficulty": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "language": [
+      "en",
+      "hi",
+      "both"
+    ]
+  },
+  "qualityGates": [
+    "No repeated lesson or question IDs.",
+    "Never mark a syllabus officially verified without checking the current official board document.",
+    "Use age-appropriate explanations and scaffold concrete to abstract.",
+    "Each single-answer MCQ must have one unambiguous correct answer and checked explanation.",
+    "Hindi translation must preserve the concept and correct answer.",
+    "Keep board-specific variations separate."
+  ]
+}

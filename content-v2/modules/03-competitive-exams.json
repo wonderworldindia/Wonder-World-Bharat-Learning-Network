@@ -1,0 +1,501 @@
+{
+  "moduleId": "M03",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Competitive Exams",
+    "hi": "प्रतियोगी परीक्षाएँ"
+  },
+  "description": {
+    "en": "A modular preparation framework for major national and state-level competitive examinations. Exam patterns and eligibility are intentionally marked unverified until matched with the latest official notification.",
+    "hi": "प्रमुख राष्ट्रीय और राज्य स्तरीय प्रतियोगी परीक्षाओं के लिए मॉड्यूलर तैयारी ढाँचा। नवीनतम आधिकारिक अधिसूचना से मिलान होने तक परीक्षा पैटर्न और पात्रता को अप्रमाणित रखा गया है।"
+  },
+  "examCatalog": [
+    {
+      "id": "EX-SSC-CGL",
+      "name": "SSC CGL",
+      "hi": "SSC CGL",
+      "category": "staff-selection",
+      "level": "graduate",
+      "subjects": [
+        "quantitative-aptitude",
+        "general-intelligence-reasoning",
+        "english-language",
+        "general-awareness"
+      ],
+      "stages": [
+        "tier-1",
+        "tier-2"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-SSC-CHSL",
+      "name": "SSC CHSL",
+      "hi": "SSC CHSL",
+      "category": "staff-selection",
+      "level": "10+2",
+      "subjects": [
+        "quantitative-aptitude",
+        "general-intelligence-reasoning",
+        "english-language",
+        "general-awareness"
+      ],
+      "stages": [
+        "tier-1",
+        "tier-2"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-SSC-MTS",
+      "name": "SSC MTS",
+      "hi": "SSC MTS",
+      "category": "staff-selection",
+      "level": "10th",
+      "subjects": [
+        "numerical-ability",
+        "reasoning",
+        "general-awareness",
+        "english-language"
+      ],
+      "stages": [
+        "computer-based-examination",
+        "physical-efficiency-test-if-applicable"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-RAILWAY-NTPC",
+      "name": "Railway NTPC",
+      "hi": "रेलवे NTPC",
+      "category": "railway",
+      "level": "12th-or-graduate-post-dependent",
+      "subjects": [
+        "general-awareness",
+        "mathematics",
+        "general-intelligence-reasoning"
+      ],
+      "stages": [
+        "cbt-1",
+        "cbt-2",
+        "skill-test-if-applicable"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-RAILWAY-GROUP-D",
+      "name": "Railway Group D",
+      "hi": "रेलवे ग्रुप D",
+      "category": "railway",
+      "level": "10th-or-iti-as-notified",
+      "subjects": [
+        "general-science",
+        "mathematics",
+        "general-intelligence-reasoning",
+        "general-awareness"
+      ],
+      "stages": [
+        "cbt",
+        "physical-efficiency-test",
+        "document-verification"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-IBPS-PO",
+      "name": "IBPS PO",
+      "hi": "IBPS PO",
+      "category": "banking",
+      "level": "graduate",
+      "subjects": [
+        "reasoning-ability",
+        "quantitative-aptitude",
+        "english-language",
+        "general-economy-banking-awareness",
+        "computer-aptitude"
+      ],
+      "stages": [
+        "preliminary",
+        "main",
+        "interview"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-SBI-CLERK",
+      "name": "SBI Clerk",
+      "hi": "SBI क्लर्क",
+      "category": "banking",
+      "level": "graduate",
+      "subjects": [
+        "english-language",
+        "numerical-ability",
+        "reasoning-ability",
+        "general-financial-awareness",
+        "computer-aptitude"
+      ],
+      "stages": [
+        "preliminary",
+        "main",
+        "local-language-test-if-applicable"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-UPSC-CSE",
+      "name": "UPSC Civil Services Examination",
+      "hi": "UPSC सिविल सेवा परीक्षा",
+      "category": "civil-services",
+      "level": "graduate",
+      "subjects": [
+        "history-culture",
+        "geography",
+        "polity-governance",
+        "economy",
+        "environment-ecology",
+        "science-technology",
+        "current-affairs",
+        "ethics",
+        "essay",
+        "optional-subject"
+      ],
+      "stages": [
+        "preliminary",
+        "main",
+        "personality-test"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-STATE-PCS",
+      "name": "State Public Service Commission Exams",
+      "hi": "राज्य लोक सेवा आयोग परीक्षाएँ",
+      "category": "civil-services",
+      "level": "usually-graduate-notification-dependent",
+      "subjects": [
+        "general-studies",
+        "state-specific-gk",
+        "current-affairs",
+        "aptitude",
+        "language",
+        "optional-subject-if-prescribed"
+      ],
+      "stages": [
+        "preliminary-if-prescribed",
+        "main",
+        "interview-if-prescribed"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-POLICE",
+      "name": "State Police Constable / SI",
+      "hi": "राज्य पुलिस कांस्टेबल / उपनिरीक्षक",
+      "category": "police",
+      "level": "post-and-state-dependent",
+      "subjects": [
+        "general-knowledge",
+        "reasoning",
+        "numerical-ability",
+        "language",
+        "constitution-and-law-basics"
+      ],
+      "stages": [
+        "written-exam",
+        "physical-test-if-prescribed",
+        "document-verification",
+        "medical-examination"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-DEFENCE-NDA",
+      "name": "NDA / NA Examination",
+      "hi": "NDA / NA परीक्षा",
+      "category": "defence",
+      "level": "12th-or-appearing-subject-to-service-rules",
+      "subjects": [
+        "mathematics",
+        "general-ability-english",
+        "general-ability-physics",
+        "general-ability-chemistry",
+        "general-ability-history",
+        "general-ability-geography",
+        "general-ability-current-events"
+      ],
+      "stages": [
+        "written-examination",
+        "ssb",
+        "medical"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-DEFENCE-CDS",
+      "name": "Combined Defence Services Examination",
+      "hi": "संयुक्त रक्षा सेवा परीक्षा",
+      "category": "defence",
+      "level": "graduate-or-final-year-subject-to-academy-rules",
+      "subjects": [
+        "english",
+        "general-knowledge",
+        "elementary-mathematics-for-applicable-academies"
+      ],
+      "stages": [
+        "written-examination",
+        "ssb",
+        "medical"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-CTET",
+      "name": "CTET",
+      "hi": "CTET",
+      "category": "teaching-eligibility",
+      "level": "teacher-education-qualification-dependent",
+      "subjects": [
+        "child-development-pedagogy",
+        "language-i",
+        "language-ii",
+        "mathematics",
+        "environmental-studies",
+        "science",
+        "social-studies"
+      ],
+      "stages": [
+        "paper-i-primary",
+        "paper-ii-upper-primary"
+      ],
+      "verification": false
+    },
+    {
+      "id": "EX-CUET-UG",
+      "name": "CUET UG",
+      "hi": "CUET UG",
+      "category": "university-entrance",
+      "level": "12th-or-appearing-subject-to-university-rules",
+      "subjects": [
+        "language-test",
+        "domain-subjects",
+        "general-test"
+      ],
+      "stages": [
+        "computer-based-test",
+        "university-specific-admission-process"
+      ],
+      "verification": false
+    }
+  ],
+  "subjectLibrary": [
+    {
+      "id": "quantitative-aptitude",
+      "title": {
+        "en": "Quantitative Aptitude",
+        "hi": "मात्रात्मक अभिरुचि"
+      },
+      "topics": [
+        "number-system",
+        "simplification",
+        "percentage",
+        "ratio-proportion",
+        "average",
+        "profit-loss",
+        "simple-compound-interest",
+        "time-work",
+        "time-distance",
+        "mensuration",
+        "algebra",
+        "data-interpretation"
+      ]
+    },
+    {
+      "id": "reasoning",
+      "title": {
+        "en": "Reasoning & General Intelligence",
+        "hi": "तर्कशक्ति एवं सामान्य बुद्धिमत्ता"
+      },
+      "topics": [
+        "analogy",
+        "classification",
+        "series",
+        "coding-decoding",
+        "direction-distance",
+        "blood-relations",
+        "ranking-order",
+        "syllogism",
+        "puzzles",
+        "non-verbal-reasoning"
+      ]
+    },
+    {
+      "id": "english-language",
+      "title": {
+        "en": "English Language",
+        "hi": "अंग्रेज़ी भाषा"
+      },
+      "topics": [
+        "vocabulary",
+        "grammar",
+        "error-detection",
+        "sentence-improvement",
+        "cloze-test",
+        "reading-comprehension",
+        " para-jumbles"
+      ]
+    },
+    {
+      "id": "general-awareness",
+      "title": {
+        "en": "General Awareness",
+        "hi": "सामान्य जागरूकता"
+      },
+      "topics": [
+        "history",
+        "geography",
+        "polity",
+        "economy",
+        "general-science",
+        "environment",
+        "culture",
+        "static-gk",
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "computer-awareness",
+      "title": {
+        "en": "Computer Awareness",
+        "hi": "कंप्यूटर जागरूकता"
+      },
+      "topics": [
+        "computer-fundamentals",
+        "hardware-software",
+        "operating-systems",
+        "office-tools",
+        "internet",
+        "cyber-safety",
+        "networking-basics"
+      ]
+    },
+    {
+      "id": "teaching-pedagogy",
+      "title": {
+        "en": "Teaching & Pedagogy",
+        "hi": "शिक्षण एवं शिक्षाशास्त्र"
+      },
+      "topics": [
+        "child-development",
+        "learning-theories",
+        "inclusive-education",
+        "assessment",
+        "pedagogical-content-knowledge",
+        "classroom-management"
+      ]
+    }
+  ],
+  "preparationPath": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Read the latest official notification",
+        "hi": "नवीनतम आधिकारिक अधिसूचना पढ़ें"
+      },
+      "tasks": [
+        "confirm eligibility",
+        "confirm exam stages",
+        "confirm subject-wise syllabus",
+        "confirm negative marking and duration"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Take a diagnostic test",
+        "hi": "प्रारंभिक स्तर जाँच परीक्षा दें"
+      },
+      "tasks": [
+        "record subject-wise baseline",
+        "identify weak topics",
+        "save accuracy and time data"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Build topic mastery",
+        "hi": "विषयवार अभ्यास करें"
+      },
+      "tasks": [
+        "concept lesson",
+        "worked examples",
+        "topic-wise practice",
+        "error notebook"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Practice timed mocks",
+        "hi": "समयबद्ध मॉक टेस्ट दें"
+      },
+      "tasks": [
+        "sectional tests",
+        "full-length mock",
+        "review wrong and guessed answers"
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Revise and verify",
+        "hi": "दोहराएँ और सत्यापन करें"
+      },
+      "tasks": [
+        "weekly revision",
+        "current affairs review",
+        "recheck official notices before application"
+      ]
+    }
+  ],
+  "contentStandards": {
+    "language": "both",
+    "questionIdPattern": "M03-{EXAM}-{SUBJECT}-{SEQUENCE}",
+    "difficulty": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "questionTypes": [
+      "mcq",
+      "numerical",
+      "comprehension",
+      "case-based"
+    ],
+    "requiredQuestionFields": [
+      "id",
+      "examId",
+      "subjectId",
+      "topicId",
+      "question",
+      "options",
+      "correctAnswer",
+      "explanation",
+      "difficulty",
+      "source",
+      "lastReviewed"
+    ],
+    "sourcePolicy": "Use official exam notifications and official syllabus documents for exam-specific claims. General practice content may be teacher-created but must be labelled accordingly.",
+    "currentAffairsPolicy": "Each current-affairs item requires eventDate, sourceTitle, sourceUrl, and asOf date.",
+    "eligibilityPolicy": "Never infer age, qualification, attempt limits, reservation relaxation or physical standards; link these to the relevant current notification.",
+    "noDuplicateRule": "Run normalized text + answer + objective duplicate detection across the full question bank."
+  },
+  "qualityGates": [
+    "No exam-specific pattern is marked verified until checked against the latest official notification.",
+    "Separate common aptitude practice from exam-specific syllabus mapping.",
+    "Eligibility and selection stages may change; attach notification year and source.",
+    "Avoid promising selection or guaranteed scores.",
+    "Every bilingual item must preserve meaning and answer."
+  ],
+  "status": "catalog-and-framework; detailed question banks to be built exam by exam"
+}

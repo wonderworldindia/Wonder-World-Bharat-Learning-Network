@@ -35,3 +35,7 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 - Open `Class10-Science/` from the homepage featured card.
 - The studio loads the root question-bank JSON file and supports chapter and difficulty filters, Learn/Test modes, bilingual question and explanation display, and session scoring.
 - Current uploaded bank contains **260 questions across 13 chapters** (not 6,500).
+
+## Content V2 — Grade 1 Mathematics lesson batches
+- Batch 09: `content-v2/lesson-banks/M01-G01-MATH-MT2-B009.json` — 10 bilingual practice lessons on estimating and comparing measurements, choosing tools, duration, half-past time, calendar dates, coin combinations, change and shopping totals.
+- Grade 1 Mathematics lesson inventory in this sequence: **90 lessons across 9 batches**. Lessons are original teacher-created drafts and remain pending teacher review; structural checks do not certify board-wise syllabus alignment.

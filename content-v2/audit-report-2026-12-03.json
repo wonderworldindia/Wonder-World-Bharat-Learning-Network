@@ -10,7 +10,8 @@
     "starter question data",
     "homepage integration",
     "Grade 1 Mathematics lesson batches 1 and 2",
-    "Grade 1 Mathematics lesson batch 3"
+    "Grade 1 Mathematics lesson batch 3",
+    "Grade 1 Mathematics lesson batch 4"
   ],
   "results": {
     "jsonFilesChecked": 9,
@@ -57,10 +58,10 @@
       "M03, M04 and M06 are catalog/framework modules; their detailed question banks and lesson libraries remain to be built.",
       "M01 is a curriculum taxonomy/framework, not a complete board-wise lesson bank. Current official syllabus alignment still requires source verification."
     ],
-    "lessonRecordsAdded": 30,
+    "lessonRecordsAdded": 40,
     "lessonIdsDuplicate": 0,
     "lessonBilingualFieldsMissing": 0,
-    "lessonPracticeAnswersChecked": 30
+    "lessonPracticeAnswersChecked": 40
   },
   "moduleInventory": {
     "M01": {
@@ -79,8 +80,14 @@
         "uniqueLessonIds": true,
         "reviewStatus": "draft-needs-teacher-review"
       },
-      "totalGrade1MathematicsLessons": 30,
+      "totalGrade1MathematicsLessons": 40,
       "grade1MathematicsGeometryBatch3": {
+        "lessons": 10,
+        "practiceItems": 10,
+        "uniqueLessonIds": true,
+        "reviewStatus": "draft-needs-teacher-review"
+      },
+      "grade1MathematicsMeasurementTimeMoneyBatch4": {
         "lessons": 10,
         "practiceItems": 10,
         "uniqueLessonIds": true,

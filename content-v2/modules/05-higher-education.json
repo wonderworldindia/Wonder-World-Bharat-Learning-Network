@@ -1,0 +1,524 @@
+{
+  "moduleId": "M05",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Higher Education",
+    "hi": "उच्च शिक्षा"
+  },
+  "description": {
+    "en": "A discovery and learning framework for undergraduate, postgraduate, diploma, professional and research pathways in India. Programme availability, eligibility, duration, recognition and admissions must be checked against current institution and regulator information.",
+    "hi": "भारत में स्नातक, स्नातकोत्तर, डिप्लोमा, व्यावसायिक एवं शोध शिक्षा के विकल्पों की जानकारी और अध्ययन ढाँचा। पाठ्यक्रम की उपलब्धता, पात्रता, अवधि, मान्यता और प्रवेश की जानकारी वर्तमान संस्थान तथा नियामक स्रोतों से जाँची जानी चाहिए।"
+  },
+  "programmeCatalog": [
+    {
+      "id": "HE-UG-BA",
+      "title": {
+        "en": "Bachelor of Arts (BA)",
+        "hi": "कला स्नातक (BA)"
+      },
+      "level": "undergraduate",
+      "areas": [
+        "humanities",
+        "social-sciences",
+        "languages",
+        "history",
+        "political-science",
+        "geography",
+        "economics"
+      ],
+      "durationNote": "Varies by university and applicable programme framework"
+    },
+    {
+      "id": "HE-UG-BSC",
+      "title": {
+        "en": "Bachelor of Science (BSc)",
+        "hi": "विज्ञान स्नातक (BSc)"
+      },
+      "level": "undergraduate",
+      "areas": [
+        "physics",
+        "chemistry",
+        "mathematics",
+        "biology",
+        "computer-science",
+        "statistics",
+        "environmental-science"
+      ],
+      "durationNote": "Varies by university and programme"
+    },
+    {
+      "id": "HE-UG-BCOM",
+      "title": {
+        "en": "Bachelor of Commerce (BCom)",
+        "hi": "वाणिज्य स्नातक (BCom)"
+      },
+      "level": "undergraduate",
+      "areas": [
+        "accounting",
+        "business-law",
+        "economics",
+        "finance",
+        "taxation",
+        "management"
+      ],
+      "durationNote": "Varies by university and programme"
+    },
+    {
+      "id": "HE-UG-BTECH",
+      "title": {
+        "en": "Bachelor of Technology / Engineering",
+        "hi": "प्रौद्योगिकी / अभियांत्रिकी स्नातक"
+      },
+      "level": "undergraduate",
+      "areas": [
+        "computer-science",
+        "electronics",
+        "mechanical",
+        "civil",
+        "electrical",
+        "chemical",
+        "biotechnology"
+      ],
+      "durationNote": "Branch and institution specific"
+    },
+    {
+      "id": "HE-UG-BCA",
+      "title": {
+        "en": "Bachelor of Computer Applications",
+        "hi": "कंप्यूटर एप्लीकेशन स्नातक"
+      },
+      "level": "undergraduate",
+      "areas": [
+        "programming",
+        "data-structures",
+        "databases",
+        "web-development",
+        "computer-networks",
+        "software-engineering"
+      ],
+      "durationNote": "Varies by university"
+    },
+    {
+      "id": "HE-UG-BBA",
+      "title": {
+        "en": "Bachelor of Business Administration",
+        "hi": "व्यवसाय प्रशासन स्नातक"
+      },
+      "level": "undergraduate",
+      "areas": [
+        "management",
+        "marketing",
+        "human-resources",
+        "finance",
+        "operations",
+        "entrepreneurship"
+      ],
+      "durationNote": "Varies by university"
+    },
+    {
+      "id": "HE-UG-LLB",
+      "title": {
+        "en": "Law Programmes (Integrated / LLB)",
+        "hi": "विधि पाठ्यक्रम (एकीकृत / LLB)"
+      },
+      "level": "professional",
+      "areas": [
+        "constitutional-law",
+        "criminal-law",
+        "contract-law",
+        "legal-methods",
+        "civil-procedure",
+        "professional-ethics"
+      ],
+      "durationNote": "Programme length and eligibility depend on route and regulator rules"
+    },
+    {
+      "id": "HE-UG-BED",
+      "title": {
+        "en": "Bachelor of Education (BEd)",
+        "hi": "शिक्षा स्नातक (BEd)"
+      },
+      "level": "professional",
+      "areas": [
+        "child-development",
+        "learning-and-pedagogy",
+        "curriculum",
+        "assessment",
+        "inclusive-education",
+        "school-internship"
+      ],
+      "durationNote": "Check current NCTE and university rules"
+    },
+    {
+      "id": "HE-PG-MA",
+      "title": {
+        "en": "Master of Arts (MA)",
+        "hi": "कला स्नातकोत्तर (MA)"
+      },
+      "level": "postgraduate",
+      "areas": [
+        "advanced-humanities",
+        "social-sciences",
+        "languages",
+        "research-methods"
+      ],
+      "durationNote": "Varies by programme and university"
+    },
+    {
+      "id": "HE-PG-MSC",
+      "title": {
+        "en": "Master of Science (MSc)",
+        "hi": "विज्ञान स्नातकोत्तर (MSc)"
+      },
+      "level": "postgraduate",
+      "areas": [
+        "advanced-science",
+        "laboratory-methods",
+        "statistics",
+        "research-project"
+      ],
+      "durationNote": "Varies by subject and university"
+    },
+    {
+      "id": "HE-PG-MCOM",
+      "title": {
+        "en": "Master of Commerce (MCom)",
+        "hi": "वाणिज्य स्नातकोत्तर (MCom)"
+      },
+      "level": "postgraduate",
+      "areas": [
+        "advanced-accounting",
+        "finance",
+        "taxation",
+        "business-research"
+      ],
+      "durationNote": "Varies by university"
+    },
+    {
+      "id": "HE-PG-MBA",
+      "title": {
+        "en": "Master of Business Administration (MBA)",
+        "hi": "व्यवसाय प्रशासन स्नातकोत्तर (MBA)"
+      },
+      "level": "postgraduate",
+      "areas": [
+        "strategy",
+        "marketing",
+        "finance",
+        "operations",
+        "analytics",
+        "leadership"
+      ],
+      "durationNote": "Programme format and duration vary"
+    },
+    {
+      "id": "HE-PG-MCA",
+      "title": {
+        "en": "Master of Computer Applications (MCA)",
+        "hi": "कंप्यूटर एप्लीकेशन स्नातकोत्तर (MCA)"
+      },
+      "level": "postgraduate",
+      "areas": [
+        "advanced-programming",
+        "software-architecture",
+        "cloud",
+        "cybersecurity",
+        "data-science"
+      ],
+      "durationNote": "Check current university and regulator rules"
+    },
+    {
+      "id": "HE-RESEARCH-PHD",
+      "title": {
+        "en": "Doctoral / PhD Pathway",
+        "hi": "शोध / पीएचडी मार्ग"
+      },
+      "level": "research",
+      "areas": [
+        "research-design",
+        "literature-review",
+        "research-ethics",
+        "methodology",
+        "data-analysis",
+        "thesis-writing",
+        "publication"
+      ],
+      "durationNote": "Admission, coursework and duration are institution and regulation dependent"
+    },
+    {
+      "id": "HE-DIPLOMA",
+      "title": {
+        "en": "Diploma & Polytechnic Pathways",
+        "hi": "डिप्लोमा एवं पॉलिटेक्निक मार्ग"
+      },
+      "level": "diploma",
+      "areas": [
+        "engineering-foundations",
+        "applied-science",
+        "workshop-practice",
+        "technical-drawing",
+        "industry-training"
+      ],
+      "durationNote": "Trade and institution specific"
+    },
+    {
+      "id": "HE-OPEN",
+      "title": {
+        "en": "Open & Distance Learning",
+        "hi": "मुक्त एवं दूरस्थ शिक्षा"
+      },
+      "level": "flexible",
+      "areas": [
+        "recognised-programme-search",
+        "self-study-planning",
+        "digital-learning",
+        "assignment-management",
+        "examination-preparation"
+      ],
+      "durationNote": "Check current recognition and programme approval"
+    }
+  ],
+  "learningAreas": [
+    {
+      "id": "HE-LA-01",
+      "title": {
+        "en": "Humanities & Social Sciences",
+        "hi": "मानविकी एवं सामाजिक विज्ञान"
+      },
+      "subjects": [
+        "history",
+        "political-science",
+        "sociology",
+        "psychology",
+        "geography",
+        "economics",
+        "philosophy",
+        "languages"
+      ]
+    },
+    {
+      "id": "HE-LA-02",
+      "title": {
+        "en": "Pure & Applied Sciences",
+        "hi": "शुद्ध एवं अनुप्रयुक्त विज्ञान"
+      },
+      "subjects": [
+        "physics",
+        "chemistry",
+        "mathematics",
+        "biology",
+        "statistics",
+        "biotechnology",
+        "environmental-science"
+      ]
+    },
+    {
+      "id": "HE-LA-03",
+      "title": {
+        "en": "Commerce & Management",
+        "hi": "वाणिज्य एवं प्रबंधन"
+      },
+      "subjects": [
+        "accounting",
+        "finance",
+        "economics",
+        "business-studies",
+        "marketing",
+        "human-resources",
+        "analytics"
+      ]
+    },
+    {
+      "id": "HE-LA-04",
+      "title": {
+        "en": "Computing & Technology",
+        "hi": "कंप्यूटिंग एवं प्रौद्योगिकी"
+      },
+      "subjects": [
+        "computer-science",
+        "programming",
+        "data-science",
+        "artificial-intelligence",
+        "cybersecurity",
+        "networks",
+        "software-engineering"
+      ]
+    },
+    {
+      "id": "HE-LA-05",
+      "title": {
+        "en": "Education & Teacher Development",
+        "hi": "शिक्षा एवं शिक्षक विकास"
+      },
+      "subjects": [
+        "child-development",
+        "pedagogy",
+        "curriculum-design",
+        "assessment",
+        "inclusive-education",
+        "educational-technology"
+      ]
+    },
+    {
+      "id": "HE-LA-06",
+      "title": {
+        "en": "Professional & Technical Studies",
+        "hi": "व्यावसायिक एवं तकनीकी अध्ययन"
+      },
+      "subjects": [
+        "law",
+        "engineering",
+        "health-sciences",
+        "agriculture",
+        "design",
+        "hospitality",
+        "vocational-training"
+      ]
+    }
+  ],
+  "studentPathway": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Explore interests and strengths",
+        "hi": "रुचि एवं क्षमता पहचानें"
+      },
+      "tasks": [
+        "subject interest inventory",
+        "aptitude reflection",
+        "career awareness"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Check eligibility and recognition",
+        "hi": "पात्रता एवं मान्यता जाँचें"
+      },
+      "tasks": [
+        "review official institution prospectus",
+        "check regulator recognition where relevant",
+        "confirm subject prerequisites",
+        "check fees, scholarships and location"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Compare programmes",
+        "hi": "पाठ्यक्रमों की तुलना करें"
+      },
+      "tasks": [
+        "curriculum and learning outcomes",
+        "teaching mode and duration",
+        "internship and practical exposure",
+        "placement and progression information"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Prepare admission plan",
+        "hi": "प्रवेश योजना बनाएँ"
+      },
+      "tasks": [
+        "entrance requirements",
+        "application calendar",
+        "documents checklist",
+        "financial planning"
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Build academic readiness",
+        "hi": "अध्ययन की तैयारी करें"
+      },
+      "tasks": [
+        "foundation concepts",
+        "academic reading and writing",
+        "digital and research skills",
+        "study schedule"
+      ]
+    }
+  ],
+  "careerLinks": [
+    {
+      "programmeArea": "science",
+      "careerExamples": [
+        "research assistant",
+        "laboratory analyst",
+        "science educator",
+        "data analyst pathway"
+      ]
+    },
+    {
+      "programmeArea": "commerce-management",
+      "careerExamples": [
+        "accounting associate",
+        "financial services",
+        "business operations",
+        "marketing analyst"
+      ]
+    },
+    {
+      "programmeArea": "computing",
+      "careerExamples": [
+        "software developer",
+        "web developer",
+        "IT support",
+        "cybersecurity pathway"
+      ]
+    },
+    {
+      "programmeArea": "humanities-social-sciences",
+      "careerExamples": [
+        "education",
+        "public policy",
+        "research",
+        "communications"
+      ]
+    },
+    {
+      "programmeArea": "education",
+      "careerExamples": [
+        "school teaching subject to qualification rules",
+        "academic support",
+        "curriculum development",
+        "education technology"
+      ]
+    }
+  ],
+  "verificationPolicy": {
+    "checkBeforePublishing": [
+      "institution recognition",
+      "programme approval",
+      "eligibility",
+      "subject combination",
+      "admission route",
+      "fee and scholarship details",
+      "duration",
+      "professional licensing requirements"
+    ],
+    "trustedSourceTypes": [
+      "official university prospectus",
+      "UGC official information",
+      "AICTE official information where applicable",
+      "NCTE official information where applicable",
+      "relevant statutory professional council"
+    ],
+    "statusValues": [
+      "unverified",
+      "under-review",
+      "verified"
+    ],
+    "rule": "Do not infer recognition or guarantee employment, admission, salary or placement. Save the official source URL and date checked."
+  },
+  "qualityGates": [
+    "Do not state one universal duration for all universities or programme structures.",
+    "Separate academic programme information from professional licensing.",
+    "Career examples are possibilities, not guaranteed outcomes.",
+    "Check current recognition and approval before listing a programme as approved.",
+    "Use bilingual explanations with equivalent meaning."
+  ]
+}

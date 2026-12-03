@@ -575,6 +575,15 @@
       "topicId": "MATH-02",
       "lessonCount": 10,
       "status": "draft-needs-teacher-review"
+    },
+    {
+      "batchId": "M01-G01-MATH-GE-B003",
+      "file": "../lesson-banks/M01-G01-MATH-GE-B003.json",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "lessonCount": 10,
+      "status": "draft-needs-teacher-review"
     }
   ]
 }

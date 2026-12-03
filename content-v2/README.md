@@ -30,3 +30,12 @@ This directory adds a modular content layer. Existing V4.2.0 application files a
 
 ## Integration
 The current app is not modified in this foundation commit. Integrate each module only after JSON parsing, schema validation, ID uniqueness and content review.
+
+
+## Content V2 Library Portal
+
+- **Library portal:** [Open Content V2 Library](./portal.html)
+- **Audit report:** [Content V2 audit (2026-12-03)](./audit-report-2026-12-03.json)
+- The main homepage navigation now includes **Content V2 Library**.
+- The portal reads the registry and module JSON files directly; it does not replace or alter the existing learner app data.
+- The 29 starter questions passed structural checks and have balanced answer-key positions, but remain in draft/needs-review status until teacher/editorial source verification is completed.

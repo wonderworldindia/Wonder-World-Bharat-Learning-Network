@@ -12,12 +12,12 @@
       "q_hi": "अलैंगिक जनन में सामान्यतः कितने जनक भाग लेते हैं?",
       "q_en": "How many parents generally take part in asexual reproduction?",
       "options": [
-        "एक",
         "दो",
         "तीन",
+        "एक",
         "कोई नहीं"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "अलैंगिक जनन में एक जनक से संतति बनती है।",
       "explanation_en": "Asexual reproduction generally involves one parent."
     },
@@ -28,12 +28,12 @@
       "q_hi": "अमीबा में जनन की सामान्य विधि है—",
       "q_en": "Amoeba commonly reproduces by:",
       "options": [
-        "मुकुलन",
         "द्विखंडन",
+        "मुकुलन",
         "खंडन",
         "बीजाणु निर्माण"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "अमीबा द्विखंडन द्वारा दो संतति कोशिकाएँ बनाता है।",
       "explanation_en": "Amoeba divides by binary fission."
     },
@@ -44,12 +44,12 @@
       "q_hi": "यीस्ट में सामान्यतः कौन-सी अलैंगिक विधि होती है?",
       "q_en": "Yeast commonly reproduces asexually by:",
       "options": [
-        "मुकुलन",
         "द्विखंडन",
         "परागण",
-        "निषेचन"
+        "निषेचन",
+        "मुकुलन"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "यीस्ट में छोटी कली बनती है जो अलग हो सकती है।",
       "explanation_en": "Yeast forms a small bud that can detach."
     },
@@ -77,11 +77,11 @@
       "q_en": "The male reproductive part of a flower is:",
       "options": [
         "स्त्रीकेसर",
-        "पुंकेसर",
         "अंडाशय",
+        "पुंकेसर",
         "वर्तिकाग्र"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "पुंकेसर में परागकोश और तंतु होते हैं।",
       "explanation_en": "The stamen consists of anther and filament."
     },
@@ -92,12 +92,12 @@
       "q_hi": "परागकण का वर्तिकाग्र तक पहुँचना कहलाता है—",
       "q_en": "Transfer of pollen to stigma is called:",
       "options": [
-        "निषेचन",
         "परागण",
+        "निषेचन",
         "अंकुरण",
         "विखंडन"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "परागण परागकोश से वर्तिकाग्र तक पराग का स्थानांतरण है।",
       "explanation_en": "Pollination is transfer of pollen from anther to stigma."
     },
@@ -109,11 +109,11 @@
       "q_en": "Where does fertilisation usually occur in humans?",
       "options": [
         "गर्भाशय",
-        "अंडवाहिनी",
         "योनि",
-        "अंडाशय"
+        "अंडाशय",
+        "अंडवाहिनी"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "मानव में निषेचन सामान्यतः अंडवाहिनी में होता है।",
       "explanation_en": "Fertilisation usually occurs in the oviduct."
     },
@@ -140,12 +140,12 @@
       "q_hi": "कौन-सा गर्भनिरोधक यौन-संचारित संक्रमणों का जोखिम भी घटाता है?",
       "q_en": "Which contraceptive also reduces risk of sexually transmitted infections?",
       "options": [
-        "कंडोम",
         "कॉपर-T",
         "गर्भनिरोधक गोली",
+        "कंडोम",
         "ट्यूबेक्टॉमी"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "कंडोम संक्रमण के प्रसार के जोखिम को कम करता है।",
       "explanation_en": "Condoms reduce the risk of transmission of STIs."
     },

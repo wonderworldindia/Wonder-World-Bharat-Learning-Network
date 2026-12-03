@@ -13,6 +13,8 @@
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <title>WONDER WORLD – BHARAT LEARNING NETWORK | Guided by Vishwendra Sir</title>
 <style>
+  .skip-link { position:absolute; left:12px; top:-60px; z-index:200; padding:10px 14px; border-radius:10px; background:#fff; color:#1e1b4b; font-weight:800; box-shadow:0 4px 16px rgba(0,0,0,.2); }
+  .skip-link:focus { top:12px; }
   :root {
     --bg: #f6f4ff;
     --surface: #ffffff;
@@ -320,13 +322,14 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#appViewport">Skip to main content</a>
 <!-- JNVST CLASS 9 FEATURED QUICK LINK -->
 <a href="./JNVST-Class9-Microorganisms-500-MCQs/" aria-label="Open JNVST Class 9 500 MCQ bilingual quiz" style="display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto;padding:16px 20px;max-width:960px;border-radius:18px;background:linear-gradient(110deg,#f97316,#db2777,#6d28d9);color:#fff;text-decoration:none;font-weight:800;font-size:clamp(16px,2.5vw,22px);box-shadow:0 12px 28px rgba(109,40,217,.25);border:2px solid rgba(255,255,255,.8);">
 <span style="font-size:26px">🎯</span><span>📲 OPEN / INSTALL JNVST CLASS 9 APP • 500 MCQs<br><small style="font-weight:600;font-size:13px">Hindi + English | Microorganisms & Food Preservation | Open Quiz →</small></span><span style="font-size:24px">✨</span></a>
 
 <div class="top-banner">
   <div><strong>WONDER WORLD – BHARAT LEARNING NETWORK</strong> • Guided by Vishwendra Sir (Vishwa Tech Group)</div>
-  <div class="badge" id="statusBadge">100% Free-First • Offline Ready (localStorage)</div>
+  <div class="badge" id="statusBadge">Free-first • Installable learning platform</div>
 </div>
 
 <header class="main-header glass-bar">
@@ -343,6 +346,7 @@
       <button class="btn" id="newProfileBtn">+ Learner</button>
       <button class="btn" id="langToggleBtn">EN / हिन्दी</button>
       <button class="btn" id="themeToggleBtn">🌙 / ☀️</button>
+      <button class="btn btn-primary" id="installAppBtn" type="button">📲 Install App</button>
       <button class="btn btn-accent" id="downloadSelfBtn" title="Download this HTML5 app">⬇ Download HTML5</button>
     </div>
   </div>
@@ -370,7 +374,7 @@
 </footer>
 
 <script>
-const APP_VERSION = "V4.0.0";
+const APP_VERSION = "V4.1.0";
 const STORAGE_KEY = "WW_BHARAT_PLATFORM_STATE_V4";
 const LEGACY_STORAGE_KEYS = ["WW_BHARAT_PLATFORM_STATE_V3", "WW_BHARAT_PLATFORM_STATE_V23", "WW_BHARAT_PLATFORM_STATE_V22", "WW_BHARAT_PLATFORM_STATE_V21", "WW_BHARAT_PLATFORM_STATE_V20", "WW_BHARAT_PLATFORM_STATE_V1"];
 
@@ -1457,6 +1461,38 @@ document.getElementById("newProfileBtn").addEventListener("click", () => {
 });
 
 document.getElementById("downloadSelfBtn").addEventListener("click", downloadSelfHTML5);
+
+// PWA install flow: use the native install prompt when supported; otherwise explain browser-menu installation.
+let deferredInstallPrompt = null;
+const installAppBtn = document.getElementById("installAppBtn");
+if (installAppBtn) {
+  installAppBtn.addEventListener("click", async () => {
+    if (!deferredInstallPrompt) {
+      showToast(/iphone|ipad|ipod/i.test(navigator.userAgent)
+        ? "On iPhone/iPad: open Share → Add to Home Screen."
+        : "Open your browser menu and choose Install app or Add to Home screen.");
+      return;
+    }
+    deferredInstallPrompt.prompt();
+    const choice = await deferredInstallPrompt.userChoice;
+    if (choice?.outcome === "accepted") showToast("Wonder World installation started.");
+    deferredInstallPrompt = null;
+  });
+}
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  if (installAppBtn) installAppBtn.textContent = "📲 Install Wonder World";
+});
+window.addEventListener("appinstalled", () => showToast("Wonder World installed successfully."));
+window.addEventListener("online", () => {
+  const badge = document.getElementById("statusBadge");
+  if (badge) badge.textContent = "Online • Learning progress saved on this device";
+});
+window.addEventListener("offline", () => {
+  const badge = document.getElementById("statusBadge");
+  if (badge) badge.textContent = "Offline • Cached app shell available";
+});
 
 // Progressive Web App: the service worker is a separate same-origin file for reliable offline caching.
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

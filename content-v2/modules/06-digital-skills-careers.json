@@ -1,0 +1,426 @@
+{
+  "moduleId": "M06",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Digital Skills & Careers",
+    "hi": "डिजिटल कौशल एवं करियर"
+  },
+  "description": {
+    "en": "A practical, age-aware pathway for digital literacy, productivity, coding, AI awareness, cyber safety, data skills and career readiness.",
+    "hi": "डिजिटल साक्षरता, उत्पादकता, कोडिंग, AI की समझ, साइबर सुरक्षा, डेटा कौशल और करियर तैयारी के लिए व्यावहारिक तथा आयु-अनुकूल पाठ्यक्रम।"
+  },
+  "tracks": [
+    {
+      "id": "DS-01",
+      "title": {
+        "en": "Computer Fundamentals",
+        "hi": "कंप्यूटर की मूल बातें"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "computer-types",
+        "hardware",
+        "software",
+        "input-output-devices",
+        "operating-systems",
+        "files-folders",
+        "storage",
+        "troubleshooting-basics"
+      ]
+    },
+    {
+      "id": "DS-02",
+      "title": {
+        "en": "Office & Productivity Tools",
+        "hi": "ऑफिस एवं उत्पादकता उपकरण"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "word-processing",
+        "spreadsheets",
+        "presentations",
+        "email-etiquette",
+        "cloud-documents",
+        "collaboration",
+        "digital-forms"
+      ]
+    },
+    {
+      "id": "DS-03",
+      "title": {
+        "en": "Internet & Digital Citizenship",
+        "hi": "इंटरनेट एवं डिजिटल नागरिकता"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "web-search",
+        "browser-use",
+        "online-communication",
+        "digital-footprint",
+        "privacy-settings",
+        "copyright-and-licensing",
+        "misinformation-awareness"
+      ]
+    },
+    {
+      "id": "DS-04",
+      "title": {
+        "en": "Coding & Computational Thinking",
+        "hi": "कोडिंग एवं कम्प्यूटेशनल सोच"
+      },
+      "levels": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "topics": [
+        "logic-and-algorithms",
+        "block-coding",
+        "html-css",
+        "javascript-basics",
+        "python-basics",
+        "debugging",
+        "version-control-introduction"
+      ]
+    },
+    {
+      "id": "DS-05",
+      "title": {
+        "en": "Artificial Intelligence Literacy",
+        "hi": "कृत्रिम बुद्धिमत्ता साक्षरता"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "what-is-ai",
+        "machine-learning-basics",
+        "generative-ai",
+        "prompt-writing",
+        "fact-checking-ai-output",
+        "bias-and-limitations",
+        "responsible-ai-use"
+      ]
+    },
+    {
+      "id": "DS-06",
+      "title": {
+        "en": "Cyber Safety & Security",
+        "hi": "साइबर सुरक्षा एवं सुरक्षित उपयोग"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "strong-passwords",
+        "multi-factor-authentication",
+        "phishing-awareness",
+        "safe-downloads",
+        "device-updates",
+        "data-backups",
+        "online-scams",
+        "reporting-abuse"
+      ]
+    },
+    {
+      "id": "DS-07",
+      "title": {
+        "en": "Digital Design & Content Creation",
+        "hi": "डिजिटल डिजाइन एवं सामग्री निर्माण"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "visual-design-basics",
+        "image-rights",
+        "presentation-design",
+        "audio-video-basics",
+        "accessible-content",
+        "social-media-literacy"
+      ]
+    },
+    {
+      "id": "DS-08",
+      "title": {
+        "en": "Data Literacy & Analytics",
+        "hi": "डेटा साक्षरता एवं विश्लेषण"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "data-types",
+        "tables",
+        "charts",
+        "spreadsheet-formulas",
+        "data-cleaning-basics",
+        "interpretation",
+        "privacy-and-data-ethics"
+      ]
+    },
+    {
+      "id": "DS-09",
+      "title": {
+        "en": "Career & Workplace Readiness",
+        "hi": "करियर एवं कार्यस्थल तैयारी"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "career-exploration",
+        "resume-basics",
+        "interview-practice",
+        "communication",
+        "teamwork",
+        "time-management",
+        "portfolio-building"
+      ]
+    },
+    {
+      "id": "DS-10",
+      "title": {
+        "en": "Digital Entrepreneurship",
+        "hi": "डिजिटल उद्यमिता"
+      },
+      "levels": [
+        "beginner",
+        "intermediate"
+      ],
+      "topics": [
+        "problem-identification",
+        "customer-research",
+        "value-proposition",
+        "digital-presence",
+        "e-commerce-basics",
+        "digital-payments-safety",
+        "budgeting-basics"
+      ]
+    }
+  ],
+  "learningPath": [
+    {
+      "stage": "foundation",
+      "title": {
+        "en": "Digital Starter",
+        "hi": "डिजिटल शुरुआत"
+      },
+      "recommendedFor": "school beginners",
+      "outcomes": [
+        "operate a device safely",
+        "manage files and folders",
+        "use search and learning tools responsibly"
+      ]
+    },
+    {
+      "stage": "productivity",
+      "title": {
+        "en": "Digital Productivity",
+        "hi": "डिजिटल उत्पादकता"
+      },
+      "recommendedFor": "school learners and adults",
+      "outcomes": [
+        "create documents and presentations",
+        "use basic spreadsheets",
+        "communicate professionally online"
+      ]
+    },
+    {
+      "stage": "creation",
+      "title": {
+        "en": "Digital Creator",
+        "hi": "डिजिटल निर्माता"
+      },
+      "recommendedFor": "interested learners",
+      "outcomes": [
+        "build simple web pages",
+        "create accessible digital content",
+        "understand copyright and attribution"
+      ]
+    },
+    {
+      "stage": "technology",
+      "title": {
+        "en": "Coding & AI Explorer",
+        "hi": "कोडिंग एवं AI अन्वेषक"
+      },
+      "recommendedFor": "learners with foundation skills",
+      "outcomes": [
+        "write simple programs",
+        "debug basic code",
+        "use AI tools critically and safely"
+      ]
+    },
+    {
+      "stage": "career",
+      "title": {
+        "en": "Career Ready",
+        "hi": "करियर के लिए तैयार"
+      },
+      "recommendedFor": "older students and job seekers",
+      "outcomes": [
+        "prepare a skills portfolio",
+        "write a basic resume",
+        "practise interviews and workplace communication"
+      ]
+    }
+  ],
+  "practicalProjects": [
+    {
+      "id": "PRJ-01",
+      "title": {
+        "en": "Create a formatted school notice",
+        "hi": "एक व्यवस्थित स्कूल नोटिस बनाएँ"
+      },
+      "skills": [
+        "word-processing",
+        "layout",
+        "proofreading"
+      ],
+      "level": "beginner"
+    },
+    {
+      "id": "PRJ-02",
+      "title": {
+        "en": "Build a monthly expense spreadsheet",
+        "hi": "मासिक खर्च की स्प्रेडशीट बनाएँ"
+      },
+      "skills": [
+        "spreadsheets",
+        "formulas",
+        "charts"
+      ],
+      "level": "beginner"
+    },
+    {
+      "id": "PRJ-03",
+      "title": {
+        "en": "Make a three-slide learning presentation",
+        "hi": "तीन स्लाइड की शिक्षण प्रस्तुति बनाएँ"
+      },
+      "skills": [
+        "presentation-design",
+        "communication"
+      ],
+      "level": "beginner"
+    },
+    {
+      "id": "PRJ-04",
+      "title": {
+        "en": "Build a personal HTML profile page",
+        "hi": "अपना HTML प्रोफाइल पेज बनाएँ"
+      },
+      "skills": [
+        "html",
+        "css",
+        "accessibility"
+      ],
+      "level": "intermediate"
+    },
+    {
+      "id": "PRJ-05",
+      "title": {
+        "en": "Create a Python quiz with score",
+        "hi": "स्कोर वाला Python क्विज बनाएँ"
+      },
+      "skills": [
+        "python",
+        "logic",
+        "debugging"
+      ],
+      "level": "intermediate"
+    },
+    {
+      "id": "PRJ-06",
+      "title": {
+        "en": "Prepare an AI fact-check worksheet",
+        "hi": "AI तथ्य-जाँच वर्कशीट बनाएँ"
+      },
+      "skills": [
+        "ai-literacy",
+        "source-evaluation",
+        "critical-thinking"
+      ],
+      "level": "intermediate"
+    },
+    {
+      "id": "PRJ-07",
+      "title": {
+        "en": "Design a cyber-safety awareness poster",
+        "hi": "साइबर सुरक्षा जागरूकता पोस्टर बनाएँ"
+      },
+      "skills": [
+        "cyber-safety",
+        "visual-design",
+        "communication"
+      ],
+      "level": "beginner"
+    },
+    {
+      "id": "PRJ-08",
+      "title": {
+        "en": "Create a career portfolio",
+        "hi": "करियर पोर्टफोलियो बनाएँ"
+      },
+      "skills": [
+        "career-readiness",
+        "documentation",
+        "reflection"
+      ],
+      "level": "intermediate"
+    }
+  ],
+  "assessmentFramework": {
+    "types": [
+      "knowledge-check",
+      "guided-practical",
+      "project-rubric",
+      "reflection"
+    ],
+    "rubricDimensions": [
+      "task-completion",
+      "accuracy",
+      "safe-practice",
+      "accessibility",
+      "explanation"
+    ],
+    "masteryLevels": [
+      "starting",
+      "developing",
+      "proficient",
+      "advanced"
+    ],
+    "completionRule": "Require evidence of a practical task for applied-skill completion; a quiz score alone is not proof of practical competence."
+  },
+  "safetyRules": [
+    "Never ask learners to share passwords, OTPs, private keys or sensitive personal data.",
+    "Use age-appropriate tools and follow school/family supervision rules for minors.",
+    "Do not download unknown files or install untrusted software.",
+    "Treat AI output as unverified until checked against reliable sources.",
+    "Use only lawfully licensed images, fonts, music and code.",
+    "Teach reporting and help-seeking for scams, harassment or suspicious activity."
+  ],
+  "qualityGates": [
+    "Keep software instructions version-aware and avoid claiming a feature exists in every product version.",
+    "Use tool-neutral lessons where possible; identify product-specific steps separately.",
+    "Every coding exercise must include expected output and a test case.",
+    "AI lessons must explain limitations, bias, privacy and fact-checking.",
+    "Cyber-safety guidance must be protective, defensive and suitable for students."
+  ],
+  "status": "framework-published; detailed lessons and practical task banks to follow"
+}

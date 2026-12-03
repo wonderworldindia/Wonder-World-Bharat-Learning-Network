@@ -137,8 +137,19 @@
         "hi": "मूल्यांकन एवं प्रश्न बैंक"
       },
       "file": "modules/07-assessment-question-bank.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "question-bank-schema",
+        "mcq",
+        "short-answer",
+        "true-false",
+        "matching",
+        "mock-tests",
+        "adaptive-practice",
+        "scoring",
+        "analytics",
+        "deduplication"
+      ]
     },
     {
       "id": "M08",

@@ -36,8 +36,19 @@
         "hi": "सामान्य ज्ञान"
       },
       "file": "modules/02-general-knowledge.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "classes-1-10",
+        "static-gk",
+        "india",
+        "world",
+        "science",
+        "geography",
+        "history-culture",
+        "civics",
+        "sports",
+        "environment"
+      ]
     },
     {
       "id": "M03",

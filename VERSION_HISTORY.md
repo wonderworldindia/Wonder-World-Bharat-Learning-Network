@@ -3,18 +3,18 @@
 
 | Version | File / Path | Status |
 |---|---|---|
-| V1 | `V1_ORIGINAL_UPLOADED.html` | Root-level historical snapshot |
-| V2 | `V2_UPGRADED.html` | Root-level historical snapshot |
-| V3.0.0 | `V3_0_0_RELEASE.html` | Root-level historical snapshot |
-| V4.0.0 | Previous `index.html` + PWA support files | Previous release |
-| V4.1.0 | `index.html` + `sw.js` | Current upgraded release |
+| V1 / V2 / V3 | Historical HTML snapshots in repository | Preserved |
+| V4.0.0 | Main app + PWA support files | Previous release |
+| V4.1.0 | Main app + install/accessibility improvements | Previous release |
+| V4.2.0 | `index.html` + `sw.js` | Current colourful home dashboard |
 
-## V4.1.0 changes
-- Added an accessible skip-to-content link for keyboard and assistive-technology users.
-- Added a visible **Install App** action with native browser install prompt support and platform-specific fallback guidance.
-- Added online/offline status feedback without claiming that uncached content is available offline.
-- Bumped the service-worker cache namespace so browsers fetch the updated app shell after deployment.
-- Corrected documentation to match the repository's actual root-level archive files and separate JNVST/Dhanushree app folders.
+## V4.2.0 changes
+- Rebuilt the homepage into a colourful, mobile-responsive learning dashboard.
+- Added prominent hero branding, learner progress metrics and one-click learning category cards.
+- Added featured JNVST Class 9 500 MCQs highlight with direct app launch link.
+- Added shortcut tiles for Revision Vault, Daily Planner, AI Course Studio and 2027 Board Tracker.
+- Retained the existing course finder, filters, lesson player and all existing application views.
+- Added responsive layouts and keyboard focus styling for the new homepage controls.
+- Updated service-worker cache namespace to force the V4.2 app shell refresh after deployment.
 
-## Historical integrity record
-The SHA-256 values recorded for V1, V2 and V4.0.0 in earlier releases are historical values; they are not hashes for the V4.1.0 files.
+V4.1.0: install prompt, online/offline feedback, skip-to-content accessibility link and documentation corrections.

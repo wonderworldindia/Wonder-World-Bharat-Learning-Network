@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-GE-B003",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-04",
+  "title": {
+    "en": "Grade 1 Mathematics — Geometry & Measurement Foundations Batch 3",
+    "hi": "कक्षा 1 गणित — ज्यामिति एवं मापन की शुरुआती समझ बैच 3"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-GE-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Recognising Circles",
+        "hi": "वृत्त पहचानना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A circle is round and has no straight sides or corners.",
+        "hi": "वृत्त गोल होता है और उसकी कोई सीधी भुजा या कोना नहीं होता।"
+      },
+      "examples": [
+        {
+          "en": "A coin and a wall clock face are often circular.",
+          "hi": "सिक्का और घड़ी का डायल अक्सर वृत्ताकार होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which shape is round: circle or square?",
+          "hi": "कौन-सी आकृति गोल है: वृत्त या वर्ग?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Circle",
+          "hi": "वृत्त"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Recognising Squares",
+        "hi": "वर्ग पहचानना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A square has four equal straight sides and four corners.",
+        "hi": "वर्ग की चार बराबर सीधी भुजाएँ और चार कोने होते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A square floor tile is an example.",
+          "hi": "फर्श की चौकोर टाइल इसका उदाहरण है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many sides does a square have?",
+          "hi": "वर्ग की कितनी भुजाएँ होती हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Recognising Triangles",
+        "hi": "त्रिभुज पहचानना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A triangle has three straight sides and three corners.",
+        "hi": "त्रिभुज की तीन सीधी भुजाएँ और तीन कोने होते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A simple roof drawing can look like a triangle.",
+          "hi": "छत का साधारण चित्र त्रिभुज जैसा दिख सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many corners does a triangle have?",
+          "hi": "त्रिभुज के कितने कोने होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Recognising Rectangles",
+        "hi": "आयत पहचानना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A rectangle has four sides and four corners. Opposite sides are equal.",
+        "hi": "आयत की चार भुजाएँ और चार कोने होते हैं। इसकी आमने-सामने की भुजाएँ बराबर होती हैं।"
+      },
+      "examples": [
+        {
+          "en": "A book cover or door is often rectangular.",
+          "hi": "किताब का कवर या दरवाज़ा अक्सर आयताकार होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Name one object shaped like a rectangle.",
+          "hi": "आयत के आकार की एक वस्तु का नाम बताइए।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Book cover or door",
+          "hi": "किताब का कवर या दरवाज़ा"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Counting Sides and Corners",
+        "hi": "भुजाएँ और कोने गिनना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A side is a straight edge of a flat shape. A corner is where two sides meet.",
+        "hi": "भुजा समतल आकृति का सीधा किनारा है। जहाँ दो भुजाएँ मिलती हैं, वहाँ कोना होता है।"
+      },
+      "examples": [
+        {
+          "en": "A triangle has 3 sides and 3 corners.",
+          "hi": "त्रिभुज की 3 भुजाएँ और 3 कोने होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many sides and corners does a square have?",
+          "hi": "वर्ग की कितनी भुजाएँ और कितने कोने होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 sides and 4 corners",
+          "hi": "4 भुजाएँ और 4 कोने"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Solid Shapes Around Us",
+        "hi": "हमारे आसपास ठोस आकृतियाँ"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Some objects are solid and can be held. A ball is sphere-shaped and a dice is cube-shaped.",
+        "hi": "कुछ वस्तुएँ ठोस होती हैं जिन्हें हाथ में पकड़ा जा सकता है। गेंद गोले जैसी और पासा घन जैसा होता है।"
+      },
+      "examples": [
+        {
+          "en": "A can is often cylinder-shaped.",
+          "hi": "डिब्बा अक्सर बेलन के आकार का होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which solid shape is a ball like?",
+          "hi": "गेंद किस ठोस आकृति जैसी होती है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Sphere",
+          "hi": "गोला"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Position Words",
+        "hi": "स्थान बताने वाले शब्द"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Position words tell where an object is: above, below, inside, outside, near or far.",
+        "hi": "स्थान बताने वाले शब्द बताते हैं कि वस्तु कहाँ है: ऊपर, नीचे, अंदर, बाहर, पास या दूर।"
+      },
+      "examples": [
+        {
+          "en": "A bird may be above a tree; a toy may be inside a box.",
+          "hi": "पक्षी पेड़ के ऊपर हो सकता है; खिलौना डिब्बे के अंदर हो सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If a pencil is inside a box, where is the pencil?",
+          "hi": "यदि पेंसिल डिब्बे के अंदर है, तो पेंसिल कहाँ है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Inside the box",
+          "hi": "डिब्बे के अंदर"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Comparing Lengths",
+        "hi": "लंबाइयों की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "We compare length using words such as longer and shorter. Place objects side by side to compare fairly.",
+        "hi": "लंबाई की तुलना लंबा और छोटा जैसे शब्दों से करते हैं। सही तुलना के लिए वस्तुओं को साथ-साथ रखें।"
+      },
+      "examples": [
+        {
+          "en": "A metre scale can help measure longer objects.",
+          "hi": "मीटर स्केल लंबी वस्तुओं को मापने में मदद कर सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A 10 cm pencil and a 6 cm pencil: which is longer?",
+          "hi": "10 सेमी और 6 सेमी की पेंसिल में कौन-सी लंबी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "10 cm pencil",
+          "hi": "10 सेमी की पेंसिल"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Comparing Weight",
+        "hi": "वज़न की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "Objects can be heavier or lighter. A balance can help compare their weight.",
+        "hi": "वस्तुएँ भारी या हल्की हो सकती हैं। तराजू से उनके वज़न की तुलना कर सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A stone is usually heavier than a dry leaf.",
+          "hi": "पत्थर आमतौर पर सूखे पत्ते से भारी होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which is usually heavier: a stone or a dry leaf?",
+          "hi": "आमतौर पर कौन भारी होता है: पत्थर या सूखा पत्ता?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Stone",
+          "hi": "पत्थर"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-GE-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Repeating Shape Patterns",
+        "hi": "दोहराते आकार के पैटर्न"
+      },
+      "objectives": {
+        "en": [
+          "Identify a familiar shape, position or measurable property.",
+          "Answer a simple observation-based question."
+        ],
+        "hi": [
+          "परिचित आकृति, स्थान या मापने योग्य गुण पहचानना।",
+          "अवलोकन पर आधारित सरल प्रश्न का उत्तर देना।"
+        ]
+      },
+      "content": {
+        "en": "A pattern follows a rule. In a repeating pattern, shapes repeat in the same order.",
+        "hi": "पैटर्न एक नियम का पालन करता है। दोहराते पैटर्न में आकृतियाँ एक ही क्रम में फिर आती हैं।"
+      },
+      "examples": [
+        {
+          "en": "Circle, square, circle, square is a repeating pattern.",
+          "hi": "वृत्त, वर्ग, वृत्त, वर्ग एक दोहराता पैटर्न है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: circle, triangle, circle, triangle, __.",
+          "hi": "पूरा करें: वृत्त, त्रिभुज, वृत्त, त्रिभुज, __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Circle",
+          "hi": "वृत्त"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-SR-B015",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-04",
+  "title": {
+    "en": "Grade 1 Mathematics — Measurement, Shapes & Spatial Reasoning Challenge Batch 15",
+    "hi": "कक्षा 1 गणित — मापन, आकृतियाँ एवं स्थानिक तर्क चुनौती बैच 15"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-SR-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "The Best Tool for the Job",
+        "hi": "काम के लिए सही मापक"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "A measuring tool should match the thing being measured. A ruler is useful for a small straight object, while a measuring tape can measure a longer or curved path.",
+        "hi": "मापने का औज़ार उस वस्तु के अनुसार चुनना चाहिए जिसे मापना है। छोटी सीधी वस्तु के लिए स्केल उपयोगी है, जबकि लंबी या मुड़ी हुई दूरी के लिए मापने वाली फीता उपयोगी हो सकती है।"
+      },
+      "examples": [
+        {
+          "en": "To measure the length of a pencil, choose a ruler rather than a bucket.",
+          "hi": "पेंसिल की लंबाई मापने के लिए बाल्टी के बजाय स्केल चुनें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which tool is best to measure the length of your notebook: a ruler or a spoon?",
+          "hi": "अपनी कॉपी की लंबाई मापने के लिए कौन-सा औज़ार बेहतर है: स्केल या चम्मच?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A ruler.",
+          "hi": "स्केल।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Measure a Winding Trail",
+        "hi": "टेढ़े-मेढ़े रास्ते को मापें"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "A winding line can be measured by placing equal-sized units one after another along the line, without gaps or overlaps.",
+        "hi": "टेढ़ी-मेढ़ी रेखा को समान आकार की इकाइयाँ उसके साथ एक के बाद एक रखकर मापा जा सकता है। इकाइयों के बीच खाली जगह या एक-दूसरे पर चढ़ाव नहीं होना चाहिए।"
+      },
+      "examples": [
+        {
+          "en": "If a paper strip is placed carefully along a curved trail, it can help compare the trail's length.",
+          "hi": "यदि कागज़ की पट्टी को घुमावदार रास्ते के साथ सावधानी से रखा जाए, तो उसकी लंबाई की तुलना करने में मदद मिलती है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Why must measuring units touch each other when measuring a path?",
+          "hi": "रास्ता मापते समय मापने वाली इकाइयों का एक-दूसरे से सटा होना क्यों ज़रूरी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "To avoid gaps that make the measurement incorrect.",
+          "hi": "माप में गलती करने वाली खाली जगहों से बचने के लिए।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Find the Missing Length",
+        "hi": "लापता लंबाई पता करें"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "When a whole length is made from two parts, the missing part can be found by taking away the known part from the whole.",
+        "hi": "जब कुल लंबाई दो भागों से मिलकर बनी हो, तो ज्ञात भाग को कुल लंबाई से घटाकर दूसरा भाग पता किया जा सकता है।"
+      },
+      "examples": [
+        {
+          "en": "A ribbon is 9 blocks long. One part is 4 blocks. The other part is 5 blocks.",
+          "hi": "एक रिबन 9 ब्लॉक लंबा है। उसका एक भाग 4 ब्लॉक है। दूसरा भाग 5 ब्लॉक है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A paper strip is 7 cubes long. The first part is 3 cubes. How long is the remaining part?",
+          "hi": "कागज़ की पट्टी 7 घनों जितनी लंबी है। पहला भाग 3 घनों का है। बचा हुआ भाग कितना लंबा है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 cubes.",
+          "hi": "4 घन।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Which Shape Fits the Space?",
+        "hi": "कौन-सी आकृति जगह में फिट होगी?"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "Look at the outline and available space before choosing a shape. A shape fits when it can be placed inside without crossing the boundary.",
+        "hi": "आकृति चुनने से पहले उसकी बाहरी रेखा और उपलब्ध जगह देखें। कोई आकृति तभी फिट होती है जब उसे सीमा पार किए बिना अंदर रखा जा सके।"
+      },
+      "examples": [
+        {
+          "en": "A small square can fit inside a larger square outline, but a larger square cannot fit inside a smaller one.",
+          "hi": "एक छोटा वर्ग बड़े वर्ग की सीमा के अंदर आ सकता है, लेकिन बड़ा वर्ग छोटे वर्ग में नहीं आ सकता।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A small triangular space is shown. Which is more likely to fit: a tiny triangle or a large circle?",
+          "hi": "एक छोटी त्रिकोणाकार जगह दिखाई गई है। उसमें किसके फिट होने की संभावना अधिक है: छोटा त्रिभुज या बड़ा वृत्त?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A tiny triangle.",
+          "hi": "छोटा त्रिभुज।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Count the Flat Faces",
+        "hi": "समतल सतहें गिनें"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "A solid shape has flat faces or curved surfaces. A cube has six flat square faces. Turn the cube to inspect each face carefully.",
+        "hi": "ठोस आकृति में समतल सतहें या घुमावदार सतहें होती हैं। घन में छह समतल वर्गाकार फलक होते हैं। प्रत्येक फलक देखने के लिए घन को ध्यान से घुमाएँ।"
+      },
+      "examples": [
+        {
+          "en": "A dice is shaped like a cube and has six flat faces.",
+          "hi": "पासा घन के आकार का होता है और उसके छह समतल फलक होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How many flat faces does a cube have?",
+          "hi": "घन के कितने समतल फलक होते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Six.",
+          "hi": "छह।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Build a Shape from Two Pieces",
+        "hi": "दो टुकड़ों से आकृति बनाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "Two smaller shapes can be joined along their edges to make a new larger shape. Imagine turning or sliding the pieces until their edges match.",
+        "hi": "दो छोटी आकृतियों को उनके किनारों से जोड़कर एक नई बड़ी आकृति बनाई जा सकती है। कल्पना करें कि किनारे मिलाने के लिए टुकड़ों को घुमाया या खिसकाया जा रहा है।"
+      },
+      "examples": [
+        {
+          "en": "Two equal square tiles placed side by side make a longer rectangle.",
+          "hi": "दो समान वर्गाकार टाइलों को साथ-साथ रखने पर लंबा आयत बनता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What shape can two equal squares make when placed side by side in one row?",
+          "hi": "दो समान वर्गों को एक पंक्ति में साथ रखने पर कौन-सी आकृति बन सकती है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A rectangle.",
+          "hi": "एक आयत।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Follow the Picture Route",
+        "hi": "चित्र वाला रास्ता पूरा करें"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "A route can be described using a starting point and a sequence of moves. Follow each move in order and check where you finish.",
+        "hi": "किसी रास्ते को शुरुआती स्थान और चालों के क्रम से बताया जा सकता है। हर चाल को क्रम से पूरा करें और देखें कि आप कहाँ पहुँचते हैं।"
+      },
+      "examples": [
+        {
+          "en": "From a start point, move one square forward and then one square to the right.",
+          "hi": "शुरुआती बिंदु से एक खाने आगे जाएँ और फिर एक खाना दाईं ओर जाएँ।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You face forward. First move one step forward, then turn left and move one step. Which side of your starting line are you now on?",
+          "hi": "आप सामने की ओर देख रहे हैं। पहले एक कदम आगे जाएँ, फिर बाईं ओर मुड़कर एक कदम चलें। अब आप शुरुआती सीध की किस ओर हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "On the left side.",
+          "hi": "बाईं ओर।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Choose the Shape by Its Clues",
+        "hi": "संकेतों से आकृति पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "Use more than one clue to identify a shape. Check the number of sides and whether the sides are straight or curved.",
+        "hi": "किसी आकृति को पहचानने के लिए एक से अधिक संकेतों का उपयोग करें। भुजाओं की संख्या और यह देखें कि वे सीधी हैं या घुमावदार।"
+      },
+      "examples": [
+        {
+          "en": "A shape with three straight sides is a triangle.",
+          "hi": "तीन सीधी भुजाओं वाली आकृति त्रिभुज होती है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "I have four straight sides and four corners. I am not a square. Name one shape I could be.",
+          "hi": "मेरी चार सीधी भुजाएँ और चार कोने हैं। मैं वर्ग नहीं हूँ। बताइए, मैं कौन-सी आकृति हो सकता हूँ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A rectangle.",
+          "hi": "एक आयत।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Compare Capacity by Pouring",
+        "hi": "पानी डालकर क्षमता की तुलना करें"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "To compare how much two containers hold, pour the same amount carefully from one into the other or use the same small cup to fill each container.",
+        "hi": "दो बर्तनों में कितना पानी आता है, इसकी तुलना करने के लिए एक से दूसरे में सावधानी से समान मात्रा डालें या एक ही छोटे कप से दोनों बर्तन भरें।"
+      },
+      "examples": [
+        {
+          "en": "If one container needs more same-sized cups to fill it, it holds more.",
+          "hi": "यदि किसी बर्तन को भरने के लिए समान आकार के अधिक कप चाहिए, तो उसमें अधिक मात्रा आती है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Container A takes 3 small cups to fill. Container B takes 5. Which holds more?",
+          "hi": "बर्तन A को भरने में 3 छोटे कप लगते हैं। बर्तन B को भरने में 5 लगते हैं। किसमें अधिक पानी आता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Container B.",
+          "hi": "बर्तन B।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-SR-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Solve a Shape-and-Measure Riddle",
+        "hi": "आकृति और मापन की पहेली सुलझाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement and shape ideas to solve simple practical puzzles.",
+          "Use clues, comparisons and spatial thinking to explain a choice."
+        ],
+        "hi": [
+          "सरल व्यावहारिक पहेलियाँ हल करने में मापन और आकृतियों के विचार लागू करना।",
+          "संकेतों, तुलना और स्थानिक सोच से अपने चुनाव का कारण बताना।"
+        ]
+      },
+      "content": {
+        "en": "A good solution uses every clue. First identify the shape, then use the measurement clue to check your answer.",
+        "hi": "सही हल में हर संकेत का उपयोग होता है। पहले आकृति पहचानें, फिर उत्तर जाँचने के लिए मापन वाले संकेत का उपयोग करें।"
+      },
+      "examples": [
+        {
+          "en": "A shape has four equal straight sides and four corners. It is a square.",
+          "hi": "एक आकृति की चारों सीधी भुजाएँ बराबर हैं और चार कोने हैं। वह वर्ग है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "I have three straight sides. I am shorter than a 5-cube strip and longer than a 2-cube strip. Which shape am I?",
+          "hi": "मेरी तीन सीधी भुजाएँ हैं। मैं 5 घन वाली पट्टी से छोटी और 2 घन वाली पट्टी से लंबी हूँ। मैं कौन-सी आकृति हूँ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A triangle.",
+          "hi": "एक त्रिभुज।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics reasoning challenge",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

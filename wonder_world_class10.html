@@ -21,7 +21,7 @@ main{max-width:1000px;margin:16px auto;padding:0 12px}
 </style>
 </head>
 <body>
-<header><h1>WONDER WORLD • UP Board Class 10 Science (6,500 Qs)</h1>
+<header><h1>WONDER WORLD • UP Board Class 10 Science — Chapter 1: 40 Concept Questions</h1>
 <div class="nav">
 <button class="primary" id="chaptersBtn">📚 Chapters (13)</button>
 <button id="quizBtn">🎯 Quiz Studio</button>
@@ -61,7 +61,7 @@ async function loadChapter(n){
  if(!ch||!Array.isArray(ch.questions))throw new Error("Chapter "+n+" not found in master JSON");
  cache[n]=ch.questions;return cache[n];
 }
-function titleBlock(ch,total){return '<div class="card"><div class="meta">'+esc(ch[3])+' • Loaded '+total+' / 500 records</div><h2>अध्याय '+ch[0]+': '+esc(ch[1])+'</h2><div class="meta">'+esc(ch[2])+'</div><label>Chapter: <select id="chapterSelect">'+chapters.map(x=>'<option value="'+x[0]+'" '+(x[0]===selected?'selected':'')+'>Chapter '+x[0]+' — '+esc(x[2])+'</option>').join("")+'</select></label><div class="tabs"><button data-tab="MCQ" class="'+(tab==="MCQ"?"active":"")+'">MCQ</button><button data-tab="NCERT" class="'+(tab==="NCERT"?"active":"")+'">NCERT Q&A</button><button data-tab="BOARD" class="'+(tab==="BOARD"?"active":"")+'">Board Questions</button></div></div>';}
+function titleBlock(ch,total){return '<div class="card"><div class="meta">'+esc(ch[3])+' • '+total+' curated questions available</div><h2>अध्याय '+ch[0]+': '+esc(ch[1])+'</h2><div class="meta">'+esc(ch[2])+'</div><label>Chapter: <select id="chapterSelect">'+chapters.map(x=>'<option value="'+x[0]+'" '+(x[0]===selected?'selected':'')+'>Chapter '+x[0]+' — '+esc(x[2])+'</option>').join("")+'</select></label><div class="tabs"><button data-tab="MCQ" class="'+(tab==="MCQ"?"active":"")+'">MCQ</button><button data-tab="NCERT" class="'+(tab==="NCERT"?"active":"")+'">NCERT Q&A</button><button data-tab="BOARD" class="'+(tab==="BOARD"?"active":"")+'">Board Questions</button></div></div>';}
 async function render(){
  mode="chapters";app.innerHTML='<div class="card">⏳ अध्याय का डेटा लोड हो रहा है…</div>';
  try{

@@ -67,3 +67,10 @@ The current app is not modified in this foundation commit. Integrate each module
 - `lesson-banks/M01-G01-MATH-MT-B004.json` adds 10 bilingual Grade 1 lessons on non-standard units, centimetres, metres, capacity, litres, days, months, o'clock time, Indian coins and simple money addition.
 - The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
 - The four Grade 1 Mathematics batches now contain 40 lessons and 40 practice items. All remain teacher-created drafts requiring teacher review.
+
+
+## Fifth detailed lesson batch
+
+- `lesson-banks/M01-G01-MATH-DH-B005.json` adds 10 bilingual Grade 1 lessons on sorting by colour, shape and size, counting groups, comparing quantities, picture graphs, tally marks and simple repeating patterns.
+- The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
+- The five Grade 1 Mathematics batches now contain 50 lessons and 50 practice items. All remain teacher-created drafts requiring teacher review.

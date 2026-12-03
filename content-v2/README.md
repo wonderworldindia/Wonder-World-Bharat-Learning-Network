@@ -88,3 +88,10 @@ The current app is not modified in this foundation commit. Integrate each module
 - `lesson-banks/M01-G01-MATH-OP2-B007.json` adds 10 bilingual Grade 1 lessons on addition facts, subtraction facts, turnaround addition, fact families, missing numbers, two-step stories, checking answers and choosing operations.
 - The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
 - The seven Grade 1 Mathematics batches now contain 70 lessons and 70 practice items. All remain teacher-created drafts requiring teacher review.
+
+
+## Eighth detailed lesson batch
+
+- `lesson-banks/M01-G01-MATH-GE2-B008.json` adds 10 bilingual Grade 1 lessons on open/closed shapes, straight/curved lines, boundaries, building shapes, symmetry, turns, quarter-turns, grids and describing solid objects.
+- The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
+- The eight Grade 1 Mathematics batches now contain 80 lessons and 80 practice items. All remain teacher-created drafts requiring teacher review.

@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-OY-B012",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Olympiad Foundation & Higher-Order Thinking Batch 12",
+    "hi": "कक्षा 1 गणित — ओलंपियाड आधार एवं उच्च स्तरीय चिंतन बैच 12"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-OY-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "The Number in the Middle",
+        "hi": "बीच वाली संख्या"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Arrange three numbers from smallest to largest. The middle number is greater than the first and smaller than the last.",
+        "hi": "तीन संख्याओं को छोटी से बड़ी के क्रम में रखें। बीच वाली संख्या पहली से बड़ी और आखिरी से छोटी होती है।"
+      },
+      "examples": [
+        {
+          "en": "In 3, 6, 8, the middle number is 6.",
+          "hi": "3, 6, 8 में बीच वाली संख्या 6 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which number is in the middle when 2, 5 and 9 are arranged from smallest to largest?",
+          "hi": "2, 5 और 9 को छोटे से बड़े क्रम में रखने पर बीच में कौन-सी संख्या होगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5.",
+          "hi": "5।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Count the Hidden Total",
+        "hi": "छिपी हुई कुल संख्या गिनें"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A group may be split into parts. Add the visible parts to find the whole group, even when the objects are shown in separate places.",
+        "hi": "एक समूह को अलग-अलग भागों में बाँटा जा सकता है। वस्तुएँ अलग स्थानों पर हों, तब भी दिखाई देने वाले भाग जोड़कर कुल पता करें।"
+      },
+      "examples": [
+        {
+          "en": "A tray has 4 red beads and 3 yellow beads. There are 7 beads altogether.",
+          "hi": "एक थाली में 4 लाल और 3 पीले मोती हैं। कुल 7 मोती हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A box has 6 green blocks and 2 blue blocks. How many blocks are there altogether?",
+          "hi": "एक डिब्बे में 6 हरे और 2 नीले ब्लॉक हैं। कुल कितने ब्लॉक हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8 blocks.",
+          "hi": "8 ब्लॉक।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Which Rule Changes Each Step?",
+        "hi": "हर चरण में कौन-सा नियम बदलता है?"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Look at the difference between neighbouring numbers. A pattern may increase or decrease by the same amount each time.",
+        "hi": "पास-पास की संख्याओं के बीच का अंतर देखें। किसी पैटर्न में हर बार समान संख्या जुड़ सकती है या घट सकती है।"
+      },
+      "examples": [
+        {
+          "en": "10, 8, 6, 4 goes down by 2 each time.",
+          "hi": "10, 8, 6, 4 में हर बार 2 घटता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What comes next: 12, 10, 8, 6, __?",
+          "hi": "अगली संख्या क्या होगी: 12, 10, 8, 6, __?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4.",
+          "hi": "4।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Pair That Makes the Same Total",
+        "hi": "समान कुल बनाने वाला जोड़ा खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Different pairs can have the same total. Add each pair and look for the pair whose sum matches the target number.",
+        "hi": "अलग-अलग जोड़ों का कुल समान हो सकता है। प्रत्येक जोड़े को जोड़ें और लक्ष्य संख्या के बराबर कुल वाला जोड़ा खोजें।"
+      },
+      "examples": [
+        {
+          "en": "2 + 6 and 3 + 5 both make 8.",
+          "hi": "2 + 6 और 3 + 5 दोनों का कुल 8 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which pair makes 9: 4 and 5, or 2 and 5?",
+          "hi": "कौन-सा जोड़ा 9 बनाता है: 4 और 5 या 2 और 5?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 and 5.",
+          "hi": "4 और 5।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Spot the Shape Pattern",
+        "hi": "आकृतियों का पैटर्न पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A shape pattern repeats in a regular order. Find the repeating group and decide which shape should come next.",
+        "hi": "आकृतियों का पैटर्न नियमित क्रम में दोहराता है। दोहराए जाने वाले समूह को पहचानें और अगली आकृति चुनें।"
+      },
+      "examples": [
+        {
+          "en": "Circle, square, circle, square, circle is followed by a square.",
+          "hi": "वृत्त, वर्ग, वृत्त, वर्ग, वृत्त के बाद वर्ग आएगा।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What comes next: triangle, circle, triangle, circle, __?",
+          "hi": "अगला क्या आएगा: त्रिभुज, वृत्त, त्रिभुज, वृत्त, __?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Triangle.",
+          "hi": "त्रिभुज।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Compare Lengths Without Numbers",
+        "hi": "बिना संख्या के लंबाई की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Line up two objects at the same starting point. The one that reaches farther is longer. Do not compare them from different starting points.",
+        "hi": "दो वस्तुओं को एक ही शुरुआती बिंदु पर रखें। जो वस्तु अधिक दूर तक पहुँचती है, वह लंबी है। अलग-अलग शुरुआती बिंदुओं से तुलना न करें।"
+      },
+      "examples": [
+        {
+          "en": "If two ribbons start together and one ends farther to the right, that ribbon is longer.",
+          "hi": "यदि दो रिबन एक साथ शुरू हों और एक दाईं ओर अधिक दूर तक पहुँचे, तो वही लंबा है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Two pencils begin at the same point. Pencil A ends before Pencil B. Which pencil is longer?",
+          "hi": "दो पेंसिल एक ही स्थान से शुरू होती हैं। पेंसिल A का सिरा पेंसिल B से पहले है। कौन-सी पेंसिल लंबी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Pencil B.",
+          "hi": "पेंसिल B।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Use Clues to Order Three Objects",
+        "hi": "संकेतों से तीन वस्तुओं का क्रम लगाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Read each comparison clue carefully. If one object is longer than another, place it later in a shortest-to-longest order.",
+        "hi": "हर तुलना वाले संकेत को ध्यान से पढ़ें। यदि एक वस्तु दूसरी से लंबी है, तो छोटी से लंबी के क्रम में उसे बाद में रखें।"
+      },
+      "examples": [
+        {
+          "en": "If a straw is shorter than a ruler and the ruler is shorter than a stick, the straw is shortest.",
+          "hi": "यदि स्ट्रॉ स्केल से छोटी और स्केल डंडी से छोटी है, तो स्ट्रॉ सबसे छोटी है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A is shorter than B. B is shorter than C. Which object is longest?",
+          "hi": "A, B से छोटी है। B, C से छोटी है। सबसे लंबी वस्तु कौन-सी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "C.",
+          "hi": "C।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Choose the True Number Sentence",
+        "hi": "सही गणितीय वाक्य चुनें"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A number sentence is true when both sides have the same value or the calculation is correct. Work out the numbers before deciding.",
+        "hi": "गणितीय वाक्य सही होता है जब दोनों पक्षों का मान समान हो या गणना सही हो। निर्णय से पहले संख्याओं की गणना करें।"
+      },
+      "examples": [
+        {
+          "en": "3 + 2 = 5 is true because both sides equal 5.",
+          "hi": "3 + 2 = 5 सही है क्योंकि दोनों तरफ 5 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Is 4 + 1 = 6 true or false?",
+          "hi": "क्या 4 + 1 = 6 सही है या गलत?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "False. 4 + 1 = 5.",
+          "hi": "गलत। 4 + 1 = 5।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Missing Shape Clue",
+        "hi": "गायब आकृति का संकेत खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Use the properties of shapes. Count sides or corners and compare them with the clue to identify the shape.",
+        "hi": "आकृतियों की विशेषताओं का उपयोग करें। भुजाएँ या कोने गिनें और संकेत से तुलना करके आकृति पहचानें।"
+      },
+      "examples": [
+        {
+          "en": "A shape with 3 straight sides is a triangle.",
+          "hi": "3 सीधी भुजाओं वाली आकृति त्रिभुज है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which shape has 4 straight sides and 4 corners: a triangle or a rectangle?",
+          "hi": "किस आकृति की 4 सीधी भुजाएँ और 4 कोने होते हैं: त्रिभुज या आयत?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Rectangle.",
+          "hi": "आयत।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OY-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Solve a Two-Clue Number Challenge",
+        "hi": "दो संकेतों वाली संख्या चुनौती हल करें"
+      },
+      "objectives": {
+        "en": [
+          "Use clues, comparisons and patterns to reason about simple mathematical situations.",
+          "Explain how a solution follows from the given information."
+        ],
+        "hi": [
+          "सरल गणितीय स्थितियों में संकेतों, तुलना और पैटर्न से तर्क करना।",
+          "दिए गए तथ्यों से उत्तर कैसे निकला, यह समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Use both clues together. First list numbers that fit one clue, then check which of them also fits the second clue.",
+        "hi": "दोनों संकेतों का साथ में उपयोग करें। पहले एक संकेत से मेल खाने वाली संख्याएँ सोचें, फिर जाँचें कि उनमें से कौन दूसरे संकेत से भी मेल खाती है।"
+      },
+      "examples": [
+        {
+          "en": "I am more than 4 and less than 8. I am odd. The possible number is 5 or 7, so another clue may be needed to choose one.",
+          "hi": "मैं 4 से बड़ी और 8 से छोटी हूँ। मैं विषम हूँ। संभावित संख्या 5 या 7 है, इसलिए एक संख्या चुनने के लिए और संकेत चाहिए।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "I am more than 2, less than 5, and even. What number am I?",
+          "hi": "मैं 2 से बड़ी, 5 से छोटी और सम हूँ। मैं कौन-सी संख्या हूँ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4.",
+          "hi": "4।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

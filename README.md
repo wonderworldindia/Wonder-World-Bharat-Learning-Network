@@ -1,19 +1,21 @@
-# WONDER WORLD – BHARAT LEARNING NETWORK — V4.2.0
+# WONDER WORLD – BHARAT LEARNING NETWORK — V4.3.0
 Guided by Vishwendra Sir • Vishwa Tech Group
 
 ## Main application files
-- `index.html` — Main bilingual learning platform with colourful V4.2.0 home dashboard
+- `index.html` — Main bilingual learning platform with colourful V4.3.0 home dashboard
 - `manifest.json` — Installable PWA metadata
-- `sw.js` — Same-origin offline app-shell cache (V4.2.0 cache namespace)
+- `sw.js` — Same-origin offline app-shell cache
 - `icon.svg` — Scalable brand icon
 - `JNVST-Class9-Microorganisms-500-MCQs/` — Separate installable Class 9 practice app and question bank
 - `Dhanushree-Wonder-World/` — Separate Wonder World learning app
+- `Class10-Science/` — Bilingual Class 10 Science practice studio (13 chapters, 260 questions) powered by `WonderWorld_Class10_Science_v8_All13Chapters.json`
 - Historical V1/V2/V3 HTML snapshots — preserved in the repository
 
-## V4.2.0 home page
+## V4.3.0 home page
 - Colourful responsive hero panel with brand attribution and learner progress
 - One-click cards for School, Government Exams, Entrance, Higher Education, Skills and CBT
 - Featured JNVST Class 9 app highlight with direct open/install link
+- Featured Class 10 Science Studio card with chapter-wise practice, bilingual explanations and question-bank access
 - Quick access to revision, planner, AI Course Studio and board tracker
 - Smart course finder and existing lesson player retained
 - Mobile and tablet responsive layouts with visible keyboard focus states
@@ -27,3 +29,9 @@ Guided by Vishwendra Sir • Vishwa Tech Group
 
 ## Privacy and offline scope
 Learner profiles, course completions, bookmarks, quiz/CBT history, revision marks and planner tasks are stored in this browser's local storage. Export learner data from Student Dashboard before clearing browser data or changing devices. Offline mode depends on a successful first online visit and service-worker installation. Browser speech output depends on OS/browser voices. No cloud sync is implied.
+
+
+## Class 10 Science Studio
+- Open `Class10-Science/` from the homepage featured card.
+- The studio loads the root question-bank JSON file and supports chapter and difficulty filters, Learn/Test modes, bilingual question and explanation display, and session scoring.
+- Current uploaded bank contains **260 questions across 13 chapters** (not 6,500).

@@ -528,8 +528,8 @@
       "practice": [
         {
           "id": "P1",
-          "en": "I have three straight sides. I am shorter than a 5-cube strip and longer than a 2-cube strip. Which shape am I?",
-          "hi": "मेरी तीन सीधी भुजाएँ हैं। मैं 5 घन वाली पट्टी से छोटी और 2 घन वाली पट्टी से लंबी हूँ। मैं कौन-सी आकृति हूँ?",
+          "en": "I have 3 straight sides and 3 corners. Which shape am I?",
+          "hi": "मेरी 3 सीधी भुजाएँ और 3 कोने हैं। मैं कौन-सी आकृति हूँ?",
           "type": "short-answer"
         }
       ],

@@ -51,3 +51,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 13: `content-v2/lesson-banks/M01-G01-MATH-NO-B013.json` — 10 bilingual lessons on flexible addition, splitting numbers, counting-up subtraction, inverse checks, three-addend sums, missing subtrahends and two-step stories.
 - Grade 1 Mathematics lesson inventory in this sequence: **130 lessons across 13 batches**. Lessons are teacher-created drafts pending teacher review and official syllabus alignment checks.
+
+- Batch 14: `content-v2/lesson-banks/M01-G01-MATH-FR-B014.json` — 10 bilingual introductory lessons on whole and parts, equal/unequal parts, halves, folding, fair sharing and picture-based fraction recognition.
+- Grade 1 Mathematics lesson inventory in this sequence: **140 lessons across 14 batches**. Batch 14 is introductory readiness content; confirm its grade placement against the selected board syllabus before formal adoption. All lessons remain teacher-review pending.

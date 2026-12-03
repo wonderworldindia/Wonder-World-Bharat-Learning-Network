@@ -26,7 +26,8 @@
         "ncert",
         "icse",
         "state-boards"
-      ]
+      ],
+      "contentMaturity": "curriculum-framework"
     },
     {
       "id": "M02",
@@ -48,7 +49,8 @@
         "civics",
         "sports",
         "environment"
-      ]
+      ],
+      "contentMaturity": "starter-content-needs-editorial-review"
     },
     {
       "id": "M03",
@@ -70,7 +72,8 @@
         "teaching-eligibility",
         "cuet",
         "general-aptitude"
-      ]
+      ],
+      "contentMaturity": "catalog-and-framework"
     },
     {
       "id": "M04",
@@ -88,7 +91,8 @@
         "army-public-school",
         "school-entrance-foundation",
         "olympiad-foundation"
-      ]
+      ],
+      "contentMaturity": "framework-published"
     },
     {
       "id": "M05",
@@ -107,7 +111,8 @@
         "open-distance-learning",
         "vocational-pathways",
         "research"
-      ]
+      ],
+      "contentMaturity": "pathway-framework"
     },
     {
       "id": "M06",
@@ -127,7 +132,8 @@
         "digital-creation",
         "career-readiness",
         "entrepreneurship"
-      ]
+      ],
+      "contentMaturity": "framework-published"
     },
     {
       "id": "M07",
@@ -149,7 +155,8 @@
         "scoring",
         "analytics",
         "deduplication"
-      ]
+      ],
+      "contentMaturity": "assessment-schema-and-starter-bank-needs-review"
     },
     {
       "id": "M08",
@@ -170,7 +177,8 @@
         "classroom-management",
         "parent-communication",
         "teacher-development"
-      ]
+      ],
+      "contentMaturity": "teacher-resource-framework"
     }
   ],
   "contentRules": {

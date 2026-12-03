@@ -28,12 +28,12 @@
       "q_hi": "कार्बन के स्वयं से जुड़कर लंबी शृंखला बनाने के गुण को कहते हैं—",
       "q_en": "The ability of carbon to form chains with itself is called:",
       "options": [
-        "समावयवता",
         "श्रृंखलन",
+        "समावयवता",
         "बहुलकीकरण",
         "उदासीनीकरण"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "कार्बन का catenation गुण लंबी शृंखलाएँ और वलय बनाता है।",
       "explanation_en": "Catenation allows carbon to form long chains and rings."
     },
@@ -44,12 +44,12 @@
       "q_hi": "संतृप्त हाइड्रोकार्बन में कौन-से बंध होते हैं?",
       "q_en": "Saturated hydrocarbons contain:",
       "options": [
-        "केवल एकल बंध",
         "केवल द्विबंध",
         "केवल त्रिबंध",
-        "आयनिक बंध"
+        "आयनिक बंध",
+        "केवल एकल बंध"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "एल्केन में कार्बन-कार्बन एकल बंध होते हैं।",
       "explanation_en": "Alkanes contain carbon–carbon single bonds."
     },
@@ -77,11 +77,11 @@
       "q_en": "What bond is present between carbon atoms in ethene?",
       "options": [
         "एकल",
-        "द्विबंध",
         "त्रिबंध",
+        "द्विबंध",
         "आयनिक"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "एथीन असंतृप्त हाइड्रोकार्बन है और इसमें C=C होता है।",
       "explanation_en": "Ethene is unsaturated and contains a C=C bond."
     },
@@ -92,12 +92,12 @@
       "q_hi": "एथेनॉल का क्रियात्मक समूह है—",
       "q_en": "The functional group in ethanol is:",
       "options": [
-        "–COOH",
         "–OH",
+        "–COOH",
         "–CHO",
         "–Cl"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "एथेनॉल में हाइड्रॉक्सिल समूह –OH होता है।",
       "explanation_en": "Ethanol contains the hydroxyl group –OH."
     },
@@ -109,11 +109,11 @@
       "q_en": "What is the common name of ethanoic acid?",
       "options": [
         "फॉर्मिक अम्ल",
-        "एसिटिक अम्ल",
         "सिट्रिक अम्ल",
-        "लैक्टिक अम्ल"
+        "लैक्टिक अम्ल",
+        "एसिटिक अम्ल"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "सिरके में लगभग 5–8% एसिटिक अम्ल होता है।",
       "explanation_en": "Vinegar contains dilute acetic acid."
     },
@@ -140,12 +140,12 @@
       "q_hi": "समजातीय श्रेणी के क्रमागत सदस्यों में अंतर होता है—",
       "q_en": "Successive members of a homologous series differ by:",
       "options": [
-        "CH₂",
         "CH₃",
         "CO₂",
+        "CH₂",
         "H₂O"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "क्रमागत सदस्यों में –CH₂– इकाई और 14 u द्रव्यमान का अंतर होता है।",
       "explanation_en": "Successive members differ by a –CH₂– unit and 14 u."
     },

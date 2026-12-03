@@ -16,7 +16,8 @@
     "Grade 1 Mathematics lesson batch 6",
     "Grade 1 Mathematics lesson batch 7",
     "Grade 1 Mathematics lesson batch 8",
-    "Grade 1 Mathematics lesson batch 9"
+    "Grade 1 Mathematics lesson batch 9",
+    "Grade 1 Mathematics lesson batch 10"
   ],
   "results": {
     "jsonFilesChecked": 9,
@@ -63,10 +64,10 @@
       "M03, M04 and M06 are catalog/framework modules; their detailed question banks and lesson libraries remain to be built.",
       "M01 is a curriculum taxonomy/framework, not a complete board-wise lesson bank. Current official syllabus alignment still requires source verification."
     ],
-    "lessonRecordsAdded": 90,
+    "lessonRecordsAdded": 100,
     "lessonIdsDuplicate": 0,
     "lessonBilingualFieldsMissing": 0,
-    "lessonPracticeAnswersChecked": 90
+    "lessonPracticeAnswersChecked": 100
   },
   "moduleInventory": {
     "M01": {
@@ -85,7 +86,7 @@
         "uniqueLessonIds": true,
         "reviewStatus": "draft-needs-teacher-review"
       },
-      "totalGrade1MathematicsLessons": 90,
+      "totalGrade1MathematicsLessons": 100,
       "grade1MathematicsGeometryBatch3": {
         "lessons": 10,
         "practiceItems": 10,
@@ -123,6 +124,12 @@
         "reviewStatus": "draft-needs-teacher-review"
       },
       "grade1MathematicsMeasurementTimeMoneyMasteryBatch9": {
+        "lessons": 10,
+        "practiceItems": 10,
+        "uniqueLessonIds": true,
+        "reviewStatus": "draft-needs-teacher-review"
+      },
+      "grade1MathematicsMixedApplicationRealLifeProblemSolvingBatch10": {
         "lessons": 10,
         "practiceItems": 10,
         "uniqueLessonIds": true,

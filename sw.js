@@ -1,4 +1,4 @@
-const CACHE_NAME = "wonder-world-bharat-v4-1-shell";
+const CACHE_NAME = "wonder-world-bharat-v4-2-shell";
 const APP_SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(

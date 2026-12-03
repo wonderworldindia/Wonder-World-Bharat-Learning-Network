@@ -46,3 +46,10 @@ The current app is not modified in this foundation commit. Integrate each module
 - `lesson-banks/M01-G01-MATH-NS-B001.json` adds 10 bilingual Grade 1 Mathematics lessons for Number Sense & Numeration, each with an objective, explanation, example, practice task and answer.
 - The batch is linked from the Academic Foundation module and exposed in the Content V2 portal.
 - All lessons are original teacher-created drafts and require teacher review before formal classroom or assessment use.
+
+
+## Second detailed lesson batch
+
+- `lesson-banks/M01-G01-MATH-OP-B002.json` adds 10 bilingual Grade 1 Mathematics lessons for Operations & Calculation: counting on, object addition, addition sentences, adding zero/one, addition within 10, taking away, subtracting zero/one, and simple operation stories.
+- The batch is registered in the Academic Foundation module and appears in the Content V2 portal's lesson-batch list.
+- The two Grade 1 Mathematics batches now contain 20 lessons and 20 practice items. All are original teacher-created drafts with teacher review pending.

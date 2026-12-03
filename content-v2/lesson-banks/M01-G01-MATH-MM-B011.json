@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-MM-B011",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Mental Maths, Reasoning & Challenge Practice Batch 11",
+    "hi": "कक्षा 1 गणित — मानसिक गणित, तर्कशक्ति एवं चुनौती अभ्यास बैच 11"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-MM-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Make Ten Quickly",
+        "hi": "जल्दी से दस बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Some number pairs make 10. Knowing these pairs helps you add quickly. If you have 6, you need 4 more to make 10.",
+        "hi": "कुछ संख्याओं के जोड़े मिलकर 10 बनाते हैं। इन जोड़ों को जानने से जोड़ जल्दी होता है। यदि आपके पास 6 हैं, तो 10 बनाने के लिए 4 और चाहिए।"
+      },
+      "examples": [
+        {
+          "en": "6 + 4 = 10, so 6 and 4 are a number pair for ten.",
+          "hi": "6 + 4 = 10, इसलिए 6 और 4 दस बनाने वाला जोड़ा है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which number must be added to 3 to make 10?",
+          "hi": "10 बनाने के लिए 3 में कौन-सी संख्या जोड़ेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7.",
+          "hi": "7।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Double a Number",
+        "hi": "किसी संख्या का दोगुना"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Double means adding the same number to itself. You can use pairs of objects or repeated addition to find a double.",
+        "hi": "दोगुना करने का अर्थ है किसी संख्या को उसी में जोड़ना। दोगुना जानने के लिए वस्तुओं के दो समान समूह या बार-बार जोड़ का प्रयोग करें।"
+      },
+      "examples": [
+        {
+          "en": "Double 4 means 4 + 4 = 8.",
+          "hi": "4 का दोगुना है 4 + 4 = 8।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What is double 5?",
+          "hi": "5 का दोगुना कितना है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "10.",
+          "hi": "10।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Use a Near Double",
+        "hi": "पास के दोगुने से जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A near double is close to a double you already know. For example, 5 + 6 is one more than 5 + 5.",
+        "hi": "पास का दोगुना उस दोगुने के करीब होता है जिसे आप जानते हैं। जैसे 5 + 6, 5 + 5 से एक अधिक है।"
+      },
+      "examples": [
+        {
+          "en": "5 + 5 = 10, so 5 + 6 = 11.",
+          "hi": "5 + 5 = 10, इसलिए 5 + 6 = 11।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If 4 + 4 = 8, what is 4 + 5?",
+          "hi": "यदि 4 + 4 = 8 है, तो 4 + 5 कितना होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9.",
+          "hi": "9।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Missing Part",
+        "hi": "गायब संख्या खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "An addition sentence can have a missing number. Think about the total and count forward from the known part to find what is missing.",
+        "hi": "जोड़ के वाक्य में एक संख्या गायब हो सकती है। कुल संख्या सोचें और दी गई संख्या से आगे गिनकर गायब संख्या पता करें।"
+      },
+      "examples": [
+        {
+          "en": "7 + __ = 10. Count 8, 9, 10: the missing number is 3.",
+          "hi": "7 + __ = 10। 8, 9, 10 गिनें: गायब संख्या 3 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete 6 + __ = 9.",
+          "hi": "6 + __ = 9 पूरा करें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3.",
+          "hi": "3।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Continue a Counting Pattern",
+        "hi": "गिनती का पैटर्न आगे बढ़ाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A counting pattern follows a rule. Look at how the numbers change each time, then use the same rule to find the next number.",
+        "hi": "संख्या पैटर्न एक नियम का पालन करता है। देखें कि हर बार संख्या कैसे बदलती है, फिर उसी नियम से अगली संख्या निकालें।"
+      },
+      "examples": [
+        {
+          "en": "2, 4, 6, 8 increases by 2 each time. The next number is 10.",
+          "hi": "2, 4, 6, 8 में हर बार 2 बढ़ता है। अगली संख्या 10 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What number comes next: 1, 3, 5, 7, __?",
+          "hi": "अगली संख्या क्या होगी: 1, 3, 5, 7, __?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9.",
+          "hi": "9।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Pair Objects to Check Even Numbers",
+        "hi": "जोड़े बनाकर सम संख्या पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Make pairs of objects. If every object has a partner and none is left alone, the number is even. If one is left alone, the number is odd.",
+        "hi": "वस्तुओं के जोड़े बनाएँ। यदि हर वस्तु का साथी हो और कोई अकेली न बचे, तो संख्या सम है। यदि एक अकेली बचे, तो संख्या विषम है।"
+      },
+      "examples": [
+        {
+          "en": "Six buttons make three complete pairs, so 6 is even.",
+          "hi": "छह बटन के तीन पूरे जोड़े बनते हैं, इसलिए 6 सम संख्या है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If you pair 7 counters, will one counter be left without a partner?",
+          "hi": "यदि 7 गिनती की वस्तुओं के जोड़े बनाएँ, तो क्या एक वस्तु बिना साथी के बचेगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes, one will be left; 7 is odd.",
+          "hi": "हाँ, एक बचेगी; 7 विषम है।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Compare Two Number Sentences",
+        "hi": "दो गणितीय वाक्यों की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Find the answer to each number sentence, then compare the totals. The larger total is greater even if the sentences look different.",
+        "hi": "दोनों गणितीय वाक्यों का उत्तर निकालें, फिर कुल की तुलना करें। वाक्य अलग दिख सकते हैं, लेकिन बड़ा कुल अधिक होता है।"
+      },
+      "examples": [
+        {
+          "en": "3 + 4 = 7 and 5 + 1 = 6, so 3 + 4 is greater.",
+          "hi": "3 + 4 = 7 और 5 + 1 = 6, इसलिए 3 + 4 बड़ा है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which total is greater: 2 + 5 or 4 + 4?",
+          "hi": "किसका कुल अधिक है: 2 + 5 या 4 + 4?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4 + 4 is greater (8 is greater than 7).",
+          "hi": "4 + 4 अधिक है (8, 7 से बड़ा है)।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Shape That Does Not Fit",
+        "hi": "अलग आकृति पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Look for a shared property such as the number of sides or corners. The shape that does not share the property is the odd one out.",
+        "hi": "भुजाओं या कोनों की संख्या जैसी समान विशेषता देखें। जो आकृति यह विशेषता साझा नहीं करती, वह अलग है।"
+      },
+      "examples": [
+        {
+          "en": "A square, triangle and rectangle have straight sides; a circle has no straight sides.",
+          "hi": "वर्ग, त्रिभुज और आयत की सीधी भुजाएँ होती हैं; वृत्त की सीधी भुजाएँ नहीं होतीं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which is different by number of corners: triangle, square or circle?",
+          "hi": "कोनों की संख्या के आधार पर कौन अलग है: त्रिभुज, वर्ग या वृत्त?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Circle.",
+          "hi": "वृत्त।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Solve a Number Riddle",
+        "hi": "संख्या की पहेली हल करें"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Listen to each clue and use it to find the number. Check that your answer matches every clue, not just one.",
+        "hi": "हर संकेत ध्यान से पढ़ें और उनसे संख्या पता करें। जाँचें कि आपका उत्तर सभी संकेतों से मेल खाता है, केवल एक से नहीं।"
+      },
+      "examples": [
+        {
+          "en": "I am greater than 5 and less than 7. I am 6.",
+          "hi": "मैं 5 से बड़ी और 7 से छोटी हूँ। मैं 6 हूँ।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "I am one more than 8. What number am I?",
+          "hi": "मैं 8 से एक अधिक हूँ। मैं कौन-सी संख्या हूँ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9.",
+          "hi": "9।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MM-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Use Two Clues to Find the Number",
+        "hi": "दो संकेतों से संख्या खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Use number relationships and patterns to calculate mentally.",
+          "Explain a simple mathematical choice using clues or comparison."
+        ],
+        "hi": [
+          "संख्या संबंधों और पैटर्न से मानसिक गणना करना।",
+          "संकेतों या तुलना के आधार पर सरल गणितीय चुनाव समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A number riddle may give two clues. Use both clues together to identify one number. You can check by counting or comparing.",
+        "hi": "संख्या की पहेली में दो संकेत हो सकते हैं। एक संख्या पहचानने के लिए दोनों संकेतों का साथ में उपयोग करें। गिनकर या तुलना करके जाँचें।"
+      },
+      "examples": [
+        {
+          "en": "I am between 3 and 6, and I am even. The number is 4.",
+          "hi": "मैं 3 और 6 के बीच हूँ और सम हूँ। संख्या 4 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "I am greater than 6, less than 9, and odd. Which number am I?",
+          "hi": "मैं 6 से बड़ी, 9 से छोटी और विषम हूँ। मैं कौन-सी संख्या हूँ?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7.",
+          "hi": "7।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#20105a">
+<meta name="description" content="Bilingual content library for Wonder World Bharat Learning Network.">
+<title>Wonder World | Content V2 Library</title>
+<style>
+:root{--bg:#f5f3ff;--card:#fff;--ink:#211944;--muted:#6b6385;--line:#e5defc;--a:#5b21b6;--b:#1d4ed8;--gold:#facc15}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#f5f3ff,#eef4ff);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(110deg,#2e1065,#1e40af,#5b21b6);color:#fff;padding:24px 16px 28px}
+.wrap{max-width:1120px;margin:auto;padding:0 16px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.04em}.tag{color:#fef08a;font-weight:700;font-size:.88rem}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.12;margin:18px 0 8px}header p{margin:0;color:#e9e7ff;max-width:760px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.controls input,.controls select{min-width:180px;flex:1;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;color:var(--ink);font:inherit}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.stat,.card,.detail,.question{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 24px #26135c0b}.stat{padding:15px}.stat strong{display:block;font-size:1.5rem;color:var(--a)}.stat span{font-size:.86rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}.card{padding:18px;display:flex;flex-direction:column;gap:10px}.eyebrow{font-size:.76rem;color:var(--a);font-weight:900;letter-spacing:.07em}.card h2{font-size:1.12rem;margin:0}.card p{margin:0;color:var(--muted);font-size:.92rem;flex:1}.status{font-size:.78rem;color:#5b4d7c;background:#f2edff;border-radius:999px;padding:5px 9px;display:inline-block;width:max-content}.btn{border:0;border-radius:11px;background:var(--a);color:#fff;padding:10px 14px;font:700 .92rem inherit;cursor:pointer;text-decoration:none;display:inline-block}.btn.secondary{background:#eae5ff;color:#35117a}.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.detail{margin:20px 0;padding:18px}.detail h2{margin:8px 0}.detail p{color:var(--muted)}.q-list{display:grid;gap:12px;margin-top:14px}.question{padding:15px}.question h3{font-size:1rem;margin:5px 0 10px}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:7px}.option{background:#f8f7ff;border:1px solid var(--line);padding:8px 10px;border-radius:9px}.answer{margin-top:10px;color:#166534;font-weight:700}.meta{font-size:.8rem;color:var(--muted)}.hidden{display:none!important}.foot{text-align:center;color:var(--muted);font-size:.83rem;padding:28px 12px}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}.controls>*{min-width:100%!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="brand">WONDER WORLD • BHARAT LEARNING NETWORK</div><div class="tag">GUIDED BY VISHWENDRA SIR</div></div>
+<h1 id="heroTitle">Content V2 Library</h1><p id="heroDesc">A bilingual learning-content library for school education, entrance preparation, competitive exams, higher education, digital skills and teachers.</p>
+</div></header>
+<main class="wrap">
+<div class="controls">
+<input id="search" type="search" placeholder="Search modules, topics or questions…" aria-label="Search content">
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="both">Both languages</option></select>
+</div>
+<section class="stats" aria-label="Library summary">
+<div class="stat"><strong id="moduleCount">—</strong><span>Content modules</span></div>
+<div class="stat"><strong id="questionCount">—</strong><span>Starter questions</span></div>
+<div class="stat"><strong id="topicCount">—</strong><span>Academic topics</span></div>
+</section>
+<div class="top"><h2 id="sectionTitle">Explore modules</h2><a class="btn secondary" href="../index.html">← Main Learning Network</a></div>
+<section id="modules" class="grid" aria-live="polite"><p>Loading content library…</p></section>
+<section id="detail" class="detail hidden"></section>
+</main>
+<footer class="foot">Vishwa Tech Group • Content V2.0.0 • Starter content is educational draft material and requires teacher/editorial review before formal examination use.</footer>
+<script>
+const $=id=>document.getElementById(id);let registry=null,loaded=[],language="en";
+const moduleDescriptions={
+M01:["Curriculum map, grade bands, subjects and topic taxonomy.","कक्षा-स्तर, विषय और टॉपिक का पाठ्यक्रम मानचित्र।"],
+M02:["Bilingual general knowledge framework and 24 starter MCQs.","द्विभाषी सामान्य ज्ञान ढाँचा और 24 प्रारंभिक MCQ।"],
+M03:["Competitive-exam catalog, subject libraries and preparation pathways.","प्रतियोगी परीक्षाओं की सूची, विषय और तैयारी मार्ग।"],
+M04:["JNVST, AISSEE, Army Public School and Olympiad preparation blueprints.","JNVST, AISSEE, आर्मी पब्लिक स्कूल और ओलंपियाड तैयारी।"],
+M05:["Higher-education programmes, learning areas and career pathways.","उच्च शिक्षा कार्यक्रम, अध्ययन क्षेत्र और करियर मार्ग।"],
+M06:["Computer, coding, AI, cyber safety and career-readiness tracks.","कंप्यूटर, कोडिंग, AI, साइबर सुरक्षा और करियर कौशल।"],
+M07:["Assessment framework with five bilingual starter questions.","मूल्यांकन ढाँचा और पाँच द्विभाषी प्रारंभिक प्रश्न।"],
+M08:["Lesson plans, worksheets, rubrics and teacher resources.","पाठ योजना, वर्कशीट, रूब्रिक और शिक्षक संसाधन।"]
+};
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function pick(o){if(!o)return"";if(language==="both")return (o.en||"")+" / "+(o.hi||"");return o[language]||o.en||o.hi||"";}
+function title(m){return pick(m.title)||m.id;}
+function moduleCounts(m){const d=m.data||{};return d.learningUnits?d.learningUnits.reduce((n,u)=>n+(u.topics||[]).length,0)+" topics":d.examCatalog?d.examCatalog.length+" exam tracks":d.examTracks?d.examTracks.length+" tracks":d.programmeCatalog?d.programmeCatalog.length+" programmes":d.tracks?d.tracks.length+" skill tracks":d.resourceCatalog?d.resourceCatalog.length+" resources":d.starterBatch?d.starterBatch.count+" starter MCQs":d.starterBank?d.starterBank.length+" starter questions":"Framework";}
+function renderModules(){
+ const q=$("search").value.trim().toLowerCase();
+ const filtered=loaded.filter(m=>(title(m).toLowerCase()+" "+JSON.stringify(m.data).toLowerCase()).includes(q));
+ $("modules").innerHTML=filtered.map(m=>{const desc=moduleDescriptions[m.id]||["Learning content module.","अध्ययन सामग्री मॉड्यूल।"];return '<article class="card"><div class="eyebrow">'+esc(m.id)+'</div><h2>'+esc(title(m))+'</h2><p>'+esc(language==="hi"?desc[1]:desc[0])+'</p><span class="status">'+esc(m.status||"available")+' • '+esc(moduleCounts(m))+'</span><button class="btn" data-open="'+esc(m.id)+'">'+(language==="hi"?"मॉड्यूल खोलें":"Open module")+'</button></article>';}).join("")||"<p>No matching content found.</p>";
+ document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openModule(b.dataset.open)));
+}
+function openModule(id){
+ const m=loaded.find(x=>x.id===id);if(!m)return;const d=m.data;
+ let body='<div class="eyebrow">'+esc(id)+'</div><h2>'+esc(title(m))+'</h2><p>'+esc(pick(d.description))+'</p><div class="meta">Content file: '+esc(m.file)+'</div>';
+ if(d.learningUnits){body+='<h3>Learning units & topics</h3>';for(const u of d.learningUnits)body+='<p><b>'+esc(pick(u.title))+'</b>: '+(u.topics||[]).map(t=>esc(pick(t.name))).join(" • ")+'</p>';}
+ if(d.examCatalog)body+='<h3>Exam catalog</h3><p>'+d.examCatalog.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';
+ if(d.examTracks)body+='<h3>Entrance tracks</h3><p>'+d.examTracks.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';
+ if(d.programmeCatalog)body+='<h3>Programmes</h3><p>'+d.programmeCatalog.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';
+ if(d.tracks)body+='<h3>Skill tracks</h3><p>'+d.tracks.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';
+ if(d.resourceCatalog)body+='<h3>Resource categories</h3><p>'+d.resourceCatalog.map(x=>esc(pick(x.title))).join(" • ")+'</p>';
+ const qs=d.starterBatch?.questions||d.starterBank||[];
+ if(qs.length){body+='<h3>Starter questions ('+qs.length+')</h3><div class="q-list">'+qs.map((q,i)=>{const stem=q.question||q.stem;const opts=q.options||[];const correct=q.correctOptionId||(q.answer?.correctOptionIds||[])[0];const correctText=opts.find(o=>o.id===correct)?.text;return '<article class="question"><div class="meta">'+esc(q.id)+' • '+esc(q.difficulty||"")+' • '+esc(q.reviewStatus||d.starterBatch?.reviewStatus||"needs-review")+'</div><h3>'+(i+1)+'. '+esc(pick(stem))+'</h3><div class="options">'+opts.map(o=>'<div class="option"><b>'+esc(o.id)+'.</b> '+esc(pick(o.text))+'</div>').join("")+'</div><details><summary>Show answer & explanation</summary><div class="answer">Correct: '+esc(correct)+'. '+esc(pick(correctText))+'</div><p>'+esc(pick(q.explanation))+'</p></details></article>';}).join("")+'</div>';}
+ body+='<p class="meta" style="margin-top:14px">This is a content browser, not a completed course or an official syllabus certificate. Review source and approval status before classroom/exam use.</p><a class="btn secondary" target="_blank" rel="noopener" href="'+esc("./"+m.file)+'">Open raw JSON</a>';
+ $("detail").innerHTML=body;$("detail").classList.remove("hidden");$("detail").scrollIntoView({behavior:"smooth",block:"start"});
+}
+async function init(){
+ try{
+ registry=await fetch("./index.json").then(r=>{if(!r.ok)throw Error("Registry load failed");return r.json();});
+ loaded=await Promise.all(registry.modules.map(async m=>({id:m.id,title:m.title,file:m.file,status:m.status,data:await fetch("./"+m.file).then(r=>{if(!r.ok)throw Error(m.file+" failed");return r.json();})})));
+ $("moduleCount").textContent=loaded.length;
+ const qs=loaded.reduce((n,m)=>n+(m.data.starterBatch?.questions?.length||m.data.starterBank?.length||0),0);$("questionCount").textContent=qs;
+ const topics=loaded.find(m=>m.id==="M01")?.data.learningUnits?.reduce((n,u)=>n+(u.topics?.length||0),0)||0;$("topicCount").textContent=topics;
+ renderModules();
+ }catch(e){$("modules").innerHTML='<p>Library could not load. Please refresh or open the GitHub repository files.</p><p class="meta">'+esc(e.message)+'</p>';}
+}
+$("search").addEventListener("input",renderModules);$("lang").addEventListener("change",e=>{language=e.target.value;renderModules();if(!$("detail").classList.contains("hidden"))$("detail").classList.add("hidden");});
+init();
+</script>
+</body></html>

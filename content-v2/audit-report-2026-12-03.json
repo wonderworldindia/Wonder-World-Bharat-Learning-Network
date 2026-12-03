@@ -1,0 +1,112 @@
+{
+  "reportId": "WW-CONTENT-V2-AUDIT-2026-12-03",
+  "repository": "wonderworldindia/Wonder-World-Bharat-Learning-Network",
+  "branch": "main",
+  "contentVersion": "2.0.0",
+  "auditDate": "2026-12-03",
+  "scope": [
+    "content-v2/index.json",
+    "M01-M08 module JSON files",
+    "starter question data",
+    "homepage integration"
+  ],
+  "results": {
+    "jsonFilesChecked": 9,
+    "jsonParseFailures": 0,
+    "registryModules": 8,
+    "missingModuleFiles": 0,
+    "starterQuestionsChecked": 29,
+    "duplicateQuestionIds": 0,
+    "duplicateBilingualStems": 0,
+    "missingBilingualStems": 0,
+    "missingBilingualExplanations": 0,
+    "invalidOptionCounts": 0,
+    "duplicateOptionIds": 0,
+    "duplicateOptionText": 0,
+    "invalidCorrectAnswerKeys": 0,
+    "missingSourceMetadata": 0,
+    "editorialQuestionIssues": 0,
+    "answerKeyDistributionBeforeFix": {
+      "M02": {
+        "A": 24
+      },
+      "M07": {
+        "A": 5
+      }
+    },
+    "answerKeyDistributionAfterFix": {
+      "M02": {
+        "A": 6,
+        "B": 6,
+        "C": 6,
+        "D": 6
+      },
+      "M07": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1
+      }
+    },
+    "contentCaveats": [
+      "All 24 M02 starter questions remain draft-needs-editorial-validation; source verified=false.",
+      "All 5 M07 starter questions remain needs-review; source verified=false.",
+      "The audit validates structure, IDs, bilingual fields, option sets and answer-key integrity; it does not certify every factual statement against primary sources.",
+      "M03, M04 and M06 are catalog/framework modules; their detailed question banks and lesson libraries remain to be built.",
+      "M01 is a curriculum taxonomy/framework, not a complete board-wise lesson bank. Current official syllabus alignment still requires source verification."
+    ]
+  },
+  "moduleInventory": {
+    "M01": {
+      "learningUnits": 4,
+      "topics": 22,
+      "maturity": "curriculum-framework"
+    },
+    "M02": {
+      "starterQuestions": 24,
+      "maturity": "starter-content-needs-editorial-review"
+    },
+    "M03": {
+      "examTracks": 14,
+      "subjectLibraries": 6,
+      "maturity": "catalog-and-framework"
+    },
+    "M04": {
+      "examTracks": 6,
+      "learningBlueprints": 9,
+      "maturity": "framework-published"
+    },
+    "M05": {
+      "programmePathways": 16,
+      "learningAreas": 6,
+      "maturity": "pathway-framework"
+    },
+    "M06": {
+      "skillTracks": 10,
+      "practicalProjects": 8,
+      "maturity": "framework-published"
+    },
+    "M07": {
+      "starterQuestions": 5,
+      "maturity": "assessment-schema-and-starter-bank-needs-review"
+    },
+    "M08": {
+      "resourceCategories": 10,
+      "templates": 3,
+      "sampleLessonPlans": 1,
+      "maturity": "teacher-resource-framework"
+    }
+  },
+  "fixesApplied": [
+    "Corrected starter question answer-position bias: every M02 answer was previously option A; now six correct answers are assigned to each A/B/C/D position.",
+    "Corrected starter question answer-position bias: every M07 answer was previously option A; now the five items are distributed A/B/C/D/A.",
+    "Preserved the correct option text and answer key while reordering option labels."
+  ],
+  "integration": {
+    "standalonePortal": "content-v2/portal.html",
+    "homepageNavigation": "Content V2 Library",
+    "legacyHomepagePreserved": true,
+    "legacyAppDataChanged": false
+  },
+  "overallStatus": "STRUCTURE_PASS_WITH_CONTENT_COMPLETION_PENDING"
+}

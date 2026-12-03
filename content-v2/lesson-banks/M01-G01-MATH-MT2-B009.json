@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-MT2-B009",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-04",
+  "title": {
+    "en": "Grade 1 Mathematics — Measurement, Time & Money Practice Mastery Batch 9",
+    "hi": "कक्षा 1 गणित — मापन, समय एवं धन अभ्यास दक्षता बैच 9"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-MT2-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Estimating Before Measuring",
+        "hi": "मापने से पहले अनुमान लगाना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "First look at an object and guess whether it is short or long. Then compare your guess with a familiar object. Estimating means making a sensible guess before checking.",
+        "hi": "पहले किसी वस्तु को देखकर अनुमान लगाएँ कि वह छोटी है या लंबी। फिर अपने अनुमान की तुलना किसी परिचित वस्तु से करें। जाँचने से पहले समझदारी से अंदाज़ा लगाना अनुमान कहलाता है।"
+      },
+      "examples": [
+        {
+          "en": "A pencil may be shorter than a notebook. Guess first, then place them side by side.",
+          "hi": "पेंसिल कॉपी से छोटी हो सकती है। पहले अनुमान लगाएँ, फिर दोनों को साथ रखकर देखें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which is likely longer: a classroom door or a pencil?",
+          "hi": "किसकी लंबाई अधिक होने की संभावना है: कक्षा का दरवाज़ा या पेंसिल?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "The classroom door.",
+          "hi": "कक्षा का दरवाज़ा।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Choosing a Measuring Tool",
+        "hi": "मापने का सही साधन चुनना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Different tools help us measure different things. A ruler is useful for a small object, while a measuring tape can help measure a longer object such as a table.",
+        "hi": "अलग-अलग वस्तुओं को मापने के लिए अलग साधन उपयोगी होते हैं। छोटी वस्तु के लिए स्केल और मेज़ जैसी लंबी वस्तु के लिए मापने वाली फीता उपयोगी है।"
+      },
+      "examples": [
+        {
+          "en": "Use a ruler for a pencil and a measuring tape for a table.",
+          "hi": "पेंसिल के लिए स्केल और मेज़ के लिए मापने वाली फीता लें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which tool would you choose to measure the length of a table: a ruler or measuring tape?",
+          "hi": "मेज़ की लंबाई मापने के लिए आप क्या चुनेंगे: स्केल या मापने वाली फीता?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Measuring tape.",
+          "hi": "मापने वाली फीता।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Comparing Length with Equal Units",
+        "hi": "समान इकाइयों से लंबाई की तुलना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "When measuring with paper strips or blocks, use units of the same size and place them end to end without gaps or overlaps. Then compare the counts.",
+        "hi": "कागज़ की पट्टियों या ब्लॉकों से मापते समय एक ही आकार की इकाइयाँ लें और उन्हें बिना खाली जगह या overlap के एक के बाद एक रखें। फिर उनकी संख्या की तुलना करें।"
+      },
+      "examples": [
+        {
+          "en": "A book is 6 equal blocks long and a slate is 4 blocks long. The book is longer.",
+          "hi": "एक किताब 6 बराबर ब्लॉक लंबी है और स्लेट 4 ब्लॉक लंबी है। किताब अधिक लंबी है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A ribbon is 5 blocks long and another is 3 blocks long. Which ribbon is longer?",
+          "hi": "एक फीता 5 ब्लॉक लंबा है और दूसरा 3 ब्लॉक। कौन-सा फीता लंबा है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "The 5-block ribbon.",
+          "hi": "5 ब्लॉक वाला फीता।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Ordering Events by Duration",
+        "hi": "समय-अवधि के अनुसार कामों का क्रम"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "Some activities take a short time and others take a longer time. Compare how long activities usually take and arrange them from shorter to longer.",
+        "hi": "कुछ काम कम समय लेते हैं और कुछ अधिक। सामान्यतः किसी काम में लगने वाले समय की तुलना करें और उन्हें कम से अधिक समय के क्रम में रखें।"
+      },
+      "examples": [
+        {
+          "en": "Clapping once takes less time than eating lunch.",
+          "hi": "एक बार ताली बजाने में दोपहर का भोजन करने से कम समय लगता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which usually takes longer: tying your shoelace or travelling to school?",
+          "hi": "आमतौर पर किसमें अधिक समय लगता है: जूते का फीता बाँधने में या स्कूल जाने में?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Travelling to school.",
+          "hi": "स्कूल जाने में।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Reading Half-Past Time",
+        "hi": "साढ़े बजे का समय पढ़ना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "On an analogue clock, when the long minute hand points to 6, it shows half past the hour. The short hour hand is between two numbers.",
+        "hi": "सुई वाली घड़ी में जब लंबी मिनट वाली सुई 6 पर होती है, तो आधा घंटा बीत चुका होता है। छोटी घंटे वाली सुई दो अंकों के बीच होती है।"
+      },
+      "examples": [
+        {
+          "en": "When the minute hand is at 6 and the hour hand is between 2 and 3, the time is 2:30.",
+          "hi": "जब मिनट वाली सुई 6 पर और घंटे वाली सुई 2 तथा 3 के बीच हो, तो समय 2:30 होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What time is shown when the minute hand is at 6 and the hour hand is between 4 and 5?",
+          "hi": "जब मिनट वाली सुई 6 पर और घंटे वाली सुई 4 तथा 5 के बीच हो, तो समय क्या होगा?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4:30 (half past four).",
+          "hi": "4:30 (साढ़े चार)।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Matching Clock Time to Daily Routines",
+        "hi": "घड़ी के समय को दैनिक कामों से जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "A clock helps us follow a daily routine. Read the hour and minute hands carefully and connect the time with an activity in your day.",
+        "hi": "घड़ी हमें दैनिक दिनचर्या का पालन करने में मदद करती है। घंटे और मिनट की सुइयों को ध्यान से पढ़ें और समय को अपने दिन के किसी काम से जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "If school assembly begins at 8 o'clock, look for the clock showing 8:00.",
+          "hi": "यदि स्कूल की प्रार्थना सभा 8 बजे शुरू होती है, तो 8:00 दिखाने वाली घड़ी पहचानें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which digital time means nine o'clock?",
+          "hi": "कौन-सा डिजिटल समय नौ बजे दर्शाता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9:00.",
+          "hi": "9:00।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Yesterday, Today and Tomorrow on a Calendar",
+        "hi": "कैलेंडर में बीता कल, आज और आने वाला कल"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "A calendar helps us find dates. Yesterday is the day before today, and tomorrow is the day after today. The date changes by one day.",
+        "hi": "कैलेंडर से तारीख पता चलती है। आज से एक दिन पहले बीता कल और एक दिन बाद आने वाला कल होता है। तारीख में एक दिन का अंतर होता है।"
+      },
+      "examples": [
+        {
+          "en": "If today is the 12th, yesterday was the 11th and tomorrow will be the 13th.",
+          "hi": "यदि आज 12 तारीख है, तो कल 11 तारीख थी और आने वाला कल 13 तारीख होगा।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If today is the 20th, what date will tomorrow be?",
+          "hi": "यदि आज 20 तारीख है, तो आने वाला कल कौन-सी तारीख होगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "The 21st.",
+          "hi": "21 तारीख।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Making the Same Amount in Different Ways",
+        "hi": "अलग-अलग तरीकों से समान रकम बनाना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "The same total amount can be made using different combinations of coins. Count the value of each coin and add the values.",
+        "hi": "समान कुल रकम सिक्कों के अलग-अलग मेल से बनाई जा सकती है। प्रत्येक सिक्के का मूल्य गिनें और उन्हें जोड़ें।"
+      },
+      "examples": [
+        {
+          "en": "₹5 can be made with one ₹5 coin or five ₹1 coins.",
+          "hi": "₹5 का एक ₹5 का सिक्का या पाँच ₹1 के सिक्के हो सकते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "How can you make ₹4 using ₹2 coins?",
+          "hi": "₹2 के सिक्कों से ₹4 कैसे बनाएँगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Use two ₹2 coins.",
+          "hi": "₹2 के दो सिक्के लें।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Finding Change in a Simple Purchase",
+        "hi": "सरल खरीदारी में बाकी पैसे निकालना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "When you pay more than the cost of an item, the shopkeeper returns the extra amount as change. Subtract the cost from the amount paid.",
+        "hi": "जब आप किसी वस्तु की कीमत से अधिक पैसे देते हैं, तो दुकानदार अतिरिक्त रकम वापस करता है। दी गई रकम में से कीमत घटाएँ।"
+      },
+      "examples": [
+        {
+          "en": "An item costs ₹6. If you pay ₹10, the change is ₹10 − ₹6 = ₹4.",
+          "hi": "किसी वस्तु की कीमत ₹6 है। यदि आप ₹10 देते हैं, तो बाकी ₹10 − ₹6 = ₹4 होंगे।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A toy costs ₹7. You pay ₹10. How much change should you get?",
+          "hi": "एक खिलौने की कीमत ₹7 है। आप ₹10 देते हैं। आपको कितने रुपये वापस मिलेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "₹3.",
+          "hi": "₹3।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-MT2-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "title": {
+        "en": "Adding Two Small Shopping Costs",
+        "hi": "दो छोटी खरीदारी की कीमत जोड़ना"
+      },
+      "objectives": {
+        "en": [
+          "Apply measurement, time or money ideas in familiar daily situations.",
+          "Explain a simple choice or solve a one-step practical problem."
+        ],
+        "hi": [
+          "दैनिक जीवन की परिचित स्थितियों में मापन, समय या धन की समझ का प्रयोग करना।",
+          "सरल चुनाव का कारण बताना या एक चरण वाला व्यावहारिक प्रश्न हल करना।"
+        ]
+      },
+      "content": {
+        "en": "To find the total cost of two items, add their prices. Count carefully and write the rupee symbol before the total.",
+        "hi": "दो वस्तुओं की कुल कीमत जानने के लिए उनकी कीमतें जोड़ें। ध्यान से जोड़ें और कुल रकम से पहले रुपये का चिह्न लिखें।"
+      },
+      "examples": [
+        {
+          "en": "A pencil costs ₹3 and an eraser costs ₹2. Total = ₹3 + ₹2 = ₹5.",
+          "hi": "एक पेंसिल ₹3 की और रबर ₹2 की है। कुल = ₹3 + ₹2 = ₹5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A notebook costs ₹6 and a pencil costs ₹3. What is the total cost?",
+          "hi": "एक कॉपी ₹6 की और पेंसिल ₹3 की है। कुल कीमत कितनी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "₹9.",
+          "hi": "₹9।"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

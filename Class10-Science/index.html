@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101b45"><meta name="description" content="Wonder World Class 10 Science bilingual chapter-wise practice studio.">
+<title>Class 10 Science Studio | Wonder World</title>
+<style>
+:root{--bg:#f3f6ff;--ink:#172044;--muted:#687293;--card:#fff;--line:#dfe5fa;--blue:#3158df;--purple:#7138d2;--green:#087d61;--gold:#ffcf55;--shadow:0 14px 38px #1b2d6712}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 90% 0,#e3d9ff 0,transparent 32%),var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:1100px;margin:auto;padding:18px}.top{background:linear-gradient(120deg,#111b45,#304cc4 60%,#7a35bd);color:white;border-radius:26px;padding:25px;box-shadow:var(--shadow);position:relative;overflow:hidden}.eyebrow{font-size:12px;letter-spacing:1.7px;font-weight:900;color:#ffe38a}.top h1{font-size:clamp(27px,5vw,46px);line-height:1.08;margin:12px 0}.top p{color:#e2e8ff;max-width:720px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}.stat{background:#ffffff18;border:1px solid #ffffff28;border-radius:15px;padding:12px}.stat b{display:block;font-size:23px}.stat span{font-size:12px;color:#e2e8ff}.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:17px;box-shadow:var(--shadow)}.toolbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.field,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit}.btn{border:0;border-radius:12px;padding:12px 16px;background:var(--blue);color:white;font-weight:800;cursor:pointer}.btn.alt{background:#ecebff;color:#4b2aa2}.btn.gold{background:var(--gold);color:#39245d}.btn:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}.muted{color:var(--muted)}.progress{height:9px;background:#e9edfb;border-radius:20px;overflow:hidden;margin:12px 0}.progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#20b486,#4778f5);transition:width .2s}.qmeta{font-size:12px;color:#6650b1;font-weight:900;letter-spacing:.5px}.question{font-size:clamp(19px,3vw,25px);font-weight:850;line-height:1.4;margin:14px 0}.options{display:grid;gap:10px}.option{width:100%;text-align:left;border:1.5px solid var(--line);border-radius:14px;padding:14px;background:white;color:var(--ink);font:inherit;cursor:pointer}.option:hover{border-color:#8195ef}.option.correct{background:#e4f8f0;border-color:#12a47b}.option.wrong{background:#fff0f0;border-color:#e56b6b}.feedback{margin-top:14px;padding:14px;border-radius:14px;background:#f0efff;line-height:1.55}.hidden{display:none!important}.pill{display:inline-block;background:#eeeaff;color:#5b37ac;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:900}.footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}.actions{display:flex;gap:9px;flex-wrap:wrap}@media(max-width:700px){.toolbar{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(3,1fr)}.wrap{padding:12px}.top{padding:20px}.panel{padding:14px}}@media(max-width:420px){.toolbar{grid-template-columns:1fr}.stat b{font-size:19px}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="eyebrow">WONDER WORLD • VISHWA TECH GROUP</div><h1>CLASS 10<br>SCIENCE STUDIO</h1><p>13 chapters • Hindi + English • Chapter-wise practice, instant answers and concept explanations.</p><div class="stats"><div class="stat"><b id="totalCount">—</b><span>Questions</span></div><div class="stat"><b id="chapterCount">13</b><span>Chapters</span></div><div class="stat"><b id="scoreCount">0</b><span>Correct answers</span></div></div></header>
+<section class="panel"><div class="row"><div><span class="pill">STUDY CONTROL</span><h2 style="margin:8px 0">Choose your practice</h2><div class="muted">अध्याय और स्तर चुनें</div></div><button class="btn alt" id="langBtn">हिंदी / English</button></div>
+<div class="toolbar" style="margin-top:14px"><select id="chapter"><option value="0">All Chapters / सभी अध्याय</option></select><select id="level"><option value="ALL">All Levels</option><option value="BASIC">Basic</option><option value="INTERMEDIATE">Intermediate</option><option value="ADVANCED">Advanced</option></select><select id="mode"><option value="learn">Learn Mode</option><option value="test">Test Mode</option></select><button class="btn" id="startBtn">Start Practice</button></div>
+<div class="progress"><i id="bar"></i></div><div class="row muted"><span id="position">Ready to begin</span><span id="accuracy">Accuracy: 0%</span></div></section>
+<section class="panel" id="quiz"><div class="row"><span class="pill" id="chapterLabel">CLASS 10 SCIENCE</span><span class="qmeta" id="levelLabel">READY</span></div><div class="question" id="question">Select a chapter and press Start Practice.</div><div class="options" id="options"></div><div class="feedback hidden" id="feedback"></div><div class="row" style="margin-top:16px"><button class="btn alt" id="prevBtn" disabled>← Previous</button><div class="actions"><button class="btn alt" id="showBtn">Show Answer</button><button class="btn" id="nextBtn" disabled>Next →</button></div></div></section>
+<section class="panel"><div class="row"><div><h3 style="margin:0 0 5px">Your session</h3><div class="muted" id="sessionText">Your practice progress will appear here.</div></div><button class="btn alt" id="resetBtn">Reset Session</button></div></section>
+<div class="footer">WONDER WORLD – BHARAT LEARNING NETWORK<br>Guided by Vishwendra Sir • Learn • Practice • Achieve</div>
+</div>
+<script>
+(function(){
+const DATA_URL="../WonderWorld_Class10_Science_v8_All13Chapters.json";
+let data=null,items=[],index=0,lang="en",mode="learn",answers={},correct=0,attempted=0;
+const $=id=>document.getElementById(id);
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function chapterName(n){const c=data.chapters.find(x=>x.id===n);return c?(lang==="hi"?c.hi:c.en):"Class 10 Science";}
+function updateStats(){$("scoreCount").textContent=correct;$("totalCount").textContent=data?data.totalQuestions:0;$("chapterCount").textContent=data?data.totalChapters:13;$("accuracy").textContent="Accuracy: "+(attempted?Math.round(correct/attempted*100):0)+"%";$("sessionText").textContent=attempted+" attempted • "+correct+" correct • "+(attempted-correct)+" incorrect";}
+function render(){
+ if(!items.length){$("question").textContent="No questions found for this filter.";return;}
+ const q=items[index],answered=answers[q.id],opts=q.options||[];
+ $("chapterLabel").textContent=chapterName(q.ch);$("levelLabel").textContent=q.levelLabel||q.level;
+ $("question").textContent=(lang==="hi"?q.hiQ:q.enQ)||q.enQ;
+ $("options").innerHTML=opts.map((o,i)=>'<button class="option '+(answered!==undefined?(i===q.correctOpt?'correct':i===answered?'wrong':''):'')+'" data-opt="'+i+'" '+(answered!==undefined?'disabled':'')+'>'+String.fromCharCode(65+i)+'. '+esc(o)+'</button>').join("");
+ $("feedback").classList.toggle("hidden",answered===undefined||mode==="test");
+ $("feedback").innerHTML=answered===undefined?"":'<b>'+(answered===q.correctOpt?"✓ Correct":"✕ Correct answer: "+String.fromCharCode(65+q.correctOpt))+'</b><br>'+esc(lang==="hi"?q.hiAns:q.enAns)+'<br><br><b>Concept:</b> '+esc(lang==="hi"?q.hiConcept:q.enConcept);
+ $("position").textContent="Question "+(index+1)+" of "+items.length;
+ $("bar").style.width=((index+1)/items.length*100)+"%";
+ $("prevBtn").disabled=index===0;$("nextBtn").disabled=index===items.length-1;
+ $("showBtn").textContent=answered===undefined?"Show Answer":"Answer Shown";
+ $("showBtn").disabled=answered!==undefined;
+ $("options").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>choose(Number(b.dataset.opt))));
+}
+function choose(opt){const q=items[index];if(answers[q.id]!==undefined)return;answers[q.id]=opt;attempted++;if(opt===q.correctOpt)correct++;render();updateStats();}
+function showAnswer(){const q=items[index];if(answers[q.id]===undefined){answers[q.id]=q.correctOpt;render();$("feedback").classList.remove("hidden");$("feedback").innerHTML='<b>Correct answer: '+String.fromCharCode(65+q.correctOpt)+'</b><br>'+esc(lang==="hi"?q.hiAns:q.enAns)+'<br><br><b>Concept:</b> '+esc(lang==="hi"?q.hiConcept:q.enConcept);}}
+function start(){const ch=Number($("chapter").value),lv=$("level").value;mode=$("mode").value;items=data.questions.filter(q=>(!ch||q.ch===ch)&&(lv==="ALL"||q.level===lv));index=0;answers={};correct=0;attempted=0;render();updateStats();}
+$("startBtn").addEventListener("click",start);
+$("prevBtn").addEventListener("click",()=>{if(index>0){index--;render();}});
+$("nextBtn").addEventListener("click",()=>{if(index<items.length-1){index++;render();}});
+$("showBtn").addEventListener("click",showAnswer);
+$("langBtn").addEventListener("click",()=>{lang=lang==="en"?"hi":"en";$("langBtn").textContent=lang==="hi"?"English / हिंदी":"हिंदी / English";render();});
+$("resetBtn").addEventListener("click",()=>{answers={};correct=0;attempted=0;index=0;render();updateStats();});
+fetch(DATA_URL).then(r=>{if(!r.ok)throw new Error("Could not load question bank ("+r.status+")");return r.json();}).then(d=>{data=d;$("totalCount").textContent=d.totalQuestions;$("chapterCount").textContent=d.totalChapters;d.chapters.forEach(c=>{const o=document.createElement("option");o.value=c.id;o.textContent=c.id+". "+c.en;o.setAttribute("data-hi",c.hi);$("chapter").appendChild(o);});$("chapter").addEventListener("change",()=>{const o=$("chapter").selectedOptions[0];if(lang==="hi"&&o.value)o.textContent=o.dataset.hi;});start();}).catch(e=>{$("question").textContent="Question bank could not load. Please check that the JSON file is in the repository root."; $("feedback").classList.remove("hidden");$("feedback").textContent=e.message;});
+})();
+</script></body></html>

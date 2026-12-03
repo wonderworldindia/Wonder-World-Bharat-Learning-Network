@@ -13,11 +13,11 @@
       "q_en": "Which metal is liquid at room temperature?",
       "options": [
         "लोहा",
-        "पारा",
         "ताँबा",
+        "पारा",
         "एल्युमिनियम"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "पारा कमरे के ताप पर द्रव धातु है।",
       "explanation_en": "Mercury is a liquid metal at room temperature."
     },
@@ -28,12 +28,12 @@
       "q_hi": "धातुओं की तन्यता का अर्थ है—",
       "q_en": "Ductility of metals means:",
       "options": [
-        "चादर बनना",
         "तार में खींचा जाना",
+        "चादर बनना",
         "चमकना",
         "ध्वनि करना"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "तन्य धातुओं को तारों में खींचा जा सकता है।",
       "explanation_en": "Ductile metals can be drawn into wires."
     },
@@ -46,10 +46,10 @@
       "options": [
         "सल्फर",
         "फॉस्फोरस",
-        "ग्रेफाइट",
-        "ऑक्सीजन"
+        "ऑक्सीजन",
+        "ग्रेफाइट"
       ],
-      "answer_index": 2,
+      "answer_index": 3,
       "explanation_hi": "ग्रेफाइट में मुक्त इलेक्ट्रॉन होने से वह विद्युत का चालक है।",
       "explanation_en": "Graphite conducts electricity due to delocalised electrons."
     },
@@ -77,11 +77,11 @@
       "q_en": "Sodium is stored in:",
       "options": [
         "जल",
-        "मिट्टी का तेल",
         "खुली हवा",
+        "मिट्टी का तेल",
         "अल्कोहल"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "सोडियम वायु और जल से तीव्र अभिक्रिया करता है, इसलिए केरोसिन में रखा जाता है।",
       "explanation_en": "Sodium reacts vigorously with air and water, so it is stored under kerosene."
     },
@@ -109,11 +109,11 @@
       "q_en": "Why do ionic compounds generally have high melting points?",
       "options": [
         "कम घनत्व",
-        "मजबूत वैद्युतस्थैतिक आकर्षण",
         "कम परमाणु द्रव्यमान",
-        "रंग"
+        "रंग",
+        "मजबूत वैद्युतस्थैतिक आकर्षण"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "विपरीत आवेशित आयनों के बीच प्रबल आकर्षण को तोड़ने में अधिक ऊर्जा लगती है।",
       "explanation_en": "Strong electrostatic attraction between oppositely charged ions requires much energy to overcome."
     },
@@ -140,12 +140,12 @@
       "q_hi": "कौन-सी धातु चाकू से आसानी से काटी जा सकती है?",
       "q_en": "Which metal can be cut easily with a knife?",
       "options": [
-        "सोडियम",
         "लोहा",
         "ताँबा",
+        "सोडियम",
         "जस्ता"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "सोडियम और पोटैशियम नरम क्षार धातुएँ हैं।",
       "explanation_en": "Sodium and potassium are soft alkali metals."
     },

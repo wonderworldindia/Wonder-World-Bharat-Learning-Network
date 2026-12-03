@@ -252,35 +252,35 @@
         {
           "id": "A",
           "text": {
+            "en": "Stem tip",
+            "hi": "तने का शीर्ष"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
             "en": "Root",
             "hi": "जड़"
           }
         },
         {
-          "id": "B",
+          "id": "C",
           "text": {
             "en": "Flower",
             "hi": "फूल"
           }
         },
         {
-          "id": "C",
+          "id": "D",
           "text": {
             "en": "Fruit",
             "hi": "फल"
-          }
-        },
-        {
-          "id": "D",
-          "text": {
-            "en": "Stem tip",
-            "hi": "तने का शीर्ष"
           }
         }
       ],
       "answer": {
         "correctOptionIds": [
-          "A"
+          "B"
         ]
       },
       "explanation": {
@@ -312,35 +312,35 @@
         {
           "id": "A",
           "text": {
-            "en": "Equator",
-            "hi": "भूमध्य रेखा"
-          }
-        },
-        {
-          "id": "B",
-          "text": {
-            "en": "Prime Meridian",
-            "hi": "प्रधान मध्याह्न रेखा"
-          }
-        },
-        {
-          "id": "C",
-          "text": {
             "en": "Arctic Circle",
             "hi": "आर्कटिक वृत्त"
           }
         },
         {
-          "id": "D",
+          "id": "B",
           "text": {
             "en": "Tropic of Capricorn",
             "hi": "मकर रेखा"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Equator",
+            "hi": "भूमध्य रेखा"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Prime Meridian",
+            "hi": "प्रधान मध्याह्न रेखा"
           }
         }
       ],
       "answer": {
         "correctOptionIds": [
-          "A"
+          "C"
         ]
       },
       "explanation": {
@@ -372,35 +372,35 @@
         {
           "id": "A",
           "text": {
-            "en": "5",
-            "hi": "5"
-          }
-        },
-        {
-          "id": "B",
-          "text": {
             "en": "19",
             "hi": "19"
           }
         },
         {
-          "id": "C",
+          "id": "B",
           "text": {
             "en": "7",
             "hi": "7"
           }
         },
         {
-          "id": "D",
+          "id": "C",
           "text": {
             "en": "4",
             "hi": "4"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "5",
+            "hi": "5"
           }
         }
       ],
       "answer": {
         "correctOptionIds": [
-          "A"
+          "D"
         ]
       },
       "explanation": {

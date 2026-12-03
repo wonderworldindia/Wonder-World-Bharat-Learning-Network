@@ -13,11 +13,11 @@
       "q_en": "The light-sensitive layer of the human eye is:",
       "options": [
         "कॉर्निया",
-        "रेटिना",
         "आइरिस",
+        "रेटिना",
         "पुतली"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "रेटिना पर प्रतिबिंब बनता है और प्रकाश-संवेदी कोशिकाएँ संकेत भेजती हैं।",
       "explanation_en": "The image forms on the retina, whose photoreceptors send signals."
     },
@@ -28,12 +28,12 @@
       "q_hi": "आइरिस का मुख्य कार्य क्या है?",
       "q_en": "What is the main function of the iris?",
       "options": [
-        "लेंस की फोकस दूरी बदलना",
         "पुतली का आकार नियंत्रित करना",
+        "लेंस की फोकस दूरी बदलना",
         "प्रतिबिंब बनाना",
         "आँसू बनाना"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "आइरिस पुतली के आकार से आँख में प्रवेश करने वाले प्रकाश को नियंत्रित करता है।",
       "explanation_en": "The iris controls pupil size and the amount of light entering the eye."
     },
@@ -45,11 +45,11 @@
       "q_en": "A person with myopia sees clearly:",
       "options": [
         "दूर की वस्तुएँ",
-        "निकट की वस्तुएँ",
         "केवल रंग",
-        "कुछ नहीं"
+        "कुछ नहीं",
+        "निकट की वस्तुएँ"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "निकट-दृष्टि दोष में दूर की वस्तु का प्रतिबिंब रेटिना के आगे बनता है।",
       "explanation_en": "In myopia, distant objects focus in front of the retina."
     },
@@ -77,11 +77,11 @@
       "q_en": "Hypermetropia is generally corrected using:",
       "options": [
         "अवतल लेंस",
-        "उत्तल लेंस",
         "समतल काँच",
+        "उत्तल लेंस",
         "दर्पण"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "उत्तल लेंस निकट वस्तु से आने वाली किरणों को अभिसरित करता है।",
       "explanation_en": "A convex lens converges rays from nearby objects."
     },
@@ -92,12 +92,12 @@
       "q_hi": "सामान्य नेत्र का निकट बिंदु लगभग कितना है?",
       "q_en": "The near point of a normal adult eye is about:",
       "options": [
-        "2.5 cm",
         "25 cm",
+        "2.5 cm",
         "2.5 m",
         "25 m"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "सामान्य नेत्र का स्पष्ट दृष्टि का न्यूनतम दूरी लगभग 25 cm है।",
       "explanation_en": "The least distance of distinct vision is about 25 cm."
     },
@@ -109,11 +109,11 @@
       "q_en": "The sky appears blue mainly due to:",
       "options": [
         "परावर्तन",
-        "प्रकाश का प्रकीर्णन",
         "पूर्ण आंतरिक परावर्तन",
-        "विवर्तन"
+        "विवर्तन",
+        "प्रकाश का प्रकीर्णन"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "वायुमंडल में छोटी तरंगदैर्घ्य का प्रकाश अधिक प्रकीर्णित होता है।",
       "explanation_en": "Shorter wavelengths are scattered more by the atmosphere."
     },
@@ -140,12 +140,12 @@
       "q_hi": "तारे टिमटिमाते क्यों दिखाई देते हैं?",
       "q_en": "Why do stars appear to twinkle?",
       "options": [
-        "वायुमंडलीय अपवर्तन में परिवर्तन",
         "परावर्तन",
         "ध्वनि",
+        "वायुमंडलीय अपवर्तन में परिवर्तन",
         "पृथ्वी का चुंबकत्व"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "वायुमंडलीय परतों के बदलते अपवर्तन से तारे की आभासी स्थिति/चमक बदलती है।",
       "explanation_en": "Changing atmospheric refraction varies the apparent position and brightness."
     },
@@ -156,12 +156,12 @@
       "q_hi": "प्रिज्म से श्वेत प्रकाश गुजरने पर रंगों में विभाजन कहलाता है—",
       "q_en": "Splitting white light into colours by a prism is called:",
       "options": [
-        "परावर्तन",
         "वर्ण-विक्षेपण",
+        "परावर्तन",
         "ध्रुवण",
         "अपारदर्शिता"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "विभिन्न रंगों का अपवर्तन अलग-अलग होने से वर्ण-विक्षेपण होता है।",
       "explanation_en": "Different colours refract by different amounts, causing dispersion."
     },

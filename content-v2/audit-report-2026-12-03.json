@@ -21,7 +21,8 @@
     "Grade 1 Mathematics lesson batch 11",
     "Grade 1 Mathematics lesson batch 12",
     "Grade 1 Mathematics lesson batch 13",
-    "Grade 1 Mathematics lesson batch 14"
+    "Grade 1 Mathematics lesson batch 14",
+    "Grade 1 Mathematics lesson batch 15"
   ],
   "results": {
     "jsonFilesChecked": 9,
@@ -68,10 +69,10 @@
       "M03, M04 and M06 are catalog/framework modules; their detailed question banks and lesson libraries remain to be built.",
       "M01 is a curriculum taxonomy/framework, not a complete board-wise lesson bank. Current official syllabus alignment still requires source verification."
     ],
-    "lessonRecordsAdded": 140,
+    "lessonRecordsAdded": 150,
     "lessonIdsDuplicate": 0,
     "lessonBilingualFieldsMissing": 0,
-    "lessonPracticeAnswersChecked": 140
+    "lessonPracticeAnswersChecked": 150
   },
   "moduleInventory": {
     "M01": {
@@ -90,7 +91,7 @@
         "uniqueLessonIds": true,
         "reviewStatus": "draft-needs-teacher-review"
       },
-      "totalGrade1MathematicsLessons": 140,
+      "totalGrade1MathematicsLessons": 150,
       "grade1MathematicsGeometryBatch3": {
         "lessons": 10,
         "practiceItems": 10,
@@ -163,6 +164,13 @@
         "uniqueLessonIds": true,
         "reviewStatus": "draft-needs-teacher-review",
         "alignmentNote": "Introductory whole/half and fair-sharing readiness lessons; confirm grade-level placement against the selected board syllabus."
+      },
+      "grade1MathematicsMeasurementShapesSpatialReasoningBatch15": {
+        "lessons": 10,
+        "practiceItems": 10,
+        "uniqueLessonIds": true,
+        "reviewStatus": "draft-needs-teacher-review",
+        "alignmentNote": "Challenge/enrichment lessons; confirm grade-level placement and measurement conventions against the selected board syllabus."
       }
     },
     "M02": {

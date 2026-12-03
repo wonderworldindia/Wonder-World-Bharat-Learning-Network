@@ -12,12 +12,12 @@
       "q_hi": "जीवों में पोषण का मुख्य उद्देश्य क्या है?",
       "q_en": "What is the main purpose of nutrition?",
       "options": [
-        "ऊर्जा और पदार्थ प्राप्त करना",
         "केवल गति",
         "केवल उत्सर्जन",
+        "ऊर्जा और पदार्थ प्राप्त करना",
         "केवल प्रजनन"
       ],
-      "answer_index": 0,
+      "answer_index": 2,
       "explanation_hi": "पोषण ऊर्जा, वृद्धि और मरम्मत के लिए पदार्थ उपलब्ध कराता है।",
       "explanation_en": "Nutrition supplies materials for energy, growth and repair."
     },
@@ -28,12 +28,12 @@
       "q_hi": "प्रकाश संश्लेषण मुख्यतः किस कोशिकांग में होता है?",
       "q_en": "Photosynthesis mainly occurs in which organelle?",
       "options": [
-        "माइटोकॉन्ड्रिया",
         "क्लोरोप्लास्ट",
+        "माइटोकॉन्ड्रिया",
         "केंद्रक",
         "राइबोसोम"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "क्लोरोप्लास्ट में क्लोरोफिल प्रकाश ऊर्जा ग्रहण करता है।",
       "explanation_en": "Chlorophyll in chloroplasts captures light energy."
     },
@@ -44,12 +44,12 @@
       "q_hi": "पौधों में गैसों का आदान-प्रदान मुख्यतः किससे होता है?",
       "q_en": "Gas exchange in leaves mainly occurs through:",
       "options": [
-        "रंध्र",
         "जाइलम",
         "फ्लोएम",
-        "मूलरोम"
+        "मूलरोम",
+        "रंध्र"
       ],
-      "answer_index": 0,
+      "answer_index": 3,
       "explanation_hi": "रंध्र गैसों के आवागमन और वाष्पोत्सर्जन में सहायक हैं।",
       "explanation_en": "Stomata enable gas exchange and transpiration."
     },
@@ -77,11 +77,11 @@
       "q_en": "Where is bile produced?",
       "options": [
         "आमाशय",
-        "यकृत",
         "अग्न्याशय",
+        "यकृत",
         "छोटी आँत"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "यकृत पित्त बनाता है; पित्ताशय इसे संग्रहित करता है।",
       "explanation_en": "The liver produces bile; the gall bladder stores it."
     },
@@ -92,12 +92,12 @@
       "q_hi": "मानव में भोजन का अधिकांश अवशोषण कहाँ होता है?",
       "q_en": "Most absorption of digested food occurs in:",
       "options": [
+        "छोटी आँत",
         "मुख",
         "आमाशय",
-        "छोटी आँत",
         "बड़ी आँत"
       ],
-      "answer_index": 2,
+      "answer_index": 0,
       "explanation_hi": "छोटी आँत की दीर्घरोम संरचना अवशोषण क्षेत्र बढ़ाती है।",
       "explanation_en": "Villi in the small intestine increase absorptive surface area."
     },
@@ -109,11 +109,11 @@
       "q_en": "What mainly transports oxygen in blood?",
       "options": [
         "प्लेटलेट",
-        "हीमोग्लोबिन",
         "प्लाज्मा प्रोटीन",
-        "श्वेत रक्त कोशिका"
+        "श्वेत रक्त कोशिका",
+        "हीमोग्लोबिन"
       ],
-      "answer_index": 1,
+      "answer_index": 3,
       "explanation_hi": "लाल रक्त कोशिकाओं का हीमोग्लोबिन ऑक्सीजन बाँधता है।",
       "explanation_en": "Haemoglobin in red blood cells binds oxygen."
     },
@@ -141,11 +141,11 @@
       "q_en": "What is the main site of cellular respiration?",
       "options": [
         "क्लोरोप्लास्ट",
-        "माइटोकॉन्ड्रिया",
         "गॉल्जी तंत्र",
+        "माइटोकॉन्ड्रिया",
         "रिक्तिका"
       ],
-      "answer_index": 1,
+      "answer_index": 2,
       "explanation_hi": "माइटोकॉन्ड्रिया में वायवीय श्वसन से ATP बनता है।",
       "explanation_en": "Mitochondria generate ATP during aerobic respiration."
     },
@@ -156,12 +156,12 @@
       "q_hi": "वृक्क की संरचनात्मक एवं क्रियात्मक इकाई है—",
       "q_en": "The structural and functional unit of kidney is:",
       "options": [
-        "न्यूरॉन",
         "नेफ्रॉन",
+        "न्यूरॉन",
         "एल्वियोलस",
         "विलस"
       ],
-      "answer_index": 1,
+      "answer_index": 0,
       "explanation_hi": "नेफ्रॉन रक्त का निस्यंदन और मूत्र निर्माण करता है।",
       "explanation_en": "Nephrons filter blood and form urine."
     },

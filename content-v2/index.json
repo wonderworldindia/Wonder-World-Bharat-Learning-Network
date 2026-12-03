@@ -80,8 +80,15 @@
         "hi": "प्रवेश परीक्षा तैयारी"
       },
       "file": "modules/04-entrance-preparation.json",
-      "status": "planned",
-      "scope": []
+      "status": "published",
+      "scope": [
+        "jnvst-class-6",
+        "jnvst-class-9-lateral-entry",
+        "aissee-sainik-school",
+        "army-public-school",
+        "school-entrance-foundation",
+        "olympiad-foundation"
+      ]
     },
     {
       "id": "M05",

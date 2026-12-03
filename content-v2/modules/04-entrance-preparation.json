@@ -1,0 +1,375 @@
+{
+  "moduleId": "M04",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Entrance Preparation",
+    "hi": "प्रवेश परीक्षा तैयारी"
+  },
+  "description": {
+    "en": "Structured school-entry preparation tracks with class-specific learning areas, diagnostic planning and practice pathways. Official exam pattern, eligibility, dates and marks are not assumed; verify from the current exam authority notice.",
+    "hi": "कक्षा-विशिष्ट अध्ययन क्षेत्रों, प्रारंभिक मूल्यांकन और अभ्यास योजना के साथ प्रवेश परीक्षाओं की तैयारी। आधिकारिक परीक्षा पैटर्न, पात्रता, तिथियाँ और अंक वर्तमान अधिसूचना से जाँचे बिना निश्चित नहीं माने जाएँगे।"
+  },
+  "examTracks": [
+    {
+      "id": "ENT-JNVST-6",
+      "name": "Jawahar Navodaya Vidyalaya Selection Test — Class 6",
+      "hi": "जवाहर नवोदय विद्यालय चयन परीक्षा — कक्षा 6",
+      "target": "class-5-students",
+      "areas": [
+        "mental-ability-test",
+        "arithmetic-test",
+        "language-test"
+      ],
+      "officialPatternVerified": false
+    },
+    {
+      "id": "ENT-JNVST-9",
+      "name": "JNVST Lateral Entry — Class 9",
+      "hi": "नवोदय कक्षा 9 पार्श्व प्रवेश परीक्षा",
+      "target": "class-8-students",
+      "areas": [
+        "english",
+        "hindi",
+        "mathematics",
+        "general-science"
+      ],
+      "officialPatternVerified": false
+    },
+    {
+      "id": "ENT-AISSEE-6",
+      "name": "All India Sainik Schools Entrance Examination — Class 6",
+      "hi": "अखिल भारतीय सैनिक स्कूल प्रवेश परीक्षा — कक्षा 6",
+      "target": "class-5-students",
+      "areas": [
+        "mathematics",
+        "intelligence",
+        "language",
+        "general-knowledge"
+      ],
+      "officialPatternVerified": false
+    },
+    {
+      "id": "ENT-AISSEE-9",
+      "name": "AISSEE — Class 9",
+      "hi": "AISSEE — कक्षा 9",
+      "target": "class-8-students",
+      "areas": [
+        "mathematics",
+        "intelligence",
+        "english",
+        "general-science",
+        "social-science"
+      ],
+      "officialPatternVerified": false
+    },
+    {
+      "id": "ENT-APS",
+      "name": "Army Public School / AWES School Admission Preparation",
+      "hi": "आर्मी पब्लिक स्कूल प्रवेश तैयारी",
+      "target": "school-admission-as-per-school-notice",
+      "areas": [
+        "english",
+        "mathematics",
+        "reasoning",
+        "general-awareness",
+        "grade-level-subjects"
+      ],
+      "officialPatternVerified": false
+    },
+    {
+      "id": "ENT-OLYMPIAD",
+      "name": "School Olympiad Foundation",
+      "hi": "स्कूल ओलंपियाड आधार तैयारी",
+      "target": "classes-1-10",
+      "areas": [
+        "mathematics",
+        "science",
+        "english",
+        "logical-reasoning",
+        "general-knowledge"
+      ],
+      "officialPatternVerified": false
+    }
+  ],
+  "learningBlueprints": [
+    {
+      "id": "JNV6-MAT",
+      "examId": "ENT-JNVST-6",
+      "subject": "mental-ability-test",
+      "topics": [
+        "figure-matching",
+        "pattern-completion",
+        "series-completion",
+        "analogy",
+        "odd-one-out",
+        "space-visualisation",
+        "embedded-figures",
+        "mirror-images",
+        "paper-folding"
+      ],
+      "gradeBand": "class-5"
+    },
+    {
+      "id": "JNV6-ARI",
+      "examId": "ENT-JNVST-6",
+      "subject": "arithmetic-test",
+      "topics": [
+        "number-system",
+        "four-operations",
+        "factors-multiples",
+        "fractions",
+        "decimals",
+        "percentage",
+        "profit-loss",
+        "simple-interest",
+        "measurement",
+        "time-distance",
+        "geometry",
+        "perimeter-area"
+      ],
+      "gradeBand": "class-5"
+    },
+    {
+      "id": "JNV6-LANG",
+      "examId": "ENT-JNVST-6",
+      "subject": "language-test",
+      "topics": [
+        "reading-comprehension",
+        "vocabulary-in-context",
+        "sentence-understanding"
+      ],
+      "gradeBand": "class-5"
+    },
+    {
+      "id": "JNV9-MATH",
+      "examId": "ENT-JNVST-9",
+      "subject": "mathematics",
+      "topics": [
+        "number-system",
+        "rational-numbers",
+        "linear-equations",
+        "algebraic-identities",
+        "factorisation",
+        "squares-roots",
+        "cubes-roots",
+        "comparing-quantities",
+        "direct-inverse-proportion",
+        "mensuration",
+        "geometry",
+        "data-handling"
+      ],
+      "gradeBand": "class-8"
+    },
+    {
+      "id": "JNV9-SCI",
+      "examId": "ENT-JNVST-9",
+      "subject": "general-science",
+      "topics": [
+        "crop-production",
+        "microorganisms",
+        "synthetic-materials",
+        "metals-nonmetals",
+        "coal-petroleum",
+        "combustion-flame",
+        "conservation-plants-animals",
+        "cell-structure",
+        "reproduction",
+        "force-pressure",
+        "friction",
+        "sound",
+        "chemical-effects-current",
+        "natural-phenomena",
+        "light"
+      ],
+      "gradeBand": "class-8"
+    },
+    {
+      "id": "JNV9-ENG",
+      "examId": "ENT-JNVST-9",
+      "subject": "english",
+      "topics": [
+        "reading-comprehension",
+        "grammar",
+        "vocabulary",
+        "sentence-structure",
+        "writing-basics"
+      ],
+      "gradeBand": "class-8"
+    },
+    {
+      "id": "JNV9-HIN",
+      "examId": "ENT-JNVST-9",
+      "subject": "hindi",
+      "topics": [
+        "अपठित-गद्यांश",
+        "व्याकरण",
+        "शब्द-भंडार",
+        "वाक्य-रचना",
+        "लेखन-कौशल"
+      ],
+      "gradeBand": "class-8"
+    },
+    {
+      "id": "AISSEE-MATH",
+      "examId": "ENT-AISSEE-6",
+      "subject": "mathematics",
+      "topics": [
+        "number-system",
+        "fractions",
+        "decimals",
+        "percentage",
+        "ratio",
+        "geometry",
+        "measurement",
+        "time",
+        "money",
+        "data-handling"
+      ],
+      "gradeBand": "class-5"
+    },
+    {
+      "id": "AISSEE9-MATH",
+      "examId": "ENT-AISSEE-9",
+      "subject": "mathematics",
+      "topics": [
+        "number-system",
+        "algebra",
+        "geometry",
+        "mensuration",
+        "commercial-mathematics",
+        "statistics"
+      ],
+      "gradeBand": "class-8"
+    }
+  ],
+  "preparationWorkflow": [
+    {
+      "step": 1,
+      "title": {
+        "en": "Confirm the current notification",
+        "hi": "वर्तमान अधिसूचना की पुष्टि करें"
+      },
+      "actions": [
+        "check official exam authority website",
+        "confirm class and age eligibility",
+        "confirm subjects, marks and duration",
+        "note application and examination dates"
+      ]
+    },
+    {
+      "step": 2,
+      "title": {
+        "en": "Diagnostic assessment",
+        "hi": "प्रारंभिक मूल्यांकन"
+      },
+      "actions": [
+        "grade-level baseline test",
+        "subject-wise accuracy",
+        "time-per-question",
+        "identify prerequisite gaps"
+      ]
+    },
+    {
+      "step": 3,
+      "title": {
+        "en": "Concept learning",
+        "hi": "अवधारणा आधारित अध्ययन"
+      },
+      "actions": [
+        "short bilingual lesson",
+        "worked examples",
+        "visual explanation where useful",
+        "guided practice"
+      ]
+    },
+    {
+      "step": 4,
+      "title": {
+        "en": "Practice and revision",
+        "hi": "अभ्यास एवं पुनरावृत्ति"
+      },
+      "actions": [
+        "topic-wise question sets",
+        "spaced revision",
+        "mistake notebook",
+        "weekly mixed test"
+      ]
+    },
+    {
+      "step": 5,
+      "title": {
+        "en": "Mock examination",
+        "hi": "मॉक परीक्षा"
+      },
+      "actions": [
+        "timed mock based on verified pattern",
+        "score and accuracy report",
+        "weak-topic remediation",
+        "final revision plan"
+      ]
+    }
+  ],
+  "questionBankRules": {
+    "idPattern": "M04-{EXAM}-{SUBJECT}-{TOPIC}-{SEQUENCE}",
+    "requiredFields": [
+      "id",
+      "examId",
+      "grade",
+      "subject",
+      "topic",
+      "question",
+      "options",
+      "correctOption",
+      "explanation",
+      "difficulty",
+      "language",
+      "source",
+      "reviewStatus"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "both"
+    ],
+    "difficulty": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "duplicateCheck": [
+      "normalized-question",
+      "answer",
+      "learning-objective",
+      "diagram-description"
+    ],
+    "imageQuestions": "Store image asset reference and accessible text description; do not use image-only questions without an equivalent accessible prompt."
+  },
+  "officialVerification": {
+    "requiredFor": [
+      "eligibility",
+      "age-limit",
+      "exam-date",
+      "application-window",
+      "question-count",
+      "marks",
+      "duration",
+      "negative-marking",
+      "official-syllabus"
+    ],
+    "statusValues": [
+      "unverified",
+      "under-review",
+      "verified"
+    ],
+    "rule": "Mark verified only after checking the current official notification for the relevant examination year. Record official source URL, notice date and checked date."
+  },
+  "qualityGates": [
+    "Do not conflate JNVST Class 6 with Class 9 lateral entry.",
+    "Do not conflate AISSEE Class 6 and Class 9 syllabus or exam pattern.",
+    "Do not call Army Public School admission a single uniform national exam without checking the specific school's notice.",
+    "Keep school-board curriculum mapping distinct from entrance-exam scope.",
+    "All bilingual questions must have equivalent meaning and matching correct answers.",
+    "No duplicate question IDs or repeated questions within the same exam track."
+  ],
+  "status": "framework-published; full question banks are to be added in subsequent batches"
+}

@@ -66,6 +66,7 @@ function openModule(id){
  const m=loaded.find(x=>x.id===id);if(!m)return;const d=m.data;
  let body='<div class="eyebrow">'+esc(id)+'</div><h2>'+esc(title(m))+'</h2><p>'+esc(pick(d.description))+'</p><div class="meta">Content file: '+esc(m.file)+'</div>';
  if(d.learningUnits){body+='<h3>Learning units & topics</h3>';for(const u of d.learningUnits)body+='<p><b>'+esc(pick(u.title))+'</b>: '+(u.topics||[]).map(t=>esc(pick(t.name))).join(" • ")+'</p>';}
+ if(d.lessonBatches?.length){body+='<h3>Available lesson batches</h3>'+d.lessonBatches.map(b=>'<p><b>'+esc(b.grade)+' • '+esc(b.lessonCount)+' lessons</b> — '+esc(b.status)+'<br><a class="btn" target="_blank" rel="noopener" href="./lesson-banks/'+esc(b.batchId)+'.json">Open lesson batch JSON</a></p>').join("");}
  if(d.examCatalog)body+='<h3>Exam catalog</h3><p>'+d.examCatalog.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';
  if(d.examTracks)body+='<h3>Entrance tracks</h3><p>'+d.examTracks.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';
  if(d.programmeCatalog)body+='<h3>Programmes</h3><p>'+d.programmeCatalog.map(x=>esc(pick(x.title)||x.name?.en||x.id)).join(" • ")+'</p>';

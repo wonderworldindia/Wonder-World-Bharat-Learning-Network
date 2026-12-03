@@ -39,3 +39,10 @@ The current app is not modified in this foundation commit. Integrate each module
 - The main homepage navigation now includes **Content V2 Library**.
 - The portal reads the registry and module JSON files directly; it does not replace or alter the existing learner app data.
 - The 29 starter questions passed structural checks and have balanced answer-key positions, but remain in draft/needs-review status until teacher/editorial source verification is completed.
+
+ 
+## First detailed lesson batch
+
+- `lesson-banks/M01-G01-MATH-NS-B001.json` adds 10 bilingual Grade 1 Mathematics lessons for Number Sense & Numeration, each with an objective, explanation, example, practice task and answer.
+- The batch is linked from the Academic Foundation module and exposed in the Content V2 portal.
+- All lessons are original teacher-created drafts and require teacher review before formal classroom or assessment use.

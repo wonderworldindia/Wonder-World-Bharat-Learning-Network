@@ -60,3 +60,10 @@ The current app is not modified in this foundation commit. Integrate each module
 - `lesson-banks/M01-G01-MATH-GE-B003.json` adds 10 bilingual Grade 1 lessons on 2D shapes, sides and corners, solid shapes, position words, comparing length and weight, and repeating shape patterns.
 - The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
 - The three Grade 1 Mathematics batches now contain 30 lessons and 30 practice items. All are teacher-created drafts requiring teacher review.
+
+
+## Fourth detailed lesson batch
+
+- `lesson-banks/M01-G01-MATH-MT-B004.json` adds 10 bilingual Grade 1 lessons on non-standard units, centimetres, metres, capacity, litres, days, months, o'clock time, Indian coins and simple money addition.
+- The batch is registered in Academic Foundation and appears in the Content V2 portal's lesson-batch list.
+- The four Grade 1 Mathematics batches now contain 40 lessons and 40 practice items. All remain teacher-created drafts requiring teacher review.

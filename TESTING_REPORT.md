@@ -1,23 +1,21 @@
-# WONDER WORLD – BHARAT LEARNING NETWORK (V4.0.0)
+# WONDER WORLD – BHARAT LEARNING NETWORK (V4.1.0)
 ## Audit & Feature Testing Report
 
-### Summary
-- **Audit Scope:** Inspected uploaded V1, V2, V3 (`index.html`, `manifest.json`, `sw.js`, `README.md`, `VERSION_HISTORY.md`) and visual asset `icon.svg`.
-- **Execution Environment:** Static code inspection, JSON/HTML/JS syntax & handler verification in Python (headless browser / live Android Chrome / physical print output were not executed in this sandbox).
+### Audit scope
+Reviewed the main `index.html`, `manifest.json`, root service worker, icon, documentation, JNVST Class 9 app folder and Dhanushree app folder through the connected GitHub repository.
 
-### Feature-by-Feature Status
-
-| Feature / Check | Status | Notes |
+### Findings and changes in V4.1.0
+| Area | Result | Notes |
 |---|---|---|
-| V1 / V2 / V3 Archive Preservation | **PASS** | Original V1 and V2 files plus V3 baseline preserved in `Version_Archive/`. |
-| `manifest.json` JSON Schema & PWA Fields | **PASS** | Valid JSON (`id`, `name`, `short_name`, `start_url`, `scope`, `display: standalone`, `icons`). |
-| `sw.js` Same-Origin Cache & Activation Logic | **PASS** | Caches `./`, `./index.html`, `./manifest.json`, `./icon.svg` and cleans older `wonder-world-bharat-` caches. |
-| HTML & JS Syntax / Handler Integrity | **PASS** | All `onclick` handlers map to defined functions; `escapeHTML` protects dynamic strings in views. |
-| Bilingual Toggle (`EN / हिन्दी`) & Dark/Light Theme | **PASS** | Code & state transitions verified; requires live browser click check for visual rendering. |
-| Course Catalog Search, Category & Board Filters | **PASS** | Filter logic verified across approved courses (`School Education`, `Government Exams`, `Future Skills & AI`). |
-| Lesson Player, Bookmarks, Completion & MCQ Check | **PASS** | State updates and `localStorage` persistence (`WW_BHARAT_PLATFORM_STATE_V4`) verified in code. |
-| CBT Mock Test Simulator & Negative Marking | **PASS** | Supports `+2/-0.50`, `+4/-1.00`, and `+1/0.00` patterns and records attempts to profile history. |
-| Rapid Revision Vault & Daily Planner / Streak | **PASS** | Formula checklist and local-date streak claim/planner task CRUD verified in code. |
-| AI Pilot Generator, Review Queue & JSON Backup/Import | **PASS** | Duplicate topic+board guard, approval workflow, and JSON export/import validation verified. |
-| Live Browser Console Errors & Network Offline Test | **NOT TESTED** | No live headless/mobile browser runtime available in sandbox; verify in Chrome DevTools / Android Chrome. |
-| Browser TTS Voice Output & Physical Print Layout | **NOT TESTED** | `window.speechSynthesis` and `window.print()` wired; audio playback and print pagination require a real browser. |
+| Main entry point | PASS (static) | Root `index.html` exists and the JNVST featured link targets its folder entry point. |
+| PWA metadata | PASS (static) | Main manifest has name, scope, start URL, standalone display and icon declaration. |
+| Service worker | PASS (static) | Same-origin app-shell cache; cache namespace bumped for this release. |
+| Install experience | IMPROVED (static) | Added native `beforeinstallprompt` flow and browser-menu fallback guidance. |
+| Accessibility | IMPROVED (static) | Added keyboard-visible skip-to-content link; existing focus-visible styles retained. |
+| Offline status | IMPROVED (static) | Online/offline status feedback; offline availability is correctly limited to cached resources. |
+| Local learner data | REVIEW | Data is browser-local; users should export JSON backups before clearing storage or changing devices. |
+| Repository documentation | FIXED | Corrected archive paths; snapshots are in repository root, not a `Version_Archive/` directory. |
+| JNVST Class 9 app | PRESENT (static) | Folder contains app HTML, manifest, service worker, icon and question JSON. |
+
+### Verification limits
+This is a repository/static-code audit. A live browser session, Android installation prompt, iOS Add-to-Home-Screen flow, actual offline reload, screen-reader test, audio output and physical print pagination were not executed here. Do not treat those as device-tested passes.

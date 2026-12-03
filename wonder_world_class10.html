@@ -95,7 +95,7 @@ let STATE={view:"chapters",ch:1,tab:"MCQ",page:1,qIdx:0,xp:store.get("ww_xp",0),
 const DATA_CACHE={};
 async function loadChapterQuestions(chId){
   if(DATA_CACHE[chId]) return DATA_CACHE[chId];
-  const candidates=[`chapter_${String(chId).padStart(2,"0")}.json`,`data/chapter_${String(chId).padStart(2,"0")}.json`];
+  const file=`chapter_${String(chId).padStart(2,"0")}.json`;\n  const candidates=[`/Wonder-World-Bharat-Learning-Network/${file}`,file,`data/${file}`];
   for(const path of candidates){
     try{
       const res=await fetch(path,{cache:"no-store"});
@@ -106,7 +106,7 @@ async function loadChapterQuestions(chId){
     }catch(e){}
   }
   try{
-    const res=await fetch("wonder_world_class10_all_6500_questions.json",{cache:"no-store"});
+    const res=await fetch("/Wonder-World-Bharat-Learning-Network/wonder_world_class10_all_6500_questions.json",{cache:"no-store"});
     if(res.ok){
       const master=await res.json();
       const chapter=(master.chapters||[]).find(c=>Number(c.chapter_id)===Number(chId));
@@ -134,7 +134,7 @@ async function render(){
   if(STATE.view==="chapters"){
     const ch=CHAPTERS.find(c=>c[0]===STATE.ch);
     const allQuestions=await getChapterQuestions(STATE.ch);
-    const qs=allQuestions.filter(x=>x.cat===STATE.tab || (STATE.tab==="BOARD" && x.cat.includes("BOARD")));
+    if(!allQuestions.length){main.innerHTML=`<div class="card"><h2>⚠️ Question data could not be loaded</h2><p>Chapter ${STATE.ch} data file was not found at the published site path.</p><p>Refresh the page. If the problem continues, check GitHub Pages file paths.</p><button class="btn btn-solid" onclick="location.reload()">Retry loading</button></div>`;return;}\n    const qs=allQuestions.filter(x=>x.cat===STATE.tab || (STATE.tab==="BOARD" && x.cat.includes("BOARD")));
     const perPage=20;
     const totalPages=Math.max(1,Math.ceil(qs.length/perPage));
     const slice=qs.slice((STATE.page-1)*perPage,STATE.page*perPage);

@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#2563eb" />
+<meta name="application-name" content="JNVST Class 9 — Wonder World" />
+<link rel="manifest" href="./manifest.json" />
+<link rel="icon" href="./app-icon.svg" type="image/svg+xml" />
 <title>JNVST Class 9 — Microorganisms & Food Preservation | 500 MCQs | Wonder World</title>
 <style>
   :root {
@@ -531,6 +535,7 @@
       </div>
     </div>
     <div class="toolbar">
+      <button class="tool-btn" id="btnInstallApp" type="button" hidden>⬇ Install App</button>
       <select id="langSelect" class="tool-select" title="Select Language Mode">
         <option value="BOTH">Lang: Both (EN + HI)</option>
         <option value="EN">Lang: English</option>
@@ -1073,6 +1078,40 @@ function launchCelebration() {
     else ctx.clearRect(0, 0, canvas.width, canvas.height);
   }
   animate();
+}
+
+
+// PWA install support — shown only when the browser offers installation.
+let deferredInstallPrompt = null;
+const installAppButton = document.getElementById("btnInstallApp");
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  if (installAppButton) {
+    installAppButton.hidden = false;
+    installAppButton.textContent = "⬇ Install JNVST App";
+  }
+});
+if (installAppButton) {
+  installAppButton.addEventListener("click", async () => {
+    if (!deferredInstallPrompt) {
+      alert("To install: open the browser menu and choose 'Install app' or 'Add to Home screen'.");
+      return;
+    }
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    installAppButton.hidden = true;
+  });
+}
+window.addEventListener("appinstalled", () => {
+  if (installAppButton) installAppButton.hidden = true;
+});
+// Register the app-scoped offline worker.
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(err => console.warn("Offline install setup:", err));
+  });
 }
 
 renderSlide();

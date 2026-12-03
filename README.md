@@ -48,3 +48,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 12: `content-v2/lesson-banks/M01-G01-MATH-OY-B012.json` — 10 bilingual Olympiad-foundation lessons on number order, hidden totals, changing patterns, equal sums, shape sequences, comparison clues and number/shape riddles.
 - Grade 1 Mathematics lesson inventory in this sequence: **120 lessons across 12 batches**. Lessons are teacher-created drafts pending teacher review and official syllabus alignment checks.
+
+- Batch 13: `content-v2/lesson-banks/M01-G01-MATH-NO-B013.json` — 10 bilingual lessons on flexible addition, splitting numbers, counting-up subtraction, inverse checks, three-addend sums, missing subtrahends and two-step stories.
+- Grade 1 Mathematics lesson inventory in this sequence: **130 lessons across 13 batches**. Lessons are teacher-created drafts pending teacher review and official syllabus alignment checks.

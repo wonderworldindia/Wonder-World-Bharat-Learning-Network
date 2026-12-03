@@ -39,3 +39,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 ## Content V2 — Grade 1 Mathematics lesson batches
 - Batch 09: `content-v2/lesson-banks/M01-G01-MATH-MT2-B009.json` — 10 bilingual practice lessons on estimating and comparing measurements, choosing tools, duration, half-past time, calendar dates, coin combinations, change and shopping totals.
 - Grade 1 Mathematics lesson inventory in this sequence: **90 lessons across 9 batches**. Lessons are original teacher-created drafts and remain pending teacher review; structural checks do not certify board-wise syllabus alignment.
+
+- Batch 10: `content-v2/lesson-banks/M01-G01-MATH-MIX-B010.json` — 10 bilingual real-life application lessons combining number stories, equal sharing, addition/subtraction, shapes, measurement, time, shopping and picture graphs.
+- Grade 1 Mathematics lesson inventory in this sequence: **100 lessons across 10 batches**. Lessons remain teacher-created drafts pending teacher review and official syllabus alignment checks.

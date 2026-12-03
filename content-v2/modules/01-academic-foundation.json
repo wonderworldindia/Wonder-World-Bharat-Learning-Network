@@ -584,6 +584,15 @@
       "topicId": "MATH-04",
       "lessonCount": 10,
       "status": "draft-needs-teacher-review"
+    },
+    {
+      "batchId": "M01-G01-MATH-MT-B004",
+      "file": "../lesson-banks/M01-G01-MATH-MT-B004.json",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-04",
+      "lessonCount": 10,
+      "status": "draft-needs-teacher-review"
     }
   ]
 }

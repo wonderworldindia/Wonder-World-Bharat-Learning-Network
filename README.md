@@ -54,3 +54,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 14: `content-v2/lesson-banks/M01-G01-MATH-FR-B014.json` — 10 bilingual introductory lessons on whole and parts, equal/unequal parts, halves, folding, fair sharing and picture-based fraction recognition.
 - Grade 1 Mathematics lesson inventory in this sequence: **140 lessons across 14 batches**. Batch 14 is introductory readiness content; confirm its grade placement against the selected board syllabus before formal adoption. All lessons remain teacher-review pending.
+
+- Batch 15: `content-v2/lesson-banks/M01-G01-MATH-SR-B015.json` — 10 bilingual measurement, shape and spatial-reasoning challenge lessons.
+- Grade 1 Mathematics lesson inventory in this sequence: **150 lessons across 15 batches**. Batch 15 is challenge/enrichment content; confirm grade placement and measurement conventions against the selected board syllabus. All lessons remain teacher-review pending.

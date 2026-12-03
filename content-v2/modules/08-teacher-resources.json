@@ -1,0 +1,422 @@
+{
+  "moduleId": "M08",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Teacher Resources",
+    "hi": "शिक्षक संसाधन"
+  },
+  "description": {
+    "en": "A practical bilingual resource framework for lesson planning, worksheets, classroom activities, assessment, learner support and parent communication.",
+    "hi": "पाठ योजना, वर्कशीट, कक्षा गतिविधियों, मूल्यांकन, विद्यार्थी सहायता और अभिभावक संवाद के लिए व्यावहारिक द्विभाषी संसाधन ढाँचा।"
+  },
+  "resourceCatalog": [
+    {
+      "id": "TR-01",
+      "title": {
+        "en": "Lesson Plans",
+        "hi": "पाठ योजनाएँ"
+      },
+      "formats": [
+        "daily",
+        "weekly",
+        "unit",
+        "project-based"
+      ],
+      "fields": [
+        "grade",
+        "subject",
+        "topic",
+        "learning-outcomes",
+        "prior-knowledge",
+        "teaching-materials",
+        "lesson-steps",
+        "assessment",
+        "differentiation",
+        "homework"
+      ]
+    },
+    {
+      "id": "TR-02",
+      "title": {
+        "en": "Worksheets & Practice Sheets",
+        "hi": "वर्कशीट एवं अभ्यास पत्र"
+      },
+      "formats": [
+        "practice",
+        "revision",
+        "remedial",
+        "enrichment"
+      ],
+      "fields": [
+        "grade",
+        "subject",
+        "topic",
+        "instructions",
+        "questions",
+        "answer-key",
+        "difficulty",
+        "marks"
+      ]
+    },
+    {
+      "id": "TR-03",
+      "title": {
+        "en": "Notes & Teaching Aids",
+        "hi": "नोट्स एवं शिक्षण सामग्री"
+      },
+      "formats": [
+        "concept-notes",
+        "one-liners",
+        "visual-organisers",
+        "flashcards",
+        "board-work"
+      ],
+      "fields": [
+        "learning-objective",
+        "key-concepts",
+        "examples",
+        "vocabulary",
+        "misconceptions",
+        "recap"
+      ]
+    },
+    {
+      "id": "TR-04",
+      "title": {
+        "en": "Classroom Activities",
+        "hi": "कक्षा गतिविधियाँ"
+      },
+      "formats": [
+        "group-work",
+        "discussion",
+        "experiment",
+        "role-play",
+        "math-games",
+        "reading-circle"
+      ],
+      "fields": [
+        "objective",
+        "materials",
+        "grouping",
+        "steps",
+        "safety",
+        "reflection"
+      ]
+    },
+    {
+      "id": "TR-05",
+      "title": {
+        "en": "Assessment Rubrics",
+        "hi": "मूल्यांकन रूब्रिक"
+      },
+      "formats": [
+        "observation",
+        "project",
+        "oral-reading",
+        "written-work",
+        "practical"
+      ],
+      "fields": [
+        "criteria",
+        "performance-levels",
+        "evidence",
+        "feedback",
+        "next-steps"
+      ]
+    },
+    {
+      "id": "TR-06",
+      "title": {
+        "en": "Student Progress & Report Cards",
+        "hi": "विद्यार्थी प्रगति एवं रिपोर्ट कार्ड"
+      },
+      "formats": [
+        "subject-progress",
+        "skills-profile",
+        "attendance-summary",
+        "term-report"
+      ],
+      "fields": [
+        "student-local-id",
+        "grade",
+        "term",
+        "learning-evidence",
+        "strengths",
+        "support-needs",
+        "teacher-comments"
+      ]
+    },
+    {
+      "id": "TR-07",
+      "title": {
+        "en": "Remedial & Enrichment Plans",
+        "hi": "उपचारात्मक एवं उन्नत अध्ययन योजना"
+      },
+      "formats": [
+        "small-group-support",
+        "individual-practice",
+        "challenge-tasks"
+      ],
+      "fields": [
+        "diagnostic-evidence",
+        "target-skill",
+        "intervention",
+        "practice-frequency",
+        "review-date",
+        "progress-evidence"
+      ]
+    },
+    {
+      "id": "TR-08",
+      "title": {
+        "en": "Parent Communication",
+        "hi": "अभिभावक संवाद"
+      },
+      "formats": [
+        "meeting-agenda",
+        "progress-note",
+        "home-support-guide",
+        "school-notice"
+      ],
+      "fields": [
+        "purpose",
+        "date",
+        "student-context-minimised",
+        "strengths",
+        "action-items",
+        "contact-channel"
+      ]
+    },
+    {
+      "id": "TR-09",
+      "title": {
+        "en": "Teacher Professional Development",
+        "hi": "शिक्षक व्यावसायिक विकास"
+      },
+      "formats": [
+        "reflection",
+        "peer-observation",
+        "micro-training",
+        "digital-skills"
+      ],
+      "fields": [
+        "competency",
+        "goal",
+        "activity",
+        "evidence",
+        "reflection",
+        "follow-up"
+      ]
+    },
+    {
+      "id": "TR-10",
+      "title": {
+        "en": "Classroom Management",
+        "hi": "कक्षा प्रबंधन"
+      },
+      "formats": [
+        "class-routines",
+        "inclusive-practices",
+        "positive-behaviour-support",
+        "time-management"
+      ],
+      "fields": [
+        "routine",
+        "expectations",
+        "inclusive-adjustments",
+        "reinforcement",
+        "review"
+      ]
+    }
+  ],
+  "lessonPlanTemplate": {
+    "templateId": "TPL-LESSON-001",
+    "fields": {
+      "lessonId": "Unique stable identifier",
+      "date": "YYYY-MM-DD",
+      "grade": "Class or grade",
+      "subject": "Subject name",
+      "topic": "Lesson topic",
+      "durationMinutes": "Positive integer",
+      "learningOutcomes": [
+        "Observable outcome 1",
+        "Observable outcome 2"
+      ],
+      "priorKnowledge": [
+        "Prerequisite concept"
+      ],
+      "materials": [
+        "Required teaching-learning materials"
+      ],
+      "introduction": "Engage and connect to prior learning",
+      "teachingSteps": [
+        {
+          "timeMinutes": 5,
+          "teacherAction": "Teacher facilitation",
+          "studentAction": "Learner participation",
+          "checkForUnderstanding": "Quick evidence check"
+        }
+      ],
+      "guidedPractice": "Supported practice",
+      "independentPractice": "Individual or group task",
+      "differentiation": {
+        "support": "Scaffold for learners needing support",
+        "core": "Expected grade-level task",
+        "extension": "Challenge task"
+      },
+      "assessment": "Evidence and criteria",
+      "homework": "Purposeful follow-up task",
+      "reflection": "What worked and what needs adjustment"
+    }
+  },
+  "worksheetTemplate": {
+    "templateId": "TPL-WORKSHEET-001",
+    "fields": [
+      "worksheetId",
+      "grade",
+      "subject",
+      "topic",
+      "language",
+      "instructions",
+      "sections",
+      "questions",
+      "marks",
+      "timeSuggested",
+      "answerKey",
+      "teacherNotes"
+    ],
+    "rules": [
+      "Keep question IDs stable.",
+      "Provide answer key separately from student-facing version.",
+      "Use age-appropriate instructions.",
+      "Ensure marks add up to the stated total.",
+      "Check all diagrams for readability and accessible text descriptions."
+    ]
+  },
+  "rubricTemplate": {
+    "templateId": "TPL-RUBRIC-001",
+    "performanceLevels": [
+      "beginning",
+      "developing",
+      "proficient",
+      "advanced"
+    ],
+    "criteriaExamples": [
+      "concept-understanding",
+      "accuracy",
+      "reasoning",
+      "communication",
+      "creativity",
+      "collaboration"
+    ],
+    "scoringRule": "Define observable evidence for each level; do not use vague labels without descriptors."
+  },
+  "sampleLessonPlan": {
+    "lessonId": "WW-LESSON-G05-MATH-FRACTIONS-001",
+    "grade": "5",
+    "subject": {
+      "en": "Mathematics",
+      "hi": "गणित"
+    },
+    "topic": {
+      "en": "Introduction to Fractions",
+      "hi": "भिन्न का परिचय"
+    },
+    "durationMinutes": 40,
+    "learningOutcomes": [
+      {
+        "en": "Represent a fraction as equal parts of a whole.",
+        "hi": "किसी पूर्ण वस्तु के बराबर भागों को भिन्न के रूप में दर्शाना।"
+      },
+      {
+        "en": "Identify numerator and denominator.",
+        "hi": "अंश और हर की पहचान करना।"
+      }
+    ],
+    "priorKnowledge": {
+      "en": "Learners can divide a shape into equal parts.",
+      "hi": "विद्यार्थी किसी आकृति को बराबर भागों में बाँट सकते हैं।"
+    },
+    "materials": [
+      "paper circles",
+      "fraction strips",
+      "board and markers"
+    ],
+    "teachingSteps": [
+      {
+        "timeMinutes": 5,
+        "stage": "engage",
+        "activity": {
+          "en": "Show a paper circle and fold it into two equal parts.",
+          "hi": "कागज के वृत्त को दो बराबर भागों में मोड़कर दिखाएँ।"
+        }
+      },
+      {
+        "timeMinutes": 10,
+        "stage": "explain",
+        "activity": {
+          "en": "Explain numerator and denominator using 1/2 and 1/4.",
+          "hi": "1/2 और 1/4 के उदाहरण से अंश और हर समझाएँ।"
+        }
+      },
+      {
+        "timeMinutes": 10,
+        "stage": "guided-practice",
+        "activity": {
+          "en": "Learners shade equal parts on fraction strips.",
+          "hi": "विद्यार्थी भिन्न पट्टियों में बराबर भागों को रंगें।"
+        }
+      },
+      {
+        "timeMinutes": 10,
+        "stage": "independent-practice",
+        "activity": {
+          "en": "Draw and label three fractions.",
+          "hi": "तीन भिन्नों के चित्र बनाकर उनके नाम लिखें।"
+        }
+      },
+      {
+        "timeMinutes": 5,
+        "stage": "exit-check",
+        "activity": {
+          "en": "Identify numerator and denominator in 3/5.",
+          "hi": "3/5 में अंश और हर पहचानें।"
+        }
+      }
+    ],
+    "assessment": {
+      "en": "Check correct equal partitioning and identification of numerator and denominator.",
+      "hi": "बराबर भाग बनाने तथा अंश और हर पहचानने की जाँच करें।"
+    },
+    "homework": {
+      "en": "Draw two everyday examples of fractions.",
+      "hi": "भिन्न के दो दैनिक जीवन के उदाहरण बनाइए।"
+    },
+    "reviewStatus": "teacher-created-sample-needs-review"
+  },
+  "teacherWorkflow": [
+    "Select grade, subject and topic.",
+    "Choose resource type and language.",
+    "Set learning outcome and learner level.",
+    "Generate draft resource using approved syllabus mapping.",
+    "Review factual accuracy, age appropriateness and accessibility.",
+    "Separate student copy from teacher answer key.",
+    "Record revision date and teacher approval."
+  ],
+  "privacyAndSafeguarding": [
+    "Use minimum necessary student information in records.",
+    "Do not store sensitive family, health or identity details in general classroom templates.",
+    "Share report cards and parent notes only through authorised school channels.",
+    "Use respectful, strengths-based language in feedback.",
+    "Provide reasonable accommodations and inclusive participation options."
+  ],
+  "qualityGates": [
+    "All worksheets must have checked answer keys and consistent marks.",
+    "Lesson outcomes must be measurable and aligned with activities.",
+    "Rubrics must use observable criteria.",
+    "Bilingual versions must preserve meaning.",
+    "Never fabricate student scores or progress evidence.",
+    "Keep school-specific policies and official board requirements clearly labelled and source-linked."
+  ],
+  "status": "resource-framework-published; templates and sample lesson plan included"
+}

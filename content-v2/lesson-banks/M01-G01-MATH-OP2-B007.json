@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-OP2-B007",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Addition & Subtraction Practice Mastery Batch 7",
+    "hi": "कक्षा 1 गणित — जोड़ एवं घटाव अभ्यास दक्षता बैच 7"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-OP2-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Addition Facts to 10",
+        "hi": "10 तक जोड़ के तथ्य"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Learn useful addition pairs that make totals up to 10. Practise recalling them quickly and accurately.",
+        "hi": "10 तक के योग बनाने वाले जोड़ के जोड़े सीखें। उन्हें जल्दी और सही याद करने का अभ्यास करें।"
+      },
+      "examples": [
+        {
+          "en": "2 + 3 = 5 and 4 + 1 = 5.",
+          "hi": "2 + 3 = 5 और 4 + 1 = 5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: 6 + 2 = __.",
+          "hi": "पूरा करें: 6 + 2 = __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "8",
+          "hi": "8"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Subtraction Facts from 10",
+        "hi": "10 तक घटाव के तथ्य"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Subtraction tells how many remain or the difference between two numbers.",
+        "hi": "घटाव बताता है कि कितने बचे या दो संख्याओं में कितना अंतर है।"
+      },
+      "examples": [
+        {
+          "en": "9 − 4 = 5.",
+          "hi": "9 − 4 = 5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Solve: 10 − 6 = __.",
+          "hi": "हल करें: 10 − 6 = __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "4",
+          "hi": "4"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Turnaround Addition",
+        "hi": "जोड़ में क्रम बदलना"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Changing the order of two numbers in addition does not change the total.",
+        "hi": "जोड़ में दो संख्याओं का क्रम बदलने से कुल योग नहीं बदलता।"
+      },
+      "examples": [
+        {
+          "en": "3 + 5 = 8 and 5 + 3 = 8.",
+          "hi": "3 + 5 = 8 और 5 + 3 = 8।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Complete: 2 + 7 = 7 + __.",
+          "hi": "पूरा करें: 2 + 7 = 7 + __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Related Addition and Subtraction",
+        "hi": "जोड़ और घटाव का संबंध"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Addition and subtraction are related. A fact family uses the same three numbers to make two addition and two subtraction facts.",
+        "hi": "जोड़ और घटाव आपस में जुड़े हैं। एक ही तीन संख्याओं से दो जोड़ और दो घटाव के तथ्य बनते हैं।"
+      },
+      "examples": [
+        {
+          "en": "For 3, 4 and 7: 3 + 4 = 7; 7 − 4 = 3.",
+          "hi": "3, 4 और 7 के लिए: 3 + 4 = 7; 7 − 4 = 3।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "If 5 + 2 = 7, then 7 − 5 = __.",
+          "hi": "यदि 5 + 2 = 7, तो 7 − 5 = __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2",
+          "hi": "2"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Missing Number in Addition",
+        "hi": "जोड़ में छूटी संख्या खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Use counting on or a known number pair to find the missing part of an addition sentence.",
+        "hi": "आगे गिनकर या जाने-पहचाने संख्या-जोड़े से जोड़ के वाक्य में छूटा भाग खोजें।"
+      },
+      "examples": [
+        {
+          "en": "4 + __ = 7, so the missing number is 3.",
+          "hi": "4 + __ = 7, इसलिए छूटी संख्या 3 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "6 + __ = 9. Find the missing number.",
+          "hi": "6 + __ = 9। छूटी संख्या ज्ञात करें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Missing Number in Subtraction",
+        "hi": "घटाव में छूटी संख्या खोजें"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Think about what number must be taken away, or count up from the answer to the starting number.",
+        "hi": "सोचें कि कितनी संख्या घटानी है, या उत्तर से शुरुआती संख्या तक आगे गिनें।"
+      },
+      "examples": [
+        {
+          "en": "8 − __ = 5, so the missing number is 3.",
+          "hi": "8 − __ = 5, इसलिए छूटी संख्या 3 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "9 − __ = 6. Find the missing number.",
+          "hi": "9 − __ = 6। छूटी संख्या ज्ञात करें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3",
+          "hi": "3"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Two-step Number Stories",
+        "hi": "दो चरणों वाली संख्या कहानियाँ"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Some stories need two steps. Read carefully, do the first operation, then use the result in the next step.",
+        "hi": "कुछ कहानियों में दो चरण होते हैं। ध्यान से पढ़ें, पहले संक्रिया करें और फिर मिले उत्तर का अगले चरण में उपयोग करें।"
+      },
+      "examples": [
+        {
+          "en": "You have 4 shells, find 2 more, then give away 1: 4 + 2 − 1 = 5.",
+          "hi": "आपके पास 4 सीपियाँ हैं, 2 और मिलीं, फिर 1 दे दी: 4 + 2 − 1 = 5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 5 birds. 2 arrive and then 1 flies away. How many remain?",
+          "hi": "5 पक्षी हैं। 2 और आते हैं, फिर 1 उड़ जाता है। कितने बचते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Checking Addition by Counting",
+        "hi": "गिनकर जोड़ की जाँच"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Check an addition answer by starting at one addend and counting on the other addend's steps.",
+        "hi": "जोड़ के उत्तर की जाँच के लिए एक संख्या से शुरू करके दूसरी संख्या जितने कदम आगे गिनें।"
+      },
+      "examples": [
+        {
+          "en": "For 5 + 3, count 6, 7, 8. The total is 8.",
+          "hi": "5 + 3 के लिए 6, 7, 8 गिनें। योग 8 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Check 4 + 2 by counting on. What is the total?",
+          "hi": "आगे गिनकर 4 + 2 की जाँच करें। योग कितना है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "6",
+          "hi": "6"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Choosing Add or Subtract",
+        "hi": "जोड़ या घटाव चुनना"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Words such as altogether or in all often suggest addition. Words such as left or remain often suggest subtraction. Read the whole story.",
+        "hi": "कुल या मिलाकर जैसे शब्द अक्सर जोड़ बताते हैं। बचे या शेष जैसे शब्द अक्सर घटाव बताते हैं। पूरी कहानी ध्यान से पढ़ें।"
+      },
+      "examples": [
+        {
+          "en": "There are 3 red pens and 2 blue pens. How many in all? Add: 3 + 2 = 5.",
+          "hi": "3 लाल और 2 नीली पेन हैं। कुल कितनी? जोड़ें: 3 + 2 = 5।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 7 sweets and 2 are eaten. Should you add or subtract to find how many are left?",
+          "hi": "7 मिठाइयाँ हैं और 2 खा ली गईं। बची मिठाइयाँ जानने के लिए जोड़ेंगे या घटाएँगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Subtract",
+          "hi": "घटाएँगे"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-OP2-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Mental Maths Mixed Review",
+        "hi": "मानसिक गणित मिश्रित अभ्यास"
+      },
+      "objectives": {
+        "en": [
+          "Strengthen addition and subtraction fluency within 10.",
+          "Choose and use a suitable strategy to solve a short problem."
+        ],
+        "hi": [
+          "10 तक जोड़ और घटाव में दक्षता बढ़ाना।",
+          "छोटी समस्या हल करने के लिए उपयुक्त तरीका चुनना और उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Use counting on, making ten, number facts and related operations to solve simple sums in your mind.",
+        "hi": "आगे गिनने, 10 बनाने, संख्या-तथ्यों और संबंधित संक्रियाओं से सरल सवाल मन में हल करें।"
+      },
+      "examples": [
+        {
+          "en": "For 7 + 3, make ten. For 10 − 2, take away two.",
+          "hi": "7 + 3 में 10 बनाएँ। 10 − 2 में से दो घटाएँ।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Solve mentally: 8 + 2 − 3 = __.",
+          "hi": "मन में हल करें: 8 + 2 − 3 = __।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "7",
+          "hi": "7"
+        }
+      ],
+      "difficulty": "easy",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original foundational mathematics lesson",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

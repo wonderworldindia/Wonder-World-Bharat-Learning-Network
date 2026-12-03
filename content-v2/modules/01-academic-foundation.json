@@ -556,5 +556,16 @@
     "Each single-answer MCQ must have one unambiguous correct answer and checked explanation.",
     "Hindi translation must preserve the concept and correct answer.",
     "Keep board-specific variations separate."
+  ],
+  "lessonBatches": [
+    {
+      "batchId": "M01-G01-MATH-NS-B001",
+      "file": "../lesson-banks/M01-G01-MATH-NS-B001.json",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "lessonCount": 10,
+      "status": "draft-needs-teacher-review"
+    }
   ]
 }

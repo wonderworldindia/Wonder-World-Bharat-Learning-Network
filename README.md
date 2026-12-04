@@ -63,3 +63,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 17: `content-v2/lesson-banks/M01-G01-MATH-PS-B017.json` — 10 bilingual lessons on translating stories into number sentences, choosing relevant information, adding groups, checking answers and explaining solution steps.
 - Grade 1 Mathematics lesson inventory in this sequence: **170 lessons across 17 batches**. Batch 17 is problem-solving enrichment content; confirm grade placement and progression against the selected board syllabus. All lessons remain teacher-review pending.
+
+- Batch 18: `content-v2/lesson-banks/M01-G01-MATH-NR-B018.json` — 10 bilingual lessons on representing numbers, matching pictures to numerals, checking number claims and explaining reasoning.
+- Grade 1 Mathematics lesson inventory in this sequence: **180 lessons across 18 batches**. Batch 18 is number-representation and reasoning enrichment; confirm grade placement and terminology against the selected board syllabus. All lessons remain teacher-review pending.

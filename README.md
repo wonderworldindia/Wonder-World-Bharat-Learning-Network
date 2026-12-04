@@ -57,3 +57,6 @@ Learner profiles, course completions, bookmarks, quiz/CBT history, revision mark
 
 - Batch 15: `content-v2/lesson-banks/M01-G01-MATH-SR-B015.json` — 10 bilingual measurement, shape and spatial-reasoning challenge lessons.
 - Grade 1 Mathematics lesson inventory in this sequence: **150 lessons across 15 batches**. Batch 15 is challenge/enrichment content; confirm grade placement and measurement conventions against the selected board syllabus. All lessons remain teacher-review pending.
+
+- Batch 16: `content-v2/lesson-banks/M01-G01-MATH-DH-B016.json` — 10 bilingual lessons on picture-chart reading, comparing groups, tally checks, estimating, sorting by clues and interpreting simple data.
+- Grade 1 Mathematics lesson inventory in this sequence: **160 lessons across 16 batches**. Batch 16 is data reasoning/enrichment content; confirm grade placement and chart conventions against the selected board syllabus. All lessons remain teacher-review pending.

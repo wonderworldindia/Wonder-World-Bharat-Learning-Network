@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-NR-B018",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-01",
+  "title": {
+    "en": "Grade 1 Mathematics — Number Representations & Clear Reasoning Batch 18",
+    "hi": "कक्षा 1 गणित — संख्या निरूपण एवं स्पष्ट तर्क बैच 18"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-NR-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Explain Your Counting",
+        "hi": "अपनी गिनती समझाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A good counting explanation tells how you kept track. You can point to each object once, move counted objects aside or arrange them in a line.",
+        "hi": "अच्छी गिनती की व्याख्या बताती है कि आपने गिनती का ध्यान कैसे रखा। आप प्रत्येक वस्तु की ओर एक बार संकेत कर सकते हैं, गिनी हुई वस्तुओं को अलग रख सकते हैं या उन्हें पंक्ति में सजा सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "To count a group of toys, place each toy in a row and say one number for each toy.",
+          "hi": "खिलौनों के समूह को गिनने के लिए हर खिलौने को पंक्ति में रखें और प्रत्येक के लिए एक संख्या बोलें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 7 buttons scattered on a table. Name one way to count them carefully.",
+          "hi": "मेज़ पर 7 बटन बिखरे हैं। उन्हें सावधानी से गिनने का एक तरीका बताइए।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Move each button into a counted group or arrange them in a row and count each once.",
+          "hi": "हर बटन को गिने हुए समूह में रखें या पंक्ति में सजाकर प्रत्येक को एक बार गिनें।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Show the Same Number in Two Ways",
+        "hi": "एक ही संख्या को दो तरीकों से दिखाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "The same number can be shown with objects, dots, fingers or a number symbol. Different pictures can represent the same amount.",
+        "hi": "एक ही संख्या को वस्तुओं, बिंदुओं, उँगलियों या संख्या-चिह्न से दिखाया जा सकता है। अलग-अलग चित्र एक ही मात्रा दर्शा सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "Five can be shown as five dots or as five counters.",
+          "hi": "पाँच को पाँच बिंदुओं या पाँच गिनती की वस्तुओं से दिखाया जा सकता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Show the number 4 using dots. How many dots will you draw?",
+          "hi": "4 संख्या को बिंदुओं से दिखाइए। आप कितने बिंदु बनाएँगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Four dots.",
+          "hi": "चार बिंदु।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Match a Picture to a Number",
+        "hi": "चित्र को संख्या से मिलाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Look at every object in the picture and count once. Match the picture to the numeral that names the total.",
+        "hi": "चित्र में प्रत्येक वस्तु को देखकर एक बार गिनें। चित्र को उस अंक से मिलाएँ जो कुल संख्या बताता है।"
+      },
+      "examples": [
+        {
+          "en": "A picture with six stars matches the numeral 6.",
+          "hi": "छह तारों वाला चित्र अंक 6 से मेल खाता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A picture shows 3 flowers. Which numeral matches the picture?",
+          "hi": "एक चित्र में 3 फूल हैं। कौन-सा अंक इस चित्र से मेल खाता है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3.",
+          "hi": "3।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Make a True Number Claim",
+        "hi": "सही संख्या-वाक्य बनाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A number claim tells something about numbers. Check it using objects or counting before deciding whether it is true.",
+        "hi": "संख्या-वाक्य संख्याओं के बारे में कोई बात बताता है। उसे सही मानने से पहले वस्तुओं या गिनती से जाँचें।"
+      },
+      "examples": [
+        {
+          "en": "The claim '4 is one more than 3' is true because 3 and one more make 4.",
+          "hi": "'4, 3 से एक अधिक है' यह कथन सही है क्योंकि 3 में एक जोड़ने पर 4 होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Is the claim '6 is smaller than 2' true or false?",
+          "hi": "क्या '6, 2 से छोटा है' कथन सही है या गलत?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "False. 6 is greater than 2.",
+          "hi": "गलत। 6, 2 से बड़ा है।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Change One Number to Fix a Claim",
+        "hi": "कथन सही करने के लिए एक संख्या बदलें"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "When a number claim is false, change one number so that the statement becomes true. Check the new statement by counting or comparing.",
+        "hi": "जब कोई संख्या-वाक्य गलत हो, तो एक संख्या बदलकर उसे सही बनाएँ। गिनती या तुलना करके नए वाक्य की जाँच करें।"
+      },
+      "examples": [
+        {
+          "en": "Change '2 is greater than 5' to '6 is greater than 5' by changing 2 to 6.",
+          "hi": "'2, 5 से बड़ा है' को सही करने के लिए 2 की जगह 6 लिखें: '6, 5 से बड़ा है।'"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Change one number to make this true: '3 is greater than 7.'",
+          "hi": "इस वाक्य को सही बनाने के लिए एक संख्या बदलें: '3, 7 से बड़ा है।'",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "For example, change 3 to 8: 8 is greater than 7.",
+          "hi": "उदाहरण के लिए, 3 की जगह 8 रखें: 8, 7 से बड़ा है।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Find Two Names for One Amount",
+        "hi": "एक मात्रा के दो नाम पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A quantity can be described in different ways. Count carefully to check whether two groups or pictures show the same amount.",
+        "hi": "एक मात्रा को अलग-अलग तरीकों से बताया जा सकता है। यह जाँचने के लिए ध्यान से गिनें कि दो समूह या चित्र समान मात्रा दिखाते हैं या नहीं।"
+      },
+      "examples": [
+        {
+          "en": "Four counters and four dots show the same amount, even though they look different.",
+          "hi": "चार गिनती की वस्तुएँ और चार बिंदु एक ही मात्रा दिखाते हैं, भले ही वे अलग दिखते हों।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Do 5 fingers and 5 dots show the same amount?",
+          "hi": "क्या 5 उँगलियाँ और 5 बिंदु एक ही मात्रा दिखाते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes, both show 5.",
+          "hi": "हाँ, दोनों 5 दिखाते हैं।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Choose a Helpful Number Picture",
+        "hi": "उपयोगी संख्या-चित्र चुनें"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A number picture should make the quantity easy to see. A neat row, small groups or a ten-frame can help you count and compare.",
+        "hi": "संख्या-चित्र ऐसा होना चाहिए जिससे मात्रा आसानी से दिखाई दे। साफ पंक्ति, छोटे समूह या दस-खाने वाला फ्रेम गिनने और तुलना करने में मदद कर सकता है।"
+      },
+      "examples": [
+        {
+          "en": "Five dots arranged in a neat row are easy to count one by one.",
+          "hi": "पाँच बिंदुओं को साफ पंक्ति में रखने से उन्हें एक-एक करके गिनना आसान होता है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You need to check whether a group has 6 objects. Which is easier to count: a neat row or a scattered pile?",
+          "hi": "आपको जाँचना है कि समूह में 6 वस्तुएँ हैं या नहीं। किसे गिनना आसान होगा: साफ पंक्ति या बिखरा हुआ ढेर?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "A neat row.",
+          "hi": "साफ पंक्ति।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Tell What Is the Same and What Is Different",
+        "hi": "समानता और अंतर बताएँ"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "When comparing two number pictures, first say what is the same, such as the total. Then say what is different, such as colour, shape or arrangement.",
+        "hi": "दो संख्या-चित्रों की तुलना करते समय पहले बताएँ कि क्या समान है, जैसे कुल संख्या। फिर बताएँ कि क्या अलग है, जैसे रंग, आकार या सजावट।"
+      },
+      "examples": [
+        {
+          "en": "Three red dots and three blue dots have the same number but different colours.",
+          "hi": "तीन लाल बिंदुओं और तीन नीले बिंदुओं की संख्या समान है, लेकिन रंग अलग हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "One card has 4 stars in a row. Another has 4 stars in a circle. What is the same?",
+          "hi": "एक कार्ड पर 4 तारे पंक्ति में हैं। दूसरे पर 4 तारे गोल रूप में हैं। दोनों में क्या समान है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Both cards show 4 stars.",
+          "hi": "दोनों कार्ड 4 तारे दिखाते हैं।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Use a Number to Check a Guess",
+        "hi": "अनुमान जाँचने के लिए संख्या का उपयोग करें"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A guess can be checked by counting or matching objects. Use the result to decide whether the guess was correct.",
+        "hi": "अनुमान की जाँच वस्तुओं को गिनकर या मिलाकर की जा सकती है। परिणाम देखकर तय करें कि अनुमान सही था या नहीं।"
+      },
+      "examples": [
+        {
+          "en": "If you guess there are 5 shells, count them. If you find 6, your guess was close but not exact.",
+          "hi": "यदि आप अनुमान लगाते हैं कि 5 सीपियाँ हैं, तो उन्हें गिनें। यदि 6 मिलें, तो आपका अनुमान करीब था, लेकिन बिल्कुल सही नहीं था।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You guess there are 4 blocks. You count and find 4. Was your guess correct?",
+          "hi": "आप अनुमान लगाते हैं कि 4 ब्लॉक हैं। गिनने पर 4 ही मिलते हैं। क्या आपका अनुमान सही था?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes, the guess was correct.",
+          "hi": "हाँ, अनुमान सही था।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-NR-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-01",
+      "title": {
+        "en": "Create a Clear Number Explanation",
+        "hi": "संख्या का स्पष्ट कारण बताएँ"
+      },
+      "objectives": {
+        "en": [
+          "Represent a number in more than one simple way and match pictures to numerals.",
+          "Check number claims and explain a result with a clear counting or comparison method."
+        ],
+        "hi": [
+          "एक संख्या को एक से अधिक सरल तरीकों से दिखाना और चित्रों को अंकों से मिलाना।",
+          "संख्या-वाक्यों की जाँच करना और गिनती या तुलना की स्पष्ट विधि से परिणाम समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A clear explanation uses a number, an action or a picture to support an answer. Say how you know, not only what the answer is.",
+        "hi": "स्पष्ट व्याख्या में उत्तर को समझाने के लिए संख्या, क्रिया या चित्र का उपयोग होता है। केवल उत्तर न बताएँ, बल्कि यह भी बताएँ कि आपको कैसे पता चला।"
+      },
+      "examples": [
+        {
+          "en": "If there are 2 red blocks and 2 blue blocks, say that there are 4 altogether because 2 and 2 make 4.",
+          "hi": "यदि 2 लाल और 2 नीले ब्लॉक हैं, तो बताएँ कि कुल 4 हैं क्योंकि 2 और 2 मिलकर 4 होते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 3 birds on a tree and 1 on the ground. Give a short explanation of the total.",
+          "hi": "पेड़ पर 3 पक्षी और ज़मीन पर 1 पक्षी है। कुल संख्या की छोटी-सी व्याख्या दीजिए।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "There are 4 birds altogether because 3 and 1 make 4.",
+          "hi": "कुल 4 पक्षी हैं क्योंकि 3 और 1 मिलकर 4 होते हैं।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original number representation and reasoning lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

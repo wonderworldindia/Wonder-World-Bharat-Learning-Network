@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-DH-B016",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-06",
+  "title": {
+    "en": "Grade 1 Mathematics — Data Detective & Logical Counting Batch 16",
+    "hi": "कक्षा 1 गणित — आँकड़ा जासूस एवं तार्किक गिनती बैच 16"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-DH-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Read a Three-Column Picture Chart",
+        "hi": "तीन-स्तंभ वाले चित्र-चार्ट को पढ़ें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "A picture chart can show different groups in separate columns. Read the group label first, then count the pictures in that column. Check whether each picture stands for one object or more.",
+        "hi": "चित्र-चार्ट में अलग-अलग समूहों को अलग स्तंभों में दिखाया जा सकता है। पहले समूह का नाम पढ़ें, फिर उस स्तंभ में चित्र गिनें। यह भी देखें कि प्रत्येक चित्र एक वस्तु दर्शाता है या उससे अधिक।"
+      },
+      "examples": [
+        {
+          "en": "A chart shows 3 mango pictures and 5 apple pictures. There are 5 apples shown.",
+          "hi": "एक चार्ट में आम के 3 चित्र और सेब के 5 चित्र हैं। उसमें 5 सेब दिखाए गए हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A chart shows 4 birds, 2 cats and 3 dogs. How many cats are shown?",
+          "hi": "एक चार्ट में 4 पक्षी, 2 बिल्लियाँ और 3 कुत्ते हैं। कितनी बिल्लियाँ दिखाई गई हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2 cats.",
+          "hi": "2 बिल्लियाँ।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Find How Many More",
+        "hi": "कितने अधिक हैं पता करें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "To find how many more one group has than another, match the objects one by one. Count the objects left without a partner.",
+        "hi": "यह जानने के लिए कि एक समूह में दूसरे से कितनी अधिक वस्तुएँ हैं, वस्तुओं को एक-एक करके जोड़ी में मिलाएँ। जिन वस्तुओं की जोड़ी नहीं बनती, उन्हें गिनें।"
+      },
+      "examples": [
+        {
+          "en": "If one row has 6 dots and another has 4, two dots are left unmatched. The difference is 2.",
+          "hi": "यदि एक पंक्ति में 6 बिंदु और दूसरी में 4 हैं, तो दो बिंदुओं की जोड़ी नहीं बनेगी। अंतर 2 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 7 red counters and 5 blue counters. How many more red counters are there?",
+          "hi": "7 लाल गिनती की वस्तुएँ और 5 नीली गिनती की वस्तुएँ हैं। लाल वस्तुएँ कितनी अधिक हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2 more red counters.",
+          "hi": "2 लाल वस्तुएँ अधिक।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Find How Many Fewer",
+        "hi": "कितने कम हैं पता करें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "The group with fewer objects has a smaller count. Compare two groups by matching objects one by one and counting the unmatched objects in the larger group.",
+        "hi": "जिस समूह में वस्तुएँ कम होंगी, उसकी संख्या छोटी होगी। दो समूहों की तुलना वस्तुओं को एक-एक करके मिलाकर करें और बड़े समूह में बची वस्तुएँ गिनें।"
+      },
+      "examples": [
+        {
+          "en": "If 3 stars are matched with 5 moons, two moons remain unmatched. There are 2 fewer stars.",
+          "hi": "यदि 3 तारों को 5 चाँदों से जोड़ा जाए, तो दो चाँद बिना जोड़ी के बचेंगे। तारे 2 कम हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A basket has 4 pears and 6 plums. How many fewer pears are there than plums?",
+          "hi": "एक टोकरी में 4 नाशपाती और 6 आलूबुखारे हैं। आलूबुखारों की तुलना में नाशपाती कितनी कम हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "2 fewer pears.",
+          "hi": "2 नाशपाती कम।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Make a Tally Carefully",
+        "hi": "सही तरीके से टैली बनाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "A tally mark records one item at a time. Keep marks in small groups so they are easy to count. Count the marks again to check the total.",
+        "hi": "टैली का एक निशान एक वस्तु को दर्शाता है। निशानों को छोटे समूहों में रखें ताकि उन्हें गिनना आसान हो। कुल संख्या जाँचने के लिए निशान फिर से गिनें।"
+      },
+      "examples": [
+        {
+          "en": "When counting four books, draw four separate tally marks.",
+          "hi": "चार किताबें गिनते समय टैली के चार अलग-अलग निशान बनाएँ।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You count 5 pencils. How many tally marks should you make?",
+          "hi": "आप 5 पेंसिल गिनते हैं। आपको टैली के कितने निशान बनाने चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5 tally marks.",
+          "hi": "5 टैली निशान।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Choose a Good Counting Strategy",
+        "hi": "गिनने का सही तरीका चुनें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "When many objects are scattered, move each counted object into a separate group or point to each object once. This helps avoid counting an object twice or missing one.",
+        "hi": "जब बहुत-सी वस्तुएँ बिखरी हों, तो गिनी हुई प्रत्येक वस्तु को अलग समूह में रखें या हर वस्तु की ओर केवल एक बार संकेत करें। इससे किसी वस्तु को दो बार गिनने या छोड़ने से बचेंगे।"
+      },
+      "examples": [
+        {
+          "en": "Arrange scattered buttons in a line and touch each one once as you count.",
+          "hi": "बिखरे हुए बटनों को एक पंक्ति में रखें और गिनते समय हर बटन को एक बार छुएँ।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Why should you move or point to each object only once while counting?",
+          "hi": "गिनते समय प्रत्येक वस्तु को केवल एक बार हटाना या उसकी ओर संकेत करना क्यों चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "To avoid counting the same object twice or missing an object.",
+          "hi": "एक ही वस्तु को दो बार गिनने या किसी वस्तु को छोड़ देने से बचने के लिए।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Predict and Then Check",
+        "hi": "पहले अनुमान लगाएँ, फिर जाँचें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "An estimate is a sensible guess made before counting. After estimating, count the objects to see whether your guess was close.",
+        "hi": "अनुमान गिनने से पहले लगाया गया समझदारी भरा अंदाज़ा है। अनुमान लगाने के बाद वस्तुएँ गिनें और देखें कि आपका अंदाज़ा कितना सही था।"
+      },
+      "examples": [
+        {
+          "en": "Look at a small pile of about ten blocks, estimate the number, then count to check.",
+          "hi": "लगभग दस ब्लॉकों के छोटे ढेर को देखकर संख्या का अनुमान लगाएँ, फिर गिनकर जाँचें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You estimate that a group has about 8 shells. After counting, you find 9. Was your estimate close?",
+          "hi": "आप अनुमान लगाते हैं कि समूह में लगभग 8 सीपियाँ हैं। गिनने पर 9 मिलती हैं। क्या आपका अनुमान करीब था?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yes, it was close.",
+          "hi": "हाँ, अनुमान करीब था।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Find the Missing Count",
+        "hi": "छूटी हुई संख्या पता करें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "A total can be split into two groups. If you know the total and one group, count on from the known group or take it away from the total to find the missing group.",
+        "hi": "कुल संख्या को दो समूहों में बाँटा जा सकता है। यदि कुल और एक समूह की संख्या पता हो, तो ज्ञात समूह से आगे गिनें या कुल में से उसे घटाकर दूसरा समूह पता करें।"
+      },
+      "examples": [
+        {
+          "en": "There are 8 toys. If 3 are cars, the other 5 are not cars.",
+          "hi": "कुल 8 खिलौने हैं। यदि 3 कारें हैं, तो बाकी 5 कार नहीं हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 9 children. 4 are wearing caps. How many are not wearing caps?",
+          "hi": "कुल 9 बच्चे हैं। 4 ने टोपी पहनी है। कितने बच्चों ने टोपी नहीं पहनी है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5 children.",
+          "hi": "5 बच्चे।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Sort by Two Clues",
+        "hi": "दो संकेतों के आधार पर छाँटें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Objects can be sorted using two clues, one after the other. First use one clue, then sort each group using the second clue.",
+        "hi": "वस्तुओं को एक के बाद एक दो संकेतों के आधार पर छाँटा जा सकता है। पहले एक संकेत का उपयोग करें, फिर बने प्रत्येक समूह को दूसरे संकेत से छाँटें।"
+      },
+      "examples": [
+        {
+          "en": "Sort blocks by colour first, then sort the red blocks by size.",
+          "hi": "पहले ब्लॉकों को रंग के आधार पर छाँटें, फिर लाल ब्लॉकों को आकार के आधार पर छाँटें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You have big red, small red and big blue buttons. Which two clues can sort them into clear groups?",
+          "hi": "आपके पास बड़े लाल, छोटे लाल और बड़े नीले बटन हैं। उन्हें स्पष्ट समूहों में छाँटने के लिए कौन-से दो संकेत उपयोग कर सकते हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Colour and size.",
+          "hi": "रंग और आकार।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Spot a Data Mistake",
+        "hi": "आँकड़ों में गलती पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "A chart should match the objects counted. Check each group label and recount its objects. If the written number and the objects do not match, correct the chart.",
+        "hi": "चार्ट में गिनी गई वस्तुओं की सही जानकारी होनी चाहिए। प्रत्येक समूह का नाम देखें और वस्तुओं को फिर से गिनें। यदि लिखी संख्या और वस्तुओं की संख्या मेल न खाए, तो चार्ट ठीक करें।"
+      },
+      "examples": [
+        {
+          "en": "A row shows 4 stars but is labelled 5. Recount and correct the label to 4.",
+          "hi": "एक पंक्ति में 4 तारे हैं, लेकिन उसके सामने 5 लिखा है। फिर से गिनें और नाम के सामने 4 लिखें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A picture row has 6 balls, but the label says 4. What should you do?",
+          "hi": "चित्र की एक पंक्ति में 6 गेंदें हैं, लेकिन नाम के सामने 4 लिखा है। आपको क्या करना चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Count again and correct the label to 6.",
+          "hi": "फिर से गिनें और संख्या 6 कर दें।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-DH-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-06",
+      "title": {
+        "en": "Tell a Story from the Data",
+        "hi": "आँकड़ों से कहानी बताएँ"
+      },
+      "objectives": {
+        "en": [
+          "Read, compare and check simple groups of data using objects, tally marks and picture charts.",
+          "Use counting strategies, estimates and clues to explain simple data observations."
+        ],
+        "hi": [
+          "वस्तुओं, टैली निशानों और चित्र-चार्ट से सरल आँकड़ों को पढ़ना, तुलना करना और जाँचना।",
+          "सरल आँकड़ों के बारे में बताने के लिए गिनती की विधियों, अनुमानों और संकेतों का उपयोग करना।"
+        ]
+      },
+      "content": {
+        "en": "Data can answer simple questions about groups. Use the counts to describe what is most, least, equal or different. Say only what the chart shows.",
+        "hi": "आँकड़ों से समूहों के बारे में सरल प्रश्नों के उत्तर मिल सकते हैं। सबसे अधिक, सबसे कम, बराबर या अलग संख्या बताने के लिए गिनती का उपयोग करें। केवल वही बताएँ जो चार्ट में दिखाया गया है।"
+      },
+      "examples": [
+        {
+          "en": "A class chart shows 8 children like drawing and 3 like singing. More children like drawing.",
+          "hi": "कक्षा के चार्ट में 8 बच्चों को चित्र बनाना और 3 बच्चों को गाना पसंद है। अधिक बच्चों को चित्र बनाना पसंद है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A chart shows 2 children choose red, 2 choose green and 5 choose yellow. Which colour is chosen by the most children?",
+          "hi": "एक चार्ट में 2 बच्चे लाल, 2 हरा और 5 पीला रंग चुनते हैं। सबसे अधिक बच्चों ने कौन-सा रंग चुना?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Yellow.",
+          "hi": "पीला।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics data reasoning lessons",
+        "lastReviewed": "2026-12-03",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "batchId": "M01-G01-MATH-PS-B017",
+  "moduleId": "M01",
+  "grade": "1",
+  "subjectId": "mathematics",
+  "topicId": "MATH-02",
+  "title": {
+    "en": "Grade 1 Mathematics — Number Patterns & Problem-Solving Skills Batch 17",
+    "hi": "कक्षा 1 गणित — संख्या तर्क एवं समस्या-समाधान कौशल बैच 17"
+  },
+  "lessonCount": 10,
+  "lessons": [
+    {
+      "id": "WW-G01-MATH-PS-0001",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Read a Number Sentence as a Story",
+        "hi": "संख्या-वाक्य को कहानी की तरह पढ़ें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A number sentence can describe what happens in a short story. The plus sign can show that groups are put together, while the minus sign can show that some are taken away.",
+        "hi": "संख्या-वाक्य किसी छोटी कहानी में हुई घटना बता सकता है। जोड़ का चिह्न समूहों को मिलाना दिखा सकता है, जबकि घटाव का चिह्न कुछ वस्तुओं को अलग करना दिखा सकता है।"
+      },
+      "examples": [
+        {
+          "en": "The sentence 4 + 2 = 6 can describe four birds joining two more birds.",
+          "hi": "4 + 2 = 6 वाक्य यह बता सकता है कि चार पक्षियों के साथ दो और पक्षी आ गए।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Which story matches 5 − 2 = 3: 5 mangoes with 2 more added, or 5 mangoes with 2 eaten?",
+          "hi": "5 − 2 = 3 से कौन-सी कहानी मेल खाती है: 5 आमों में 2 और जोड़ना, या 5 आमों में से 2 खा लेना?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "5 mangoes with 2 eaten.",
+          "hi": "5 आमों में से 2 खा लेना।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0002",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Match a Story to an Equation",
+        "hi": "कहानी को गणितीय वाक्य से मिलाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "First decide whether the story joins groups, takes some away or compares amounts. Then choose the number sentence that shows the action.",
+        "hi": "पहले तय करें कि कहानी में समूह जोड़े जा रहे हैं, कुछ वस्तुएँ हटाई जा रही हैं या मात्राओं की तुलना हो रही है। फिर उस क्रिया को दिखाने वाला संख्या-वाक्य चुनें।"
+      },
+      "examples": [
+        {
+          "en": "There are 3 red balloons and 4 blue balloons together. The matching sentence is 3 + 4 = 7.",
+          "hi": "3 लाल और 4 नीले गुब्बारे एक साथ हैं। इससे मेल खाने वाला वाक्य 3 + 4 = 7 है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Ravi has 8 cards and gives away 3. Which operation should the story use?",
+          "hi": "रवि के पास 8 कार्ड हैं और वह 3 दे देता है। कहानी में कौन-सी क्रिया होगी?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Subtraction.",
+          "hi": "घटाव।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0003",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find the Information You Need",
+        "hi": "ज़रूरी जानकारी पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A story may include details that are not needed to answer its question. Identify the question first, then use only the numbers and facts that help answer it.",
+        "hi": "कहानी में कुछ ऐसी बातें भी हो सकती हैं जिनकी प्रश्न का उत्तर देने के लिए ज़रूरत नहीं होती। पहले प्रश्न पहचानें, फिर केवल उन्हीं संख्याओं और तथ्यों का उपयोग करें जो उत्तर में मदद करते हैं।"
+      },
+      "examples": [
+        {
+          "en": "A box has 5 green crayons and 2 yellow crayons. The box is blue. To find the total crayons, the box colour is not needed.",
+          "hi": "एक डिब्बे में 5 हरे और 2 पीले क्रेयॉन हैं। डिब्बा नीला है। कुल क्रेयॉन जानने के लिए डिब्बे का रंग ज़रूरी नहीं है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Mina has 4 pencils and 3 erasers. Her bag is red. How many pencils does she have? Which detail is not needed?",
+          "hi": "मीना के पास 4 पेंसिल और 3 रबर हैं। उसका बैग लाल है। उसके पास कितनी पेंसिल हैं? कौन-सी जानकारी ज़रूरी नहीं है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "She has 4 pencils; the bag colour is not needed.",
+          "hi": "उसके पास 4 पेंसिल हैं; बैग का रंग ज़रूरी नहीं है।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0004",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Add Three Small Groups",
+        "hi": "तीन छोटे समूहों को जोड़ें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "When three groups are combined, add two groups first and then add the third. You may choose the order that makes counting easier.",
+        "hi": "तीन समूहों को मिलाते समय पहले दो समूह जोड़ें और फिर तीसरा समूह जोड़ें। गिनती आसान बनाने के लिए आप जोड़ने का क्रम चुन सकते हैं।"
+      },
+      "examples": [
+        {
+          "en": "2 shells, 3 shells and 4 shells make 9 shells altogether.",
+          "hi": "2 सीपियाँ, 3 सीपियाँ और 4 सीपियाँ मिलाकर कुल 9 सीपियाँ होती हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A child collects 2 leaves, then 4 leaves, then 3 leaves. How many leaves are there altogether?",
+          "hi": "एक बच्चा पहले 2 पत्तियाँ, फिर 4 पत्तियाँ और फिर 3 पत्तियाँ इकट्ठी करता है। कुल कितनी पत्तियाँ हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "9 leaves.",
+          "hi": "9 पत्तियाँ।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0005",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Compare Two Story Totals",
+        "hi": "दो कहानियों के कुल की तुलना करें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Solve each small story to find its total. Then compare the two totals to decide which is greater or whether they are equal.",
+        "hi": "दोनों छोटी कहानियों का कुल निकालें। फिर दोनों कुलों की तुलना करके तय करें कि कौन बड़ा है या दोनों बराबर हैं।"
+      },
+      "examples": [
+        {
+          "en": "A basket with 3 apples and 2 oranges has 5 fruits. A basket with 4 apples and 1 orange also has 5 fruits.",
+          "hi": "3 सेब और 2 संतरे वाली टोकरी में 5 फल हैं। 4 सेब और 1 संतरे वाली टोकरी में भी 5 फल हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "Box A has 2 red balls and 3 blue balls. Box B has 4 red balls and 2 blue balls. Which box has more balls?",
+          "hi": "डिब्बा A में 2 लाल और 3 नीली गेंदें हैं। डिब्बा B में 4 लाल और 2 नीली गेंदें हैं। किस डिब्बे में अधिक गेंदें हैं?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Box B has 6 balls; Box A has 5.",
+          "hi": "डिब्बा B में 6 गेंदें हैं; डिब्बा A में 5।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0006",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Find a Number That Makes It True",
+        "hi": "सही संख्या चुनकर वाक्य पूरा करें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A number sentence with a blank can be solved by trying a number and checking whether both sides show the same total. Use counting objects if needed.",
+        "hi": "खाली स्थान वाले संख्या-वाक्य को हल करने के लिए कोई संख्या रखकर जाँचें कि दोनों ओर का कुल समान है या नहीं। ज़रूरत हो तो वस्तुओं से गिनें।"
+      },
+      "examples": [
+        {
+          "en": "For 3 + blank = 5, the missing number is 2 because 3 and 2 make 5.",
+          "hi": "3 + खाली स्थान = 5 में छूटी संख्या 2 है, क्योंकि 3 और 2 मिलकर 5 बनाते हैं।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "What number makes 4 + □ = 7 true?",
+          "hi": "कौन-सी संख्या 4 + □ = 7 को सही बनाती है?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "3.",
+          "hi": "3।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0007",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Check an Answer with Objects",
+        "hi": "वस्तुओं से उत्तर की जाँच करें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "After solving a number story, model it with counters, fingers or drawings. Check that the model shows the same total as your answer.",
+        "hi": "संख्या-कहानी हल करने के बाद गिनती की वस्तुओं, उँगलियों या चित्रों से उसे दिखाएँ। जाँचें कि चित्र में भी आपके उत्तर जितना ही कुल है।"
+      },
+      "examples": [
+        {
+          "en": "For 6 − 2, show six counters and remove two. Four counters should remain.",
+          "hi": "6 − 2 के लिए छह गिनती की वस्तुएँ रखें और दो हटा दें। चार वस्तुएँ बचनी चाहिए।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "You solve 5 + 3 = 8. How can you check the answer using counters?",
+          "hi": "आप 5 + 3 = 8 हल करते हैं। गिनती की वस्तुओं से उत्तर कैसे जाँचेंगे?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Make a group of 5 and a group of 3, join them and count 8.",
+          "hi": "5 का एक समूह और 3 का एक समूह बनाएँ, दोनों मिलाएँ और 8 गिनें।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0008",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Spot an Answer That Is Too Large",
+        "hi": "बहुत बड़ा उत्तर पहचानें"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "Estimate the likely size of an answer before accepting it. If a small group is joined to another small group, the total should not suddenly be much larger than both groups together.",
+        "hi": "उत्तर स्वीकार करने से पहले उसके संभावित आकार का अनुमान लगाएँ। यदि एक छोटे समूह में दूसरा छोटा समूह जोड़ा जाए, तो कुल संख्या दोनों समूहों से बहुत अधिक नहीं होनी चाहिए।"
+      },
+      "examples": [
+        {
+          "en": "Adding 2 to 3 gives 5, so an answer of 15 is too large.",
+          "hi": "3 में 2 जोड़ने पर 5 होता है, इसलिए 15 बहुत बड़ा उत्तर है।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A child adds 2 and 4 and writes 14. Is 14 a sensible answer? Why?",
+          "hi": "एक बच्चा 2 और 4 जोड़कर 14 लिखता है। क्या 14 उचित उत्तर है? क्यों?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "No. The total should be 6, not 14.",
+          "hi": "नहीं। कुल 6 होना चाहिए, 14 नहीं।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0009",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Make a Question from a Number Picture",
+        "hi": "संख्या-चित्र से प्रश्न बनाएँ"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A picture can show groups and quantities. Look carefully at what is shown, then ask a question that can be answered using the picture.",
+        "hi": "चित्र में समूह और उनकी संख्याएँ दिखाई जा सकती हैं। चित्र को ध्यान से देखकर ऐसा प्रश्न बनाएँ जिसका उत्तर उसी चित्र से मिल सके।"
+      },
+      "examples": [
+        {
+          "en": "A picture shows 3 kites and 2 balls. You can ask, 'How many toys are shown altogether?'",
+          "hi": "एक चित्र में 3 पतंगें और 2 गेंदें हैं। आप पूछ सकते हैं, 'कुल कितने खिलौने दिखाए गए हैं?'"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "A picture shows 4 ducks in a pond and 1 duck on the grass. Write one question that can be answered using these numbers.",
+          "hi": "एक चित्र में तालाब में 4 बत्तखें और घास पर 1 बत्तख है। इन संख्याओं से उत्तर दिया जा सकने वाला एक प्रश्न लिखें।",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Example: How many ducks are there altogether?",
+          "hi": "उदाहरण: कुल कितनी बत्तखें हैं?"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    },
+    {
+      "id": "WW-G01-MATH-PS-0010",
+      "grade": "1",
+      "subjectId": "mathematics",
+      "topicId": "MATH-02",
+      "title": {
+        "en": "Explain the Steps in Order",
+        "hi": "हल के चरण क्रम से बताएँ"
+      },
+      "objectives": {
+        "en": [
+          "Translate simple everyday situations into number sentences and solve them.",
+          "Choose useful information, check answers and explain problem-solving steps."
+        ],
+        "hi": [
+          "दैनिक जीवन की सरल परिस्थितियों को संख्या-वाक्यों में बदलकर हल करना।",
+          "ज़रूरी जानकारी चुनना, उत्तर जाँचना और समस्या हल करने के चरण समझाना।"
+        ]
+      },
+      "content": {
+        "en": "A clear solution has steps in a sensible order. Say what you know, what you need to find, which action you use and how you check the result.",
+        "hi": "स्पष्ट हल में चरण सही क्रम में होते हैं। बताएँ कि आपको क्या पता है, क्या पता करना है, कौन-सी क्रिया करनी है और परिणाम की जाँच कैसे करेंगे।"
+      },
+      "examples": [
+        {
+          "en": "For 7 birds with 2 flying away, first notice there are 7, then take away 2, and finally count 5 remaining.",
+          "hi": "7 पक्षियों में से 2 उड़ जाएँ, तो पहले 7 पहचानें, फिर 2 हटाएँ और अंत में बचे 5 पक्षी गिनें।"
+        }
+      ],
+      "practice": [
+        {
+          "id": "P1",
+          "en": "There are 6 cups on a table. 2 are taken away. What should you do first to solve the story?",
+          "hi": "मेज़ पर 6 कप हैं। उनमें से 2 हटा दिए जाते हैं। कहानी हल करने के लिए सबसे पहले क्या करना चाहिए?",
+          "type": "short-answer"
+        }
+      ],
+      "answers": [
+        {
+          "practiceId": "P1",
+          "en": "Identify the starting number: 6 cups.",
+          "hi": "शुरुआती संख्या पहचानें: 6 कप।"
+        }
+      ],
+      "difficulty": "easy-to-medium",
+      "language": "both",
+      "review": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World original mathematics problem-solving lessons",
+        "lastReviewed": "2026-12-04",
+        "verified": false,
+        "status": "teacher-review-pending"
+      }
+    }
+  ]
+}

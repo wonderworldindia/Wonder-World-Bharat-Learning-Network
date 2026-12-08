@@ -477,6 +477,128 @@
         "verified": false
       },
       "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-ORGANIZATIONS-0279",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-WORLD-ORGANIZATIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which organization is responsible for international public health?",
+        "hi": "अंतरराष्ट्रीय सार्वजनिक स्वास्थ्य के लिए कौन-सा संगठन काम करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "WHO",
+            "hi": "WHO"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "FIFA",
+            "hi": "FIFA"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "UNESCO",
+            "hi": "UNESCO"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "UNICEF",
+            "hi": "UNICEF"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The World Health Organization (WHO) coordinates international public-health work.",
+        "hi": "विश्व स्वास्थ्य संगठन स्वास्थ्य संबंधी अंतरराष्ट्रीय कार्य करता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q279",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-ORGANIZATIONS-0280",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-WORLD-ORGANIZATIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which organization works for children's welfare around the world?",
+        "hi": "दुनिया भर में बच्चों के कल्याण के लिए कौन-सा संगठन काम करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "UNICEF",
+            "hi": "UNICEF"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "FIFA",
+            "hi": "FIFA"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "WTO",
+            "hi": "WTO"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "NASA",
+            "hi": "NASA"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "UNICEF works to protect children's rights and support their health, education and well-being.",
+        "hi": "यूनिसेफ बच्चों के स्वास्थ्य, शिक्षा और अधिकारों के लिए काम करता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q280",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
     }
   ],
   "qualityGates": [

@@ -4137,6 +4137,128 @@
         "verified": false
       },
       "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0299",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-INDIA-NATIONAL-SYMBOLS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the national river of India?",
+        "hi": "भारत की राष्ट्रीय नदी कौन-सी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Yamuna",
+            "hi": "यमुना"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Ganga",
+            "hi": "गंगा"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Brahmaputra",
+            "hi": "ब्रह्मपुत्र"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Godavari",
+            "hi": "गोदावरी"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Ganga was declared the National River of India in 2008.",
+        "hi": "गंगा को 2008 में भारत की राष्ट्रीय नदी घोषित किया गया था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q299",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0300",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-INDIA-NATIONAL-SYMBOLS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the national motto of India?",
+        "hi": "भारत का राष्ट्रीय आदर्श वाक्य क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Jai Hind",
+            "hi": "जय हिंद"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Satyameva Jayate",
+            "hi": "सत्यमेव जयते"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Vande Mataram",
+            "hi": "वंदे मातरम्"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Inquilab Zindabad",
+            "hi": "इंकलाब जिंदाबाद"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Satyameva Jayate is the national motto of India.",
+        "hi": "सत्यमेव जयते भारत का राष्ट्रीय आदर्श वाक्य है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q300",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
     }
   ],
   "qualityGates": [

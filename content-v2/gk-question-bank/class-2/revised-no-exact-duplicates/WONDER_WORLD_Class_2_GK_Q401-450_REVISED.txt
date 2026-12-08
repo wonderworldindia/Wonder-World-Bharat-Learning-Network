@@ -201,11 +201,14 @@ A. Contents  B. Cover  C. Bookmark  D. Title
 Answer: A. Contents
 Explanation: The contents page lists chapters or topics and their page numbers. विषय-सूची में अध्यायों या विषयों के नाम और पृष्ठ संख्या होती है।
 
-Q436. Which punctuation mark is used at the end of a question? प्रश्न के अंत में कौन-सा विराम चिह्न लगाया जाता है?
-A. Question mark  B. Full stop  C. Comma  D. Colon
-Answer: A. Question mark
-Explanation: A question mark is placed at the end of a direct question. सीधे प्रश्न के अंत में प्रश्नवाचक चिह्न लगाया जाता है।
-
+Q436. Which punctuation mark is used to show a strong feeling?
+किसी तीव्र भावना को दिखाने के लिए कौन-सा विराम चिह्न लगाया जाता है?
+A. Exclamation mark / विस्मयादिबोधक चिह्न
+B. Comma / अल्पविराम
+C. Full stop / पूर्ण विराम
+D. Question mark / प्रश्नवाचक चिह्न
+Answer: A. Exclamation mark / विस्मयादिबोधक चिह्न
+Explanation: An exclamation mark is used after words that show strong feelings. तीव्र भावना दिखाने वाले शब्दों के बाद विस्मयादिबोधक चिह्न लगाया जाता है।
 Q437. Which letter comes after M in the English alphabet? अंग्रेज़ी वर्णमाला में M के बाद कौन-सा अक्षर आता है?
 A. N  B. L  C. O  D. P
 Answer: A. N

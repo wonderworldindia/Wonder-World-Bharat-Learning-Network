@@ -154,13 +154,13 @@ D. Crow / कौआ
 Answer: B. Ostrich / शुतुरमुर्ग
 Explanation: The ostrich lays the largest eggs of any living bird. / शुतुरमुर्ग वर्तमान में जीवित पक्षियों में सबसे बड़े अंडे देता है।
 
-Q170. Which Indian state is famous for the Hornbill Festival? / हॉर्नबिल उत्सव किस भारतीय राज्य में प्रसिद्ध है?
-A. Nagaland / नागालैंड
-B. Haryana / हरियाणा
-C. Rajasthan / राजस्थान
-D. Kerala / केरल
-Answer: A. Nagaland / नागालैंड
-Explanation: The Hornbill Festival is a major cultural festival of Nagaland. / हॉर्नबिल उत्सव नागालैंड का एक प्रमुख सांस्कृतिक उत्सव है।
+Q170. Which Indian state is home to the Ziro Music Festival? / ज़ीरो संगीत उत्सव किस भारतीय राज्य में आयोजित होता है?
+A. Arunachal Pradesh / अरुणाचल प्रदेश
+B. Bihar / बिहार
+C. Goa / गोवा
+D. Haryana / हरियाणा
+Answer: A. Arunachal Pradesh / अरुणाचल प्रदेश
+Explanation: The Ziro Music Festival is held in the Ziro Valley of Arunachal Pradesh. / ज़ीरो संगीत उत्सव अरुणाचल प्रदेश की ज़ीरो घाटी में आयोजित होता है।
 
 Q171. Which instrument shows direction? / दिशा बताने वाला यंत्र कौन-सा है?
 A. Thermometer / थर्मामीटर
@@ -194,13 +194,13 @@ D. Esc / एस्केप
 Answer: C. Spacebar / स्पेसबार
 Explanation: The spacebar inserts a blank space while typing. / टाइप करते समय स्पेसबार खाली जगह देता है।
 
-Q175. Which is the largest hot desert in the world? / विश्व का सबसे बड़ा गर्म मरुस्थल कौन-सा है?
+Q175. Which desert lies across parts of Mongolia and northern China? / मंगोलिया और उत्तरी चीन के कुछ भागों में कौन-सा मरुस्थल फैला है?
 A. Thar / थार
-B. Sahara / सहारा
-C. Gobi / गोबी
+B. Gobi / गोबी
+C. Sahara / सहारा
 D. Kalahari / कालाहारी
-Answer: B. Sahara / सहारा
-Explanation: The Sahara is the world's largest hot desert. / सहारा विश्व का सबसे बड़ा गर्म मरुस्थल है।
+Answer: B. Gobi / गोबी
+Explanation: The Gobi Desert stretches across southern Mongolia and northern China. / गोबी मरुस्थल दक्षिणी मंगोलिया और उत्तरी चीन में फैला हुआ है।
 
 Q176. Which imaginary line divides Earth into the Eastern and Western Hemispheres? / कौन-सी काल्पनिक रेखा पृथ्वी को पूर्वी और पश्चिमी गोलार्धों में बाँटती है?
 A. Equator / भूमध्य रेखा
@@ -266,13 +266,13 @@ D. Charminar / चारमीनार
 Answer: B. Taj Mahal / ताजमहल
 Explanation: The Taj Mahal is a famous monument in Agra, Uttar Pradesh. / ताजमहल उत्तर प्रदेश के आगरा में स्थित प्रसिद्ध स्मारक है।
 
-Q184. Which planet is known as the Red Planet? / किस ग्रह को लाल ग्रह कहा जाता है?
-A. Venus / शुक्र
-B. Mars / मंगल
-C. Jupiter / बृहस्पति
-D. Neptune / वरुण
-Answer: B. Mars / मंगल
-Explanation: Mars is called the Red Planet because iron-rich dust gives its surface a reddish appearance. / लौह-युक्त धूल के कारण मंगल की सतह लाल दिखाई देती है, इसलिए इसे लाल ग्रह कहते हैं।
+Q184. Which planet rotates almost on its side? / कौन-सा ग्रह लगभग अपनी करवट पर घूमता है?
+A. Earth / पृथ्वी
+B. Uranus / अरुण
+C. Venus / शुक्र
+D. Mars / मंगल
+Answer: B. Uranus / अरुण
+Explanation: Uranus has an extreme axial tilt, so it rotates almost on its side. / अरुण ग्रह का अक्षीय झुकाव बहुत अधिक है, इसलिए यह लगभग करवट लेकर घूमता है।
 
 Q185. Which liquid is essential for the survival of living beings? / जीवों के जीवित रहने के लिए कौन-सा तरल पदार्थ आवश्यक है?
 A. Petrol / पेट्रोल

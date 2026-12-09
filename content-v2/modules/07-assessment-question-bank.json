@@ -1218,28 +1218,58 @@
       "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
       "questionType": "mcq-single",
       "stem": {
-        "en": "Which line divides the Earth into Northern and Southern Hemispheres?",
-        "hi": "कौन-सी रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में बाँटती है?"
+        "en": "Which Indian state is home to Keibul Lamjao National Park?",
+        "hi": "केइबुल लामजाओ राष्ट्रीय उद्यान किस भारतीय राज्य में स्थित है?"
       },
       "options": [
-        "Assam",
-        "Manipur",
-        "Meghalaya",
-        "Tripura"
+        {
+          "id": "A",
+          "text": {
+            "en": "Assam",
+            "hi": "असम"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Manipur",
+            "hi": "मणिपुर"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Meghalaya",
+            "hi": "मेघालय"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Tripura",
+            "hi": "त्रिपुरा"
+          }
+        }
       ],
-      "answer": "B",
-      "explanation": "Keibul Lamjao National Park is in Manipur and is known for its floating vegetation.",
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Keibul Lamjao National Park is in Manipur and is known for its floating vegetation.",
+        "hi": "केइबुल लामजाओ राष्ट्रीय उद्यान मणिपुर में है और अपनी तैरती वनस्पति के लिए प्रसिद्ध है।"
+      },
       "difficulty": "easy",
       "marks": 1,
       "language": "both",
       "source": {
         "sourceType": "teacher-created",
         "sourceTitle": "Wonder World GK Question Bank, Class 3, Q231",
-        "lastReviewed": "2026-12-08",
+        "lastReviewed": "2026-12-09",
         "verified": false
       },
-      "reviewStatus": "needs-review",
-      "question": "Which Indian state is home to Keibul Lamjao National Park?"
+      "reviewStatus": "needs-review"
     },
     {
       "id": "WW-G03-GK-0232",
@@ -3323,28 +3353,58 @@
       "topicId": "GK-SPORTS-WORLD-AWARENESS",
       "questionType": "mcq-single",
       "stem": {
-        "en": "Which sport uses the term 'Love' in scoring?",
-        "hi": "स्कोरिंग में 'लव' शब्द किस खेल में प्रयोग होता है?"
+        "en": "Which sport uses a puck instead of a ball?",
+        "hi": "किस खेल में गेंद के बजाय पक का उपयोग किया जाता है?"
       },
       "options": [
-        "Ice hockey",
-        "Basketball",
-        "Volleyball",
-        "Tennis"
+        {
+          "id": "A",
+          "text": {
+            "en": "Ice hockey",
+            "hi": "आइस हॉकी"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Basketball",
+            "hi": "बास्केटबॉल"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Volleyball",
+            "hi": "वॉलीबॉल"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Tennis",
+            "hi": "टेनिस"
+          }
+        }
       ],
-      "answer": "A",
-      "explanation": "Ice hockey is played with a puck, which players move across the ice.",
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Ice hockey is played with a puck, which players move across the ice.",
+        "hi": "आइस हॉकी में खिलाड़ी बर्फ पर पक को आगे बढ़ाकर खेलते हैं।"
+      },
       "difficulty": "easy",
       "marks": 1,
       "language": "both",
       "source": {
         "sourceType": "teacher-created",
         "sourceTitle": "Wonder World GK Question Bank, Class 3, Q266",
-        "lastReviewed": "2026-12-08",
+        "lastReviewed": "2026-12-09",
         "verified": false
       },
-      "reviewStatus": "needs-review",
-      "question": "Which sport uses a puck instead of a ball?"
+      "reviewStatus": "needs-review"
     },
     {
       "id": "WW-G03-GK-0267",

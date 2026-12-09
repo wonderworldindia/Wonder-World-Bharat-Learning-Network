@@ -96,11 +96,12 @@ A. Seismograph / सिस्मोग्राफ B. Hygrometer / आर्द�
 
 Answer: A. Seismograph / सिस्मोग्राफ Explanation: A seismograph records ground movements caused by earthquakes. / सिस्मोग्राफ भूकंप के कारण होने वाली धरती की हलचल रिकॉर्ड करता है।
 
-Q416. Which is the largest hot desert in the world? विश्व का सबसे बड़ा गर्म रेगिस्तान कौन-सा है?
+Q416. What is the capital city of Australia? ऑस्ट्रेलिया की राजधानी कौन-सी है?
 
-A. Sahara / सहारा B. Thar / थार C. Gobi / गोबी D. Kalahari / कालाहारी
+A. Canberra / कैनबरा B. Sydney / सिडनी C. Melbourne / मेलबर्न D. Perth / पर्थ
 
-Answer: A. Sahara / सहारा Explanation: The Sahara is the world's largest hot desert. / सहारा विश्व का सबसे बड़ा गर्म रेगिस्तान है।
+Answer: A. Canberra / कैनबरा
+Explanation: Canberra is the capital of Australia. / कैनबरा ऑस्ट्रेलिया की राजधानी है।
 
 Q417. Which ocean lies between Africa and Australia? अफ्रीका और ऑस्ट्रेलिया के बीच कौन-सा महासागर स्थित है?
 
@@ -152,11 +153,12 @@ A. Microscope / सूक्ष्मदर्शी B. Telescope / दूरब
 
 Answer: A. Microscope / सूक्ष्मदर्शी Explanation: A microscope magnifies tiny objects for detailed observation. / सूक्ष्मदर्शी छोटी वस्तुओं को बड़ा करके दिखाता है।
 
-Q425. What is the unit of electric current? विद्युत धारा की इकाई क्या है?
+Q425. What is the SI unit of length? लंबाई की SI इकाई क्या है?
 
-A. Volt / वोल्ट B. Ampere / एम्पियर C. Watt / वाट D. Ohm / ओम
+A. Metre / मीटर B. Litre / लीटर C. Gram / ग्राम D. Second / सेकंड
 
-Answer: B. Ampere / एम्पियर Explanation: Electric current is measured in amperes. / विद्युत धारा एम्पियर में मापी जाती है।
+Answer: A. Metre / मीटर
+Explanation: The metre is the SI base unit of length. / मीटर लंबाई की SI मूल इकाई है।
 
 Q426. Which simple machine is used in a pair of scissors? कैंची में किस सरल मशीन का उपयोग होता है?
 

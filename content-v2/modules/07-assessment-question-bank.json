@@ -669,36 +669,36 @@
       "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
       "questionType": "mcq-single",
       "stem": {
-        "en": "Which river is known as the Dakshin Ganga?",
-        "hi": "दक्षिण गंगा किस नदी को कहा जाता है?"
+        "en": "Which river flows through Delhi?",
+        "hi": "दिल्ली से होकर कौन-सी नदी बहती है?"
       },
       "options": [
         {
           "id": "A",
           "text": {
-            "en": "Krishna",
-            "hi": "Krishna"
+            "en": "Ganga",
+            "hi": "गंगा"
           }
         },
         {
           "id": "B",
           "text": {
-            "en": "Godavari",
-            "hi": "Godavari"
+            "en": "Yamuna",
+            "hi": "यमुना"
           }
         },
         {
           "id": "C",
           "text": {
-            "en": "Kaveri",
-            "hi": "Kaveri"
+            "en": "Godavari",
+            "hi": "गोदावरी"
           }
         },
         {
           "id": "D",
           "text": {
-            "en": "Mahanadi",
-            "hi": "Mahanadi"
+            "en": "Narmada",
+            "hi": "नर्मदा"
           }
         }
       ],
@@ -708,8 +708,8 @@
         ]
       },
       "explanation": {
-        "en": "The Godavari is known as the Dakshin Ganga.",
-        "hi": "गोदावरी को दक्षिण गंगा कहा जाता है।"
+        "en": "The Yamuna River flows through Delhi.",
+        "hi": "यमुना नदी दिल्ली से होकर बहती है।"
       },
       "difficulty": "easy",
       "marks": 1,
@@ -717,7 +717,7 @@
       "source": {
         "sourceType": "teacher-created",
         "sourceTitle": "Wonder World GK Question Bank, Class 3, Q222",
-        "lastReviewed": "2026-12-08",
+        "lastReviewed": "2026-12-09",
         "verified": false
       },
       "reviewStatus": "needs-review"
@@ -3719,47 +3719,47 @@
       "topicId": "GK-SPORTS-WORLD-AWARENESS",
       "questionType": "mcq-single",
       "stem": {
-        "en": "Which game is traditionally known as the game of kings?",
-        "hi": "किस खेल को परंपरागत रूप से राजाओं का खेल कहा जाता है?"
+        "en": "How many stumps are placed at each end of a cricket pitch?",
+        "hi": "क्रिकेट पिच के प्रत्येक छोर पर कितने स्टंप लगाए जाते हैं?"
       },
       "options": [
         {
           "id": "A",
           "text": {
-            "en": "Chess",
-            "hi": "Chess"
+            "en": "Two",
+            "hi": "दो"
           }
         },
         {
           "id": "B",
           "text": {
-            "en": "Cricket",
-            "hi": "Cricket"
+            "en": "Three",
+            "hi": "तीन"
           }
         },
         {
           "id": "C",
           "text": {
-            "en": "Football",
-            "hi": "Football"
+            "en": "Four",
+            "hi": "चार"
           }
         },
         {
           "id": "D",
           "text": {
-            "en": "Kabaddi",
-            "hi": "Kabaddi"
+            "en": "Six",
+            "hi": "छह"
           }
         }
       ],
       "answer": {
         "correctOptionIds": [
-          "A"
+          "B"
         ]
       },
       "explanation": {
-        "en": "Chess has historically been called the game of kings.",
-        "hi": "शतरंज को ऐतिहासिक रूप से राजाओं का खेल कहा जाता है।"
+        "en": "Three stumps are placed at each end of a cricket pitch.",
+        "hi": "क्रिकेट पिच के प्रत्येक छोर पर तीन स्टंप लगाए जाते हैं।"
       },
       "difficulty": "easy",
       "marks": 1,
@@ -3767,7 +3767,7 @@
       "source": {
         "sourceType": "teacher-created",
         "sourceTitle": "Wonder World GK Question Bank, Class 3, Q272",
-        "lastReviewed": "2026-12-08",
+        "lastReviewed": "2026-12-09",
         "verified": false
       },
       "reviewStatus": "needs-review"

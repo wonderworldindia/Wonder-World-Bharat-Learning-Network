@@ -1,0 +1,4275 @@
+{
+  "moduleId": "M07",
+  "moduleVersion": "2.0.0",
+  "title": {
+    "en": "Assessment & Question Bank",
+    "hi": "मूल्यांकन एवं प्रश्न बैंक"
+  },
+  "description": {
+    "en": "A reusable assessment data model for topic practice, chapter tests, mock examinations and learner analytics across the Wonder World platform.",
+    "hi": "Wonder World प्लेटफॉर्म के लिए विषय अभ्यास, अध्याय परीक्षा, मॉक टेस्ट और विद्यार्थी प्रगति विश्लेषण हेतु पुन: उपयोग योग्य मूल्यांकन डेटा मॉडल।"
+  },
+  "supportedQuestionTypes": [
+    {
+      "id": "mcq-single",
+      "title": {
+        "en": "Single-answer MCQ",
+        "hi": "एक सही उत्तर वाला बहुविकल्पीय प्रश्न"
+      },
+      "answerRule": "Exactly one correct option"
+    },
+    {
+      "id": "mcq-multiple",
+      "title": {
+        "en": "Multiple-answer MCQ",
+        "hi": "एक से अधिक सही उत्तर वाला प्रश्न"
+      },
+      "answerRule": "Two or more explicitly marked correct options"
+    },
+    {
+      "id": "true-false",
+      "title": {
+        "en": "True / False",
+        "hi": "सत्य / असत्य"
+      },
+      "answerRule": "One boolean answer"
+    },
+    {
+      "id": "fill-blank",
+      "title": {
+        "en": "Fill in the blank",
+        "hi": "रिक्त स्थान भरें"
+      },
+      "answerRule": "Accepted answer list with normalization rules"
+    },
+    {
+      "id": "short-answer",
+      "title": {
+        "en": "Short answer",
+        "hi": "लघु उत्तरीय"
+      },
+      "answerRule": "Rubric or manually reviewed answer"
+    },
+    {
+      "id": "matching",
+      "title": {
+        "en": "Match the following",
+        "hi": "सुमेलित कीजिए"
+      },
+      "answerRule": "Validated one-to-one or many-to-one pair mapping"
+    },
+    {
+      "id": "case-based",
+      "title": {
+        "en": "Case-based",
+        "hi": "प्रकरण आधारित"
+      },
+      "answerRule": "Each sub-question has its own answer and explanation"
+    }
+  ],
+  "questionSchema": {
+    "required": [
+      "id",
+      "moduleId",
+      "subjectId",
+      "topicId",
+      "grade",
+      "questionType",
+      "stem",
+      "language",
+      "difficulty",
+      "marks",
+      "answer",
+      "explanation",
+      "source",
+      "reviewStatus"
+    ],
+    "properties": {
+      "id": "Globally unique stable ID, e.g. WW-MATH-G05-FRACTIONS-0001",
+      "stem": "Bilingual object with en and hi, or an explicitly declared single language",
+      "options": "Required for MCQ; each option has a stable id and bilingual text",
+      "answer": "Correct option IDs, boolean, accepted strings, matching pairs or rubric depending on questionType",
+      "explanation": "Bilingual explanation; include calculation steps for numerical items",
+      "difficulty": "easy | medium | hard",
+      "marks": "Positive numeric score",
+      "negativeMarks": "Optional non-negative penalty; never assume a default",
+      "source": {
+        "sourceType": "official-textbook | official-syllabus | teacher-created | verified-reference",
+        "sourceTitle": "Source title",
+        "sourceUrl": "Optional official or reference URL",
+        "lastReviewed": "YYYY-MM-DD",
+        "verified": false
+      },
+      "reviewStatus": "draft | needs-review | approved | retired"
+    }
+  },
+  "assessmentBlueprint": {
+    "testTypes": [
+      "topic-practice",
+      "chapter-test",
+      "unit-test",
+      "weekly-test",
+      "full-mock",
+      "diagnostic",
+      "revision-test"
+    ],
+    "configFields": [
+      "testId",
+      "title",
+      "grade",
+      "subjectId",
+      "topicIds",
+      "questionIds",
+      "durationSeconds",
+      "totalMarks",
+      "shuffleQuestions",
+      "shuffleOptions",
+      "attemptLimit",
+      "negativeMarking",
+      "availability"
+    ],
+    "rules": [
+      "Test total marks must equal the sum of question marks minus any explicitly configured penalties.",
+      "Duration is stored in seconds and must be positive for timed tests.",
+      "Do not shuffle matching pairs independently from their prompt.",
+      "Store a test-version snapshot so later bank edits do not alter a learner's past attempt.",
+      "Show answer explanations only after submission unless the test is configured as practice mode."
+    ]
+  },
+  "scoring": {
+    "singleCorrect": "Award question marks for the correct answer; otherwise zero unless explicit negative marking is configured.",
+    "multipleCorrect": "Use an explicit scoring policy such as all-or-nothing; do not silently award partial marks.",
+    "subjective": "Use a rubric or teacher review; do not auto-claim exact correctness from keyword matching alone.",
+    "accuracyFormula": "correctAnswers / attemptedQuestions * 100; report separately from score percentage.",
+    "reportFields": [
+      "attemptId",
+      "learnerLocalId",
+      "testId",
+      "testVersion",
+      "startedAt",
+      "submittedAt",
+      "score",
+      "maxScore",
+      "accuracy",
+      "timeTakenSeconds",
+      "topicBreakdown",
+      "incorrectQuestionIds",
+      "unattemptedQuestionIds"
+    ]
+  },
+  "deduplication": {
+    "normalization": [
+      "unicode-normalize",
+      "lowercase",
+      "trim-whitespace",
+      "collapse-whitespace",
+      "normalize-punctuation",
+      "normalize-numerals-where-safe"
+    ],
+    "comparisonSignals": [
+      "normalized-question-stem",
+      "normalized-correct-answer",
+      "topicId",
+      "learning-objective",
+      "diagram-alt-description"
+    ],
+    "decision": "Exact matches are blocked; near matches are flagged for human review. Do not delete a question solely because its topic is similar.",
+    "crossLanguage": "Compare bilingual pairs by shared question ID and learning objective; translation differences must not create false duplicates.",
+    "scope": "Run across all modules and all grade bands before publishing a new batch."
+  },
+  "starterBank": [
+    {
+      "id": "WW-G05-MATH-FRACTIONS-0001",
+      "grade": "5",
+      "subjectId": "mathematics",
+      "topicId": "MATH-03",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which fraction is equivalent to 1/2?",
+        "hi": "कौन-सी भिन्न 1/2 के बराबर है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "2/4",
+            "hi": "2/4"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "2/3",
+            "hi": "2/3"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "3/5",
+            "hi": "3/5"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "1/3",
+            "hi": "1/3"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Multiplying numerator and denominator of 1/2 by 2 gives 2/4.",
+        "hi": "1/2 के अंश और हर को 2 से गुणा करने पर 2/4 मिलता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G06-SCI-LIVING-0001",
+      "grade": "6",
+      "subjectId": "science",
+      "topicId": "SCI-01",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which part of a plant mainly absorbs water from the soil?",
+        "hi": "पौधे का कौन-सा भाग मुख्य रूप से मिट्टी से जल अवशोषित करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Stem tip",
+            "hi": "तने का शीर्ष"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Root",
+            "hi": "जड़"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Flower",
+            "hi": "फूल"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Fruit",
+            "hi": "फल"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Roots, especially root hairs, absorb water and minerals from the soil.",
+        "hi": "जड़ें, विशेषकर मूल रोम, मिट्टी से जल और खनिजों का अवशोषण करती हैं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G07-GEO-EARTH-0001",
+      "grade": "7",
+      "subjectId": "social-science",
+      "topicId": "SOC-02",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "What is the imaginary line at 0° latitude called?",
+        "hi": "0° अक्षांश पर स्थित काल्पनिक रेखा क्या कहलाती है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Arctic Circle",
+            "hi": "आर्कटिक वृत्त"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Tropic of Capricorn",
+            "hi": "मकर रेखा"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Equator",
+            "hi": "भूमध्य रेखा"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Prime Meridian",
+            "hi": "प्रधान मध्याह्न रेखा"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "C"
+        ]
+      },
+      "explanation": {
+        "en": "The Equator is the reference line at 0° latitude.",
+        "hi": "भूमध्य रेखा 0° अक्षांश की संदर्भ रेखा है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G08-MATH-ALGEBRA-0001",
+      "grade": "8",
+      "subjectId": "mathematics",
+      "topicId": "MATH-05",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "If x + 7 = 12, what is x?",
+        "hi": "यदि x + 7 = 12, तो x का मान क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "19",
+            "hi": "19"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "7",
+            "hi": "7"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "4",
+            "hi": "4"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "5",
+            "hi": "5"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "D"
+        ]
+      },
+      "explanation": {
+        "en": "Subtract 7 from both sides: x = 12 − 7 = 5.",
+        "hi": "दोनों पक्षों से 7 घटाएँ: x = 12 − 7 = 5।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G09-SCI-MATTER-0001",
+      "grade": "9",
+      "subjectId": "science",
+      "topicId": "SCI-02",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "What is the SI unit of amount of substance?",
+        "hi": "पदार्थ की मात्रा का SI मात्रक क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Mole",
+            "hi": "मोल"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Kilogram",
+            "hi": "किलोग्राम"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Newton",
+            "hi": "न्यूटन"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Pascal",
+            "hi": "पास्कल"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The mole (mol) is the SI base unit for amount of substance.",
+        "hi": "मोल (mol), पदार्थ की मात्रा का SI मूल मात्रक है।"
+      },
+      "difficulty": "medium",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World starter assessment",
+        "lastReviewed": "2026-12-03",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-ORGANIZATIONS-0279",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-WORLD-ORGANIZATIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which organization is responsible for international public health?",
+        "hi": "अंतरराष्ट्रीय सार्वजनिक स्वास्थ्य के लिए कौन-सा संगठन काम करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "WHO",
+            "hi": "WHO"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "FIFA",
+            "hi": "FIFA"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "UNESCO",
+            "hi": "UNESCO"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "UNICEF",
+            "hi": "UNICEF"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The World Health Organization (WHO) coordinates international public-health work.",
+        "hi": "विश्व स्वास्थ्य संगठन स्वास्थ्य संबंधी अंतरराष्ट्रीय कार्य करता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q279",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-ORGANIZATIONS-0280",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-WORLD-ORGANIZATIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which organization works for children's welfare around the world?",
+        "hi": "दुनिया भर में बच्चों के कल्याण के लिए कौन-सा संगठन काम करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "UNICEF",
+            "hi": "UNICEF"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "FIFA",
+            "hi": "FIFA"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "WTO",
+            "hi": "WTO"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "NASA",
+            "hi": "NASA"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "UNICEF works to protect children's rights and support their health, education and well-being.",
+        "hi": "यूनिसेफ बच्चों के स्वास्थ्य, शिक्षा और अधिकारों के लिए काम करता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q280",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0221",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the longest river in India?",
+        "hi": "भारत में पूरी तरह बहने वाली सबसे लंबी नदी कौन-सी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Ganga",
+            "hi": "Ganga"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Godavari",
+            "hi": "Godavari"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Yamuna",
+            "hi": "Yamuna"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Narmada",
+            "hi": "Narmada"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Godavari is the longest river that flows entirely within India.",
+        "hi": "गोदावरी भारत में पूरी तरह बहने वाली सबसे लंबी नदी है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q221",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0222",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which river is known as the Dakshin Ganga?",
+        "hi": "दक्षिण गंगा किस नदी को कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Krishna",
+            "hi": "Krishna"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Godavari",
+            "hi": "Godavari"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Kaveri",
+            "hi": "Kaveri"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Mahanadi",
+            "hi": "Mahanadi"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Godavari is known as the Dakshin Ganga.",
+        "hi": "गोदावरी को दक्षिण गंगा कहा जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q222",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0223",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the highest mountain peak in India?",
+        "hi": "भारत की सबसे ऊँची पर्वत चोटी कौन-सी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Nanda Devi",
+            "hi": "Nanda Devi"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Kangchenjunga",
+            "hi": "Kangchenjunga"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Anamudi",
+            "hi": "Anamudi"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Guru Shikhar",
+            "hi": "Guru Shikhar"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Kangchenjunga is commonly identified as the highest mountain peak in India.",
+        "hi": "कंचनजंगा को भारत की सबसे ऊँची पर्वत चोटी माना जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q223",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0224",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which desert is located in India?",
+        "hi": "भारत में कौन-सा रेगिस्तान स्थित है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Sahara",
+            "hi": "Sahara"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Thar",
+            "hi": "Thar"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Gobi",
+            "hi": "Gobi"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Kalahari",
+            "hi": "Kalahari"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Thar Desert is located mainly in Rajasthan.",
+        "hi": "थार रेगिस्तान मुख्य रूप से राजस्थान में स्थित है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q224",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0225",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the southernmost point of mainland India?",
+        "hi": "भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु कौन-सा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Kanyakumari",
+            "hi": "Kanyakumari"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Indira Point",
+            "hi": "Indira Point"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Kochi",
+            "hi": "Kochi"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Rameswaram",
+            "hi": "Rameswaram"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Kanyakumari is the southernmost point of mainland India.",
+        "hi": "कन्याकुमारी भारतीय मुख्य भूमि का दक्षिणतम बिंदु है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q225",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0226",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which Indian state has the longest coastline?",
+        "hi": "भारत में सबसे लंबी तटरेखा किस राज्य की है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Kerala",
+            "hi": "Kerala"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Gujarat",
+            "hi": "Gujarat"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Goa",
+            "hi": "Goa"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Odisha",
+            "hi": "Odisha"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Gujarat has the longest coastline among Indian states.",
+        "hi": "गुजरात की तटरेखा भारत के राज्यों में सबसे लंबी है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q226",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0227",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which river is called the Sorrow of Bihar?",
+        "hi": "बिहार का शोक किस नदी को कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Ganga",
+            "hi": "Ganga"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Kosi",
+            "hi": "Kosi"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Yamuna",
+            "hi": "Yamuna"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Chambal",
+            "hi": "Chambal"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Kosi is called the Sorrow of Bihar because of its recurring floods.",
+        "hi": "कोसी नदी में बार-बार बाढ़ आने के कारण इसे बिहार का शोक कहा जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q227",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0228",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the largest freshwater lake in India?",
+        "hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन-सी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Dal Lake",
+            "hi": "Dal Lake"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Wular Lake",
+            "hi": "Wular Lake"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Chilika Lake",
+            "hi": "Chilika Lake"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Sambhar Lake",
+            "hi": "Sambhar Lake"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Wular Lake is located in Jammu and Kashmir.",
+        "hi": "वुलर झील जम्मू-कश्मीर में स्थित है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q228",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0229",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which lake is famous in Rajasthan for salt production?",
+        "hi": "राजस्थान की कौन-सी झील नमक उत्पादन के लिए प्रसिद्ध है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Dal Lake",
+            "hi": "Dal Lake"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Sambhar Lake",
+            "hi": "Sambhar Lake"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Wular Lake",
+            "hi": "Wular Lake"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Loktak Lake",
+            "hi": "Loktak Lake"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Sambhar Lake is a famous saltwater lake in India.",
+        "hi": "सांभर झील भारत की प्रसिद्ध खारे पानी की झील है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q229",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0230",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which Indian state is known as the Land of the Rising Sun?",
+        "hi": "भारत में उगते सूरज की भूमि किस राज्य को कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Gujarat",
+            "hi": "Gujarat"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Arunachal Pradesh",
+            "hi": "Arunachal Pradesh"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Rajasthan",
+            "hi": "Rajasthan"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Punjab",
+            "hi": "Punjab"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Arunachal Pradesh lies in the eastern part of India and is known by this title.",
+        "hi": "अरुणाचल प्रदेश भारत के पूर्वी भाग में स्थित है और इस उपनाम से जाना जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q230",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0231",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which line divides the Earth into Northern and Southern Hemispheres?",
+        "hi": "कौन-सी रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में बाँटती है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Tropic of Cancer",
+            "hi": "Tropic of Cancer"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Equator",
+            "hi": "Equator"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Prime Meridian",
+            "hi": "Prime Meridian"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Arctic Circle",
+            "hi": "Arctic Circle"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Equator divides Earth into the Northern and Southern Hemispheres.",
+        "hi": "भूमध्य रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में बाँटती है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q231",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0232",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the imaginary line at 0° longitude?",
+        "hi": "0° देशांतर की काल्पनिक रेखा कौन-सी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Equator",
+            "hi": "Equator"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Prime Meridian",
+            "hi": "Prime Meridian"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Tropic of Cancer",
+            "hi": "Tropic of Cancer"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "International Date Line",
+            "hi": "International Date Line"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Prime Meridian is the reference line at 0° longitude.",
+        "hi": "प्रधान मध्याह्न रेखा 0° देशांतर की संदर्भ रेखा है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q232",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0233",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which continent has the most countries?",
+        "hi": "सबसे अधिक देशों वाला महाद्वीप कौन-सा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Asia",
+            "hi": "Asia"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Africa",
+            "hi": "Africa"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Europe",
+            "hi": "Europe"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Australia",
+            "hi": "Australia"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Africa has the largest number of sovereign countries among the continents.",
+        "hi": "अफ्रीका में महाद्वीपों की तुलना में सबसे अधिक संप्रभु देश हैं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q233",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0234",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the deepest ocean in the world?",
+        "hi": "दुनिया का सबसे गहरा महासागर कौन-सा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Indian Ocean",
+            "hi": "Indian Ocean"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Pacific Ocean",
+            "hi": "Pacific Ocean"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Atlantic Ocean",
+            "hi": "Atlantic Ocean"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Arctic Ocean",
+            "hi": "Arctic Ocean"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The deepest known ocean point, the Mariana Trench, is in the Pacific Ocean.",
+        "hi": "सबसे गहरा ज्ञात समुद्री स्थान, मेरियाना गर्त, प्रशांत महासागर में है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q234",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0235",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which river is the longest in the world according to the commonly used traditional ranking?",
+        "hi": "परंपरागत रूप से दुनिया की सबसे लंबी नदी किसे माना जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Amazon",
+            "hi": "Amazon"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Nile",
+            "hi": "Nile"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Ganga",
+            "hi": "Ganga"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Yangtze",
+            "hi": "Yangtze"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Nile is traditionally ranked as the world's longest river, though some measurements place the Amazon first.",
+        "hi": "नील नदी को पारंपरिक रूप से विश्व की सबसे लंबी नदी माना जाता है; कुछ मापों में अमेज़न को भी सबसे लंबा बताया जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q235",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0236",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the largest rainforest in the world?",
+        "hi": "दुनिया का सबसे बड़ा वर्षावन कौन-सा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Congo Rainforest",
+            "hi": "Congo Rainforest"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Amazon Rainforest",
+            "hi": "Amazon Rainforest"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Daintree Forest",
+            "hi": "Daintree Forest"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Sundarbans",
+            "hi": "Sundarbans"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Amazon Rainforest is spread across South America.",
+        "hi": "अमेज़न वर्षावन दक्षिण अमेरिका में फैला हुआ है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q236",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0237",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country has the largest population in the world?",
+        "hi": "दुनिया में सबसे अधिक जनसंख्या किस देश की है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "China",
+            "hi": "China"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "India",
+            "hi": "India"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "USA",
+            "hi": "USA"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Russia",
+            "hi": "Russia"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "India became the world's most populous country, surpassing China in 2023.",
+        "hi": "भारत ने 2023 में चीन को पीछे छोड़कर दुनिया की सबसे अधिक आबादी वाला देश बनने का स्थान प्राप्त किया।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q237",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0238",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the smallest country in the world?",
+        "hi": "दुनिया का सबसे छोटा देश कौन-सा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Monaco",
+            "hi": "Monaco"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Vatican City",
+            "hi": "Vatican City"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Maldives",
+            "hi": "Maldives"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Singapore",
+            "hi": "Singapore"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Vatican City is the world's smallest country by area.",
+        "hi": "वेटिकन सिटी क्षेत्रफल के आधार पर दुनिया का सबसे छोटा देश है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q238",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0239",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country is called the Land of the Midnight Sun?",
+        "hi": "आधी रात के सूरज की भूमि किस देश को कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Norway",
+            "hi": "Norway"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "India",
+            "hi": "India"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Egypt",
+            "hi": "Egypt"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Brazil",
+            "hi": "Brazil"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "In northern Norway, the Sun can remain visible around midnight during summer.",
+        "hi": "नॉर्वे के उत्तरी भाग में गर्मियों में आधी रात को भी सूर्य दिखाई दे सकता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q239",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0240",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-GEOGRAPHY-INDIA-WORLD",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the largest peninsula in the world?",
+        "hi": "दुनिया का सबसे बड़ा प्रायद्वीप कौन-सा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Indian Peninsula",
+            "hi": "Indian Peninsula"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Arabian Peninsula",
+            "hi": "Arabian Peninsula"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Korean Peninsula",
+            "hi": "Korean Peninsula"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Iberian Peninsula",
+            "hi": "Iberian Peninsula"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Arabian Peninsula is the world's largest peninsula.",
+        "hi": "अरब प्रायद्वीप दुनिया का सबसे बड़ा प्रायद्वीप है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q240",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0241",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who invented the telephone?",
+        "hi": "टेलीफोन का आविष्कार किसने किया था?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Thomas Edison",
+            "hi": "Thomas Edison"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Alexander Graham Bell",
+            "hi": "Alexander Graham Bell"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Isaac Newton",
+            "hi": "Isaac Newton"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "James Watt",
+            "hi": "James Watt"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Alexander Graham Bell is credited with inventing the telephone.",
+        "hi": "अलेक्जेंडर ग्राहम बेल को टेलीफोन के आविष्कार का श्रेय दिया जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q241",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0242",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is credited with developing the practical electric light bulb?",
+        "hi": "व्यावहारिक विद्युत बल्ब के विकास का श्रेय किसे दिया जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Thomas Alva Edison",
+            "hi": "Thomas Alva Edison"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Albert Einstein",
+            "hi": "Albert Einstein"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Galileo",
+            "hi": "Galileo"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Marconi",
+            "hi": "Marconi"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Thomas Edison made important contributions to the development of the practical electric light bulb.",
+        "hi": "थॉमस एडिसन ने व्यावहारिक बिजली के बल्ब के विकास में महत्वपूर्ण योगदान दिया।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q242",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0243",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who formulated the law of universal gravitation?",
+        "hi": "गुरुत्वाकर्षण का सार्वत्रिक नियम किसने प्रस्तुत किया?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Isaac Newton",
+            "hi": "Isaac Newton"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Einstein",
+            "hi": "Einstein"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Galileo",
+            "hi": "Galileo"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Darwin",
+            "hi": "Darwin"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Isaac Newton formulated the law of universal gravitation.",
+        "hi": "आइज़ैक न्यूटन ने गुरुत्वाकर्षण का सार्वत्रिक नियम प्रस्तुत किया।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q243",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0244",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who developed the theory of relativity?",
+        "hi": "सापेक्षता का सिद्धांत किसने विकसित किया?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Newton",
+            "hi": "Newton"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Albert Einstein",
+            "hi": "Albert Einstein"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "C. V. Raman",
+            "hi": "C. V. Raman"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Edison",
+            "hi": "Edison"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Albert Einstein developed the theory of relativity.",
+        "hi": "अल्बर्ट आइंस्टीन ने सापेक्षता का सिद्धांत विकसित किया।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q244",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0245",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is known as the Father of Computers?",
+        "hi": "कंप्यूटर का जनक किसे कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Charles Babbage",
+            "hi": "Charles Babbage"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Alan Turing",
+            "hi": "Alan Turing"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Bill Gates",
+            "hi": "Bill Gates"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Steve Jobs",
+            "hi": "Steve Jobs"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Charles Babbage designed the Analytical Engine, an important early concept in computing.",
+        "hi": "चार्ल्स बैबेज ने एनालिटिकल इंजन की रूपरेखा तैयार की थी।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q245",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0246",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who developed the movable-type printing press in Europe?",
+        "hi": "यूरोप में चल अक्षरों वाली प्रिंटिंग प्रेस का विकास किसने किया?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Johannes Gutenberg",
+            "hi": "Johannes Gutenberg"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Newton",
+            "hi": "Newton"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Edison",
+            "hi": "Edison"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Bell",
+            "hi": "Bell"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Johannes Gutenberg played a key role in developing the movable-type printing press in Europe.",
+        "hi": "योहानेस गुटेनबर्ग ने यूरोप में चल अक्षरों वाली प्रिंटिंग प्रेस के विकास में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q246",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0247",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who discovered penicillin?",
+        "hi": "पेनिसिलिन की खोज किसने की?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Alexander Fleming",
+            "hi": "Alexander Fleming"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Louis Pasteur",
+            "hi": "Louis Pasteur"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Edward Jenner",
+            "hi": "Edward Jenner"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Robert Koch",
+            "hi": "Robert Koch"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Alexander Fleming discovered penicillin in 1928.",
+        "hi": "अलेक्जेंडर फ्लेमिंग ने 1928 में पेनिसिलिन की खोज की।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q247",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0248",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is known as the Father of the Indian Space Programme?",
+        "hi": "भारतीय अंतरिक्ष कार्यक्रम का जनक किसे कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Homi Bhabha",
+            "hi": "Homi Bhabha"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Vikram Sarabhai",
+            "hi": "Vikram Sarabhai"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "A. P. J. Abdul Kalam",
+            "hi": "A. P. J. Abdul Kalam"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Rakesh Sharma",
+            "hi": "Rakesh Sharma"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Vikram Sarabhai laid the foundation for India's space programme.",
+        "hi": "विक्रम साराभाई ने भारतीय अंतरिक्ष कार्यक्रम की नींव रखी।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q248",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0249",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who discovered the Raman Effect?",
+        "hi": "रमन प्रभाव की खोज किसने की?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "C. V. Raman",
+            "hi": "C. V. Raman"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Homi Bhabha",
+            "hi": "Homi Bhabha"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "S. N. Bose",
+            "hi": "S. N. Bose"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Jagadish Chandra Bose",
+            "hi": "Jagadish Chandra Bose"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "C. V. Raman discovered the Raman Effect, related to the scattering of light.",
+        "hi": "सी. वी. रमन ने प्रकाश के प्रकीर्णन से संबंधित रमन प्रभाव की खोज की।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q249",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0250",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first Indian to win a Nobel Prize?",
+        "hi": "नोबेल पुरस्कार जीतने वाले पहले भारतीय कौन थे?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Mother Teresa",
+            "hi": "Mother Teresa"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Rabindranath Tagore",
+            "hi": "Rabindranath Tagore"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "C. V. Raman",
+            "hi": "C. V. Raman"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Amartya Sen",
+            "hi": "Amartya Sen"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Rabindranath Tagore received the Nobel Prize in Literature in 1913.",
+        "hi": "रवींद्रनाथ टैगोर को 1913 में साहित्य का नोबेल पुरस्कार मिला था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q250",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0251",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is known as the Father of the White Revolution in India?",
+        "hi": "भारत में श्वेत क्रांति का जनक किसे कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "M. S. Swaminathan",
+            "hi": "M. S. Swaminathan"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Verghese Kurien",
+            "hi": "Verghese Kurien"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Vikram Sarabhai",
+            "hi": "Vikram Sarabhai"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "C. V. Raman",
+            "hi": "C. V. Raman"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Verghese Kurien played a major role in increasing milk production in India.",
+        "hi": "वर्गीज कुरियन ने भारत में दुग्ध उत्पादन बढ़ाने में महत्वपूर्ण भूमिका निभाई।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q251",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0252",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first woman to climb Mount Everest?",
+        "hi": "माउंट एवरेस्ट पर चढ़ने वाली पहली महिला कौन थीं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Bachendri Pal",
+            "hi": "Bachendri Pal"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Junko Tabei",
+            "hi": "Junko Tabei"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Santosh Yadav",
+            "hi": "Santosh Yadav"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Kalpana Chawla",
+            "hi": "Kalpana Chawla"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Junko Tabei of Japan became the first woman to summit Everest in 1975.",
+        "hi": "जापान की जुनको ताबेई 1975 में एवरेस्ट पर चढ़ने वाली पहली महिला बनीं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q252",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0253",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first Indian woman to climb Mount Everest?",
+        "hi": "माउंट एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला कौन थीं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Santosh Yadav",
+            "hi": "Santosh Yadav"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Bachendri Pal",
+            "hi": "Bachendri Pal"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Arunima Sinha",
+            "hi": "Arunima Sinha"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "P. T. Usha",
+            "hi": "P. T. Usha"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Bachendri Pal climbed Mount Everest in 1984.",
+        "hi": "बचेंद्री पाल ने 1984 में एवरेस्ट पर चढ़ाई की।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q253",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0254",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is commonly known as the Father of Modern India?",
+        "hi": "आधुनिक भारत का जनक किसे कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Raja Ram Mohan Roy",
+            "hi": "Raja Ram Mohan Roy"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Mahatma Gandhi",
+            "hi": "Mahatma Gandhi"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Jawaharlal Nehru",
+            "hi": "Jawaharlal Nehru"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Bal Gangadhar Tilak",
+            "hi": "Bal Gangadhar Tilak"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Raja Ram Mohan Roy is widely regarded as a pioneer of the Indian Renaissance.",
+        "hi": "राजा राममोहन राय को भारतीय पुनर्जागरण का अग्रदूत माना जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q254",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0255",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first Indian woman to win an Olympic medal?",
+        "hi": "ओलंपिक पदक जीतने वाली पहली भारतीय महिला कौन थीं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "P. T. Usha",
+            "hi": "P. T. Usha"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Karnam Malleswari",
+            "hi": "Karnam Malleswari"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Mary Kom",
+            "hi": "Mary Kom"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Saina Nehwal",
+            "hi": "Saina Nehwal"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Karnam Malleswari won a bronze medal at the 2000 Sydney Olympics.",
+        "hi": "कर्णम मल्लेश्वरी ने 2000 सिडनी ओलंपिक में कांस्य पदक जीता था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q255",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0256",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first Indian to win an individual Olympic gold medal?",
+        "hi": "व्यक्तिगत ओलंपिक स्वर्ण पदक जीतने वाले पहले भारतीय कौन थे?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Neeraj Chopra",
+            "hi": "Neeraj Chopra"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Abhinav Bindra",
+            "hi": "Abhinav Bindra"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Leander Paes",
+            "hi": "Leander Paes"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Rajyavardhan Singh Rathore",
+            "hi": "Rajyavardhan Singh Rathore"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Abhinav Bindra won gold at the 2008 Beijing Olympics.",
+        "hi": "अभिनव बिंद्रा ने 2008 बीजिंग ओलंपिक में स्वर्ण पदक जीता था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q256",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0257",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is known as the Flying Sikh of India?",
+        "hi": "भारत के फ्लाइंग सिख कौन थे?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Milkha Singh",
+            "hi": "Milkha Singh"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "P. T. Usha",
+            "hi": "P. T. Usha"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Dhyan Chand",
+            "hi": "Dhyan Chand"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Kapil Dev",
+            "hi": "Kapil Dev"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Milkha Singh was a celebrated Indian track athlete.",
+        "hi": "मिल्खा सिंह प्रसिद्ध भारतीय धावक थे।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q257",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0258",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first Indian woman to win the Miss World title?",
+        "hi": "मिस वर्ल्ड का खिताब जीतने वाली पहली भारतीय महिला कौन थीं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Aishwarya Rai",
+            "hi": "Aishwarya Rai"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Reita Faria",
+            "hi": "Reita Faria"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Priyanka Chopra",
+            "hi": "Priyanka Chopra"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Diana Hayden",
+            "hi": "Diana Hayden"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Reita Faria won the Miss World title in 1966.",
+        "hi": "रीता फारिया ने 1966 में मिस वर्ल्ड का खिताब जीता था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q258",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0259",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who is known as the Nightingale of India?",
+        "hi": "भारत कोकिला के नाम से कौन प्रसिद्ध हैं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Sarojini Naidu",
+            "hi": "Sarojini Naidu"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Lata Mangeshkar",
+            "hi": "Lata Mangeshkar"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Indira Gandhi",
+            "hi": "Indira Gandhi"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Mother Teresa",
+            "hi": "Mother Teresa"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Sarojini Naidu was a noted poet and freedom fighter.",
+        "hi": "सरोजिनी नायडू प्रसिद्ध कवयित्री और स्वतंत्रता सेनानी थीं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q259",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0260",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-PERSONALITIES-INVENTIONS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Who was the first Indian woman to receive the Bharat Ratna?",
+        "hi": "भारत रत्न पाने वाली पहली भारतीय महिला कौन थीं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Indira Gandhi",
+            "hi": "Indira Gandhi"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Mother Teresa",
+            "hi": "Mother Teresa"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Sarojini Naidu",
+            "hi": "Sarojini Naidu"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Lata Mangeshkar",
+            "hi": "Lata Mangeshkar"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Indira Gandhi received the Bharat Ratna in 1971.",
+        "hi": "इंदिरा गांधी को 1971 में भारत रत्न दिया गया था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q260",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0261",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "How many players are there in a volleyball team on the court?",
+        "hi": "वॉलीबॉल की एक टीम में कोर्ट पर कितने खिलाड़ी होते हैं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "5",
+            "hi": "5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "6",
+            "hi": "6"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "7",
+            "hi": "7"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "8",
+            "hi": "8"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "A volleyball team has six players on the court.",
+        "hi": "वॉलीबॉल में एक टीम के छह खिलाड़ी कोर्ट पर खेलते हैं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q261",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0262",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "How many players are there in a basketball team on the court?",
+        "hi": "बास्केटबॉल की एक टीम में कोर्ट पर कितने खिलाड़ी होते हैं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "5",
+            "hi": "5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "6",
+            "hi": "6"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "7",
+            "hi": "7"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "11",
+            "hi": "11"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Each basketball team has five players on the court.",
+        "hi": "बास्केटबॉल में प्रत्येक टीम के पाँच खिलाड़ी कोर्ट पर खेलते हैं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q262",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0263",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country hosted the first modern Olympic Games in 1896?",
+        "hi": "1896 में पहले आधुनिक ओलंपिक खेल किस देश में आयोजित हुए?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "France",
+            "hi": "France"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Greece",
+            "hi": "Greece"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Italy",
+            "hi": "Italy"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "England",
+            "hi": "England"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The first modern Olympic Games were held in Athens, Greece.",
+        "hi": "पहले आधुनिक ओलंपिक एथेंस, ग्रीस में हुए थे।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q263",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0264",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which sport is associated with the term 'Checkmate'?",
+        "hi": "'चेकमेट' शब्द किस खेल से जुड़ा है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Chess",
+            "hi": "Chess"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Cricket",
+            "hi": "Cricket"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Football",
+            "hi": "Football"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Hockey",
+            "hi": "Hockey"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "In chess, checkmate means the king is in check and has no legal escape.",
+        "hi": "शतरंज में चेकमेट का अर्थ राजा की ऐसी स्थिति है जहाँ बचने का कोई कानूनी रास्ता नहीं होता।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q264",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0265",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country won the first Cricket World Cup in 1975?",
+        "hi": "1975 का पहला क्रिकेट विश्व कप किस देश ने जीता था?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "India",
+            "hi": "India"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Australia",
+            "hi": "Australia"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "West Indies",
+            "hi": "West Indies"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "England",
+            "hi": "England"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "C"
+        ]
+      },
+      "explanation": {
+        "en": "West Indies won the first Cricket World Cup in 1975.",
+        "hi": "वेस्टइंडीज ने 1975 का पहला क्रिकेट विश्व कप जीता था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q265",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0266",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which sport uses the term 'Love' in scoring?",
+        "hi": "स्कोरिंग में 'लव' शब्द किस खेल में प्रयोग होता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Tennis",
+            "hi": "Tennis"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Cricket",
+            "hi": "Cricket"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Hockey",
+            "hi": "Hockey"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Football",
+            "hi": "Football"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "In tennis, love means a score of zero.",
+        "hi": "टेनिस में शून्य अंक को लव कहा जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q266",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0267",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country is famous for the sport of Sumo wrestling?",
+        "hi": "सूमो कुश्ती किस देश का प्रसिद्ध खेल है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "China",
+            "hi": "China"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Japan",
+            "hi": "Japan"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "India",
+            "hi": "India"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Russia",
+            "hi": "Russia"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Sumo is a traditional form of wrestling in Japan.",
+        "hi": "सूमो जापान की पारंपरिक कुश्ती है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q267",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0268",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which trophy is associated with Indian domestic cricket?",
+        "hi": "भारत की घरेलू क्रिकेट प्रतियोगिता से कौन-सी ट्रॉफी जुड़ी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Ranji Trophy",
+            "hi": "Ranji Trophy"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Davis Cup",
+            "hi": "Davis Cup"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Thomas Cup",
+            "hi": "Thomas Cup"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Santosh Trophy",
+            "hi": "Santosh Trophy"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The Ranji Trophy is a major domestic first-class cricket competition in India.",
+        "hi": "रणजी ट्रॉफी भारत की प्रमुख घरेलू प्रथम श्रेणी क्रिकेट प्रतियोगिता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q268",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0269",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which sport is associated with the Thomas Cup?",
+        "hi": "थॉमस कप किस खेल से संबंधित है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Badminton",
+            "hi": "Badminton"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Tennis",
+            "hi": "Tennis"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Hockey",
+            "hi": "Hockey"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Football",
+            "hi": "Football"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The Thomas Cup is an international men's team badminton competition.",
+        "hi": "थॉमस कप पुरुष टीम बैडमिंटन की विश्व प्रतियोगिता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q269",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0270",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which sport is associated with the Davis Cup?",
+        "hi": "डेविस कप किस खेल से संबंधित है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Tennis",
+            "hi": "Tennis"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Cricket",
+            "hi": "Cricket"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Golf",
+            "hi": "Golf"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Boxing",
+            "hi": "Boxing"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The Davis Cup is an international men's team tennis competition.",
+        "hi": "डेविस कप पुरुष टीम टेनिस की अंतरराष्ट्रीय प्रतियोगिता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q270",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0271",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country is associated with the origin of Taekwondo?",
+        "hi": "ताइक्वांडो की उत्पत्ति किस देश में हुई?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "South Korea",
+            "hi": "South Korea"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Brazil",
+            "hi": "Brazil"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Egypt",
+            "hi": "Egypt"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Canada",
+            "hi": "Canada"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Taekwondo originated in Korea and is strongly associated with South Korea.",
+        "hi": "ताइक्वांडो की उत्पत्ति कोरिया में हुई और यह दक्षिण कोरिया से विशेष रूप से जुड़ा है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q271",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0272",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which game is traditionally known as the game of kings?",
+        "hi": "किस खेल को परंपरागत रूप से राजाओं का खेल कहा जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Chess",
+            "hi": "Chess"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Cricket",
+            "hi": "Cricket"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Football",
+            "hi": "Football"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Kabaddi",
+            "hi": "Kabaddi"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Chess has historically been called the game of kings.",
+        "hi": "शतरंज को ऐतिहासिक रूप से राजाओं का खेल कहा जाता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q272",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0273",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country is especially famous for its popularity of baseball?",
+        "hi": "बेसबॉल किस देश में विशेष रूप से लोकप्रिय है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Japan",
+            "hi": "Japan"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "India",
+            "hi": "India"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Nepal",
+            "hi": "Nepal"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Egypt",
+            "hi": "Egypt"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "Baseball is especially popular in Japan.",
+        "hi": "जापान में बेसबॉल बहुत लोकप्रिय है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q273",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0274",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "How many players are there in a standard Kabaddi team on the court?",
+        "hi": "कबड्डी की एक टीम में मैदान पर कितने खिलाड़ी होते हैं?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "5",
+            "hi": "5"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "6",
+            "hi": "6"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "7",
+            "hi": "7"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "9",
+            "hi": "9"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "C"
+        ]
+      },
+      "explanation": {
+        "en": "A standard kabaddi team has seven players on the court.",
+        "hi": "कबड्डी में एक टीम के सात खिलाड़ी मैदान पर होते हैं।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q274",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0275",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which Indian sport is played by chanting 'Kabaddi, Kabaddi'?",
+        "hi": "'कबड्डी-कबड्डी' बोलकर कौन-सा खेल खेला जाता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Kho-Kho",
+            "hi": "Kho-Kho"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Kabaddi",
+            "hi": "Kabaddi"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Wrestling",
+            "hi": "Wrestling"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Hockey",
+            "hi": "Hockey"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Kabaddi is a popular traditional sport in India.",
+        "hi": "कबड्डी भारत का लोकप्रिय पारंपरिक खेल है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q275",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0276",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which country gifted the Statue of Liberty to the USA?",
+        "hi": "स्टैच्यू ऑफ लिबर्टी अमेरिका को किस देश ने उपहार में दी थी?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Germany",
+            "hi": "Germany"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "France",
+            "hi": "France"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Italy",
+            "hi": "Italy"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Spain",
+            "hi": "Spain"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "France gifted the Statue of Liberty to the United States in 1886.",
+        "hi": "फ्रांस ने 1886 में अमेरिका को यह प्रतिमा भेंट की थी।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q276",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0277",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which organization works for international peace and cooperation?",
+        "hi": "अंतरराष्ट्रीय शांति और सहयोग के लिए कौन-सा संगठन काम करता है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "UNO",
+            "hi": "UNO"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "FIFA",
+            "hi": "FIFA"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "ICC",
+            "hi": "ICC"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "NASA",
+            "hi": "NASA"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A"
+        ]
+      },
+      "explanation": {
+        "en": "The United Nations promotes international peace and cooperation.",
+        "hi": "संयुक्त राष्ट्र संगठन अंतरराष्ट्रीय शांति और सहयोग को बढ़ावा देता है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q277",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0278",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-SPORTS-WORLD-AWARENESS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Where is the headquarters of the United Nations located?",
+        "hi": "संयुक्त राष्ट्र का मुख्यालय कहाँ है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "London",
+            "hi": "London"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "New York",
+            "hi": "New York"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Paris",
+            "hi": "Paris"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Geneva",
+            "hi": "Geneva"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The headquarters of the United Nations is in New York, USA.",
+        "hi": "संयुक्त राष्ट्र का मुख्यालय न्यूयॉर्क, अमेरिका में है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q278",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0299",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-INDIA-NATIONAL-SYMBOLS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the national river of India?",
+        "hi": "भारत की राष्ट्रीय नदी कौन-सी है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Yamuna",
+            "hi": "यमुना"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Ganga",
+            "hi": "गंगा"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Brahmaputra",
+            "hi": "ब्रह्मपुत्र"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Godavari",
+            "hi": "गोदावरी"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "The Ganga was declared the National River of India in 2008.",
+        "hi": "गंगा को 2008 में भारत की राष्ट्रीय नदी घोषित किया गया था।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q299",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    },
+    {
+      "id": "WW-G03-GK-0300",
+      "moduleId": "M07",
+      "grade": "3",
+      "subjectId": "general-knowledge",
+      "topicId": "GK-INDIA-NATIONAL-SYMBOLS",
+      "questionType": "mcq-single",
+      "stem": {
+        "en": "Which is the national motto of India?",
+        "hi": "भारत का राष्ट्रीय आदर्श वाक्य क्या है?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": {
+            "en": "Jai Hind",
+            "hi": "जय हिंद"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "en": "Satyameva Jayate",
+            "hi": "सत्यमेव जयते"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "en": "Vande Mataram",
+            "hi": "वंदे मातरम्"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "en": "Inquilab Zindabad",
+            "hi": "इंकलाब जिंदाबाद"
+          }
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "explanation": {
+        "en": "Satyameva Jayate is the national motto of India.",
+        "hi": "सत्यमेव जयते भारत का राष्ट्रीय आदर्श वाक्य है।"
+      },
+      "difficulty": "easy",
+      "marks": 1,
+      "language": "both",
+      "source": {
+        "sourceType": "teacher-created",
+        "sourceTitle": "Wonder World GK Question Bank, Class 3, Q300",
+        "lastReviewed": "2026-12-08",
+        "verified": false
+      },
+      "reviewStatus": "needs-review"
+    }
+  ],
+  "qualityGates": [
+    "All IDs must be unique across the complete repository question bank.",
+    "All MCQ options must be plausible, distinct and grammatically aligned with the stem.",
+    "Every answer must be checked independently; explanations must support the keyed answer.",
+    "Bilingual question and answer meanings must match.",
+    "Store source and review status; teacher-created questions must not be labelled official.",
+    "Keep learner personal data minimal; use local pseudonymous IDs in exported reports.",
+    "Never expose answer keys before submission in exam mode.",
+    "Archive superseded questions instead of reusing their IDs."
+  ],
+  "status": "assessment-schema-published; starter bank requires editorial approval"
+}

@@ -46,17 +46,19 @@ A. Kerala B. Rajasthan C. Punjab D. Sikkim
 
 Answer: A. Kerala Explanation: Kathakali is a traditional dance-drama of Kerala. / कथकली केरल का पारंपरिक नृत्य-नाटक है।
 
-Q308. Which Indian state is famous for the Hornbill Festival? हॉर्नबिल उत्सव किस भारतीय राज्य में मनाया जाता है?
+Q308. Which Indian classical dance form is traditionally associated with Kerala? केरल से पारंपरिक रूप से जुड़ा भारतीय शास्त्रीय नृत्य कौन-सा है?
 
-A. Nagaland B. Tamil Nadu C. Himachal Pradesh D. Maharashtra
+A. Kathakali / कथकली B. Bihu / बिहू C. Garba / गरबा D. Ghoomar / घूमर
 
-Answer: A. Nagaland Explanation: The Hornbill Festival celebrates the culture of Nagaland. / हॉर्नबिल उत्सव नागालैंड की संस्कृति का उत्सव है।
+Answer: A. Kathakali / कथकली
+Explanation: Kathakali is a classical dance-drama tradition from Kerala. / कथकली केरल की शास्त्रीय नृत्य-नाट्य परंपरा है।
 
-Q309. Which city is famous for the Golden Temple? स्वर्ण मंदिर किस शहर में स्थित है?
+Q309. Which Indian city is known as the City of Lakes? भारत का कौन-सा शहर झीलों का शहर कहलाता है?
 
-A. Amritsar B. Lucknow C. Bhopal D. Kochi
+A. Udaipur / उदयपुर B. Kanpur / कानपुर C. Patna / पटना D. Surat / सूरत
 
-Answer: A. Amritsar Explanation: The Golden Temple is a famous Sikh shrine in Amritsar, Punjab. / स्वर्ण मंदिर पंजाब के अमृतसर में स्थित प्रसिद्ध सिख तीर्थस्थल है।
+Answer: A. Udaipur / उदयपुर
+Explanation: Udaipur in Rajasthan is widely known as the City of Lakes. / राजस्थान का उदयपुर झीलों के शहर के रूप में प्रसिद्ध है।
 
 Q310. Which Indian state is famous for the classical dance Bharatanatyam? भरतनाट्यम शास्त्रीय नृत्य किस राज्य से जुड़ा है?
 
@@ -78,11 +80,12 @@ A. Netherlands B. Egypt C. Nepal D. Mexico
 
 Answer: A. Netherlands Explanation: The Netherlands is famous for its colourful tulip gardens. / नीदरलैंड अपने रंग-बिरंगे ट्यूलिप उद्यानों के लिए प्रसिद्ध है।
 
-Q313. Which country has the city of Istanbul? इस्तांबुल शहर किस देश में है?
+Q313. Which country is famous for the ancient pyramids at Giza? गीज़ा के प्राचीन पिरामिड किस देश में हैं?
 
-A. Türkiye B. Australia C. Italy D. Thailand
+A. Egypt / मिस्र B. Greece / यूनान C. Mexico / मेक्सिको D. China / चीन
 
-Answer: A. Türkiye Explanation: Istanbul is a major city in Türkiye. / इस्तांबुल तुर्किये का एक प्रमुख शहर है।
+Answer: A. Egypt / मिस्र
+Explanation: The famous Giza pyramids are located in Egypt. / प्रसिद्ध गीज़ा पिरामिड मिस्र में स्थित हैं।
 
 Q314. Which country is famous for the ancient city of Angkor Wat? अंगकोर वाट का प्रसिद्ध मंदिर किस देश में है?
 
@@ -128,11 +131,12 @@ Answer: A. Japan Explanation: Kyoto is a historic city in Japan. / क्यो�
 
 ### Section C – Science and Nature (321–335)
 
-Q321. Which part of a plant absorbs water from the soil? पौधे का कौन-सा भाग मिट्टी से पानी सोखता है?
+Q321. Which instrument is used by a doctor to listen to the sounds of the heart and lungs? हृदय और फेफड़ों की आवाज़ सुनने के लिए डॉक्टर किस उपकरण का उपयोग करते हैं?
 
-A. Flower B. Root C. Fruit D. Leaf
+A. Stethoscope / स्टेथोस्कोप B. Telescope / दूरबीन C. Periscope / परिदर्शी D. Barometer / वायुदाबमापी
 
-Answer: B. Root Explanation: Roots absorb water and minerals from the soil. / जड़ें मिट्टी से पानी और खनिज अवशोषित करती हैं।
+Answer: A. Stethoscope / स्टेथोस्कोप
+Explanation: A stethoscope helps doctors listen to sounds inside the body. / स्टेथोस्कोप डॉक्टरों को शरीर के अंदर की आवाज़ें सुनने में मदद करता है।
 
 Q322. Which organ helps a fish to breathe underwater? मछली को पानी के अंदर साँस लेने में कौन-सा अंग मदद करता है?
 
@@ -286,11 +290,12 @@ A. Flute B. Piano C. Tabla D. Drum
 
 Answer: B. Piano Explanation: A piano produces musical notes using its keys. / पियानो की कुंजियाँ संगीत के स्वर उत्पन्न करती हैं।
 
-Q347. Which sport is associated with the term “checkmate”? “चेकमेट” शब्द किस खेल से संबंधित है?
+Q347. In which sport do players try to score a goal by hitting a puck into the opponent's net? किस खेल में खिलाड़ी पक को विरोधी के गोल में पहुँचाकर अंक बनाते हैं?
 
-A. Chess B. Cricket C. Hockey D. Tennis
+A. Ice hockey / आइस हॉकी B. Volleyball / वॉलीबॉल C. Tennis / टेनिस D. Badminton / बैडमिंटन
 
-Answer: A. Chess Explanation: Checkmate means the king is under attack with no legal escape. / चेकमेट का अर्थ है कि राजा पर हमला है और बचने की कोई वैध चाल नहीं है।
+Answer: A. Ice hockey / आइस हॉकी
+Explanation: In ice hockey, players use sticks to move a puck and score goals. / आइस हॉकी में खिलाड़ी स्टिक से पक को आगे बढ़ाकर गोल करते हैं।
 
 Q348. Which computer device is used to scan a printed photograph? छपी हुई तस्वीर को डिजिटल रूप में लाने के लिए किस उपकरण का उपयोग होता है?
 

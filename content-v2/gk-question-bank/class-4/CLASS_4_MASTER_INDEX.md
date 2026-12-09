@@ -26,8 +26,8 @@
 - Set 07 (Q301–350) and Set 09 (Q401–450) are the previously supplied files and have been preserved.
 - Set 10 (Q451–500) was uploaded from the latest supplied text.
 - User-supplied Q399 has been integrated into Set 08. The separate `WONDER_WORLD_Class_4_GK_Q399_ADDENDUM.txt` is retained as a historical addendum; Set 08 is the complete range file.
-- This index confirms file coverage and upload verification. It does not certify that every question is free from conceptual repetition or that every fact has undergone independent source-by-source fact-checking.
-- See `CLASS_4_INITIAL_DUPLICATE_AUDIT.md` for exact repeated English stems found in the first cross-set comparison.
+- The existing ten set files were updated in place to replace the exact repeated English question stems identified in the audit. No separate revised question files were created. Exact English stem comparison after these updates found no remaining exact duplicates. A full semantic and independent fact-check is still required.
+- See `CLASS_4_INITIAL_DUPLICATE_AUDIT.md` for the initial duplicate groups and the in-place correction status.
 
 ## GitHub folder
 

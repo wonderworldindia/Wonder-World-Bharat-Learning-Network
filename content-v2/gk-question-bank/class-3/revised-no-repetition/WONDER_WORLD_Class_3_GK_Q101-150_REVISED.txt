@@ -272,14 +272,13 @@ D. Speedometer / स्पीडोमीटर
 Answer: A. Seismograph / सिस्मोग्राफ
 Explanation: A seismograph records ground movements caused by earthquakes. सिस्मोग्राफ भूकंप के कारण होने वाली धरती की हलचल दर्ज करता है।
 
-Q131. Which is the national aquatic animal of India?
-भारत का राष्ट्रीय जलीय जीव कौन-सा है?
-A. Ganges river dolphin / गंगा नदी डॉल्फिन
-B. Crocodile / मगरमच्छ
-C. Blue whale / नीली व्हेल
-D. Sea horse / समुद्री घोड़ा
-Answer: A. Ganges river dolphin / गंगा नदी डॉल्फिन
-Explanation: The Ganges river dolphin is India's national aquatic animal. गंगा नदी डॉल्फिन भारत का राष्ट्रीय जलीय जीव है।
+Q131. Which Indian state is famous for its living root bridges? / जीवित जड़ वाले पुलों के लिए कौन-सा भारतीय राज्य प्रसिद्ध है?
+A. Meghalaya / मेघालय
+B. Rajasthan / राजस्थान
+C. Punjab / पंजाब
+D. Goa / गोवा
+Answer: A. Meghalaya / मेघालय
+Explanation: Living root bridges are made by guiding the roots of trees and are famous in Meghalaya. / पेड़ों की जड़ों को दिशा देकर जीवित जड़ वाले पुल बनाए जाते हैं और ये मेघालय में प्रसिद्ध हैं।
 
 Q132. Which is the main language spoken in Japan?
 जापान में मुख्य रूप से कौन-सी भाषा बोली जाती है?

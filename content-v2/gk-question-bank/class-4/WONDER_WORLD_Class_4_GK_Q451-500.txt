@@ -11,12 +11,12 @@ A. Odisha / ओडिशा B. Gujarat / गुजरात C. Punjab / पं�
 Answer: A. Odisha / ओडिशा
 Explanation: The Sun Temple at Konark is a famous heritage monument in Odisha. / कोणार्क का सूर्य मंदिर ओडिशा का प्रसिद्ध विरासत स्मारक है।
 
-Q452. Which Indian state is famous for the backwaters of Alleppey? अलप्पुझा के बैकवाटर्स किस भारतीय राज्य में प्रसिद्ध हैं?
+Q452. Which Indian state is home to the famous Marble Rocks at Bhedaghat? भेड़ाघाट की प्रसिद्ध संगमरमर की चट्टानें किस भारतीय राज्य में हैं?
 
-A. Kerala / केरल B. Rajasthan / राजस्थान C. Haryana / हरियाणा D. Sikkim / सिक्किम
+A. Madhya Pradesh / मध्य प्रदेश B. Punjab / पंजाब C. Goa / गोवा D. Assam / असम
 
-Answer: A. Kerala / केरल
-Explanation: Alleppey, also called Alappuzha, is famous for its backwater canals and lagoons in Kerala. / अलप्पुझा केरल में अपनी बैकवाटर नहरों और लैगून के लिए प्रसिद्ध है।
+Answer: A. Madhya Pradesh / मध्य प्रदेश
+Explanation: The Marble Rocks at Bhedaghat are located near Jabalpur in Madhya Pradesh. / भेड़ाघाट की संगमरमर की चट्टानें मध्य प्रदेश में जबलपुर के पास स्थित हैं।
 
 Q453. Which Indian state is famous for the famous hill station of Ooty? प्रसिद्ध पहाड़ी स्थल ऊटी किस राज्य में स्थित है?
 
@@ -185,12 +185,12 @@ A. Larynx / स्वरयंत्र B. Alveoli / वायुकोष C. Di
 
 Answer: A. Larynx / स्वरयंत्र Explanation: The larynx contains the vocal cords and helps produce sound. / स्वरयंत्र में स्वर तंत्रियाँ होती हैं जो आवाज़ उत्पन्न करने में मदद करती हैं।
 
-Q480. Which vitamin is produced in the skin when it is exposed to sunlight? धूप के संपर्क में आने पर त्वचा में कौन-सा विटामिन बनता है?
+Q480. Which vitamin helps the blood to clot normally? रक्त का सामान्य रूप से थक्का जमने में कौन-सा विटामिन मदद करता है?
 
-A. Vitamin D / विटामिन D B. Vitamin C / विटामिन C C. Vitamin B12 / विटामिन B12 D. Vitamin K / विटामिन K
+A. Vitamin K / विटामिन K B. Vitamin C / विटामिन C C. Vitamin B1 / विटामिन B1 D. Vitamin D / विटामिन D
 
-Answer: A. Vitamin D / विटामिन D
-Explanation: Sunlight helps the skin produce vitamin D. / सूर्य का प्रकाश त्वचा में विटामिन D बनने में मदद करता है।
+Answer: A. Vitamin K / विटामिन K
+Explanation: Vitamin K is needed by the body to make proteins that help blood clot. / रक्त का थक्का जमाने वाले प्रोटीन बनाने के लिए शरीर को विटामिन K की आवश्यकता होती है।
 
 ### Section D – Mathematics, Logic and Everyday Knowledge (Q481–490)
 
@@ -212,12 +212,12 @@ A. 120 B. 150 C. 180 D. 200
 
 Answer: C. 180 Explanation: One hour has 60 minutes, so 3 × 60 = 180 minutes. / एक घंटे में 60 मिनट होते हैं, इसलिए 3 × 60 = 180 मिनट।
 
-Q484. What is the Roman numeral for 100? 100 का रोमन अंक क्या है?
+Q484. What is the value of 9 squared? 9 का वर्ग कितना होता है?
 
-A. C B. L C. X D. V
+A. 18 B. 27 C. 81 D. 99
 
-Answer: A. C
-Explanation: The Roman numeral C represents one hundred. / रोमन अंक C का मान एक सौ होता है।
+Answer: C. 81
+Explanation: Squaring 9 means multiplying 9 by itself: 9 × 9 = 81. / 9 का वर्ग करने का अर्थ 9 को स्वयं से गुणा करना है: 9 × 9 = 81।
 
 Q485. How many degrees are there in a right angle? समकोण में कितने अंश होते हैं?
 

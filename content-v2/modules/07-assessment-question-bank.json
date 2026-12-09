@@ -1222,44 +1222,13 @@
         "hi": "कौन-सी रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में बाँटती है?"
       },
       "options": [
-        {
-          "id": "A",
-          "text": {
-            "en": "Tropic of Cancer",
-            "hi": "Tropic of Cancer"
-          }
-        },
-        {
-          "id": "B",
-          "text": {
-            "en": "Equator",
-            "hi": "Equator"
-          }
-        },
-        {
-          "id": "C",
-          "text": {
-            "en": "Prime Meridian",
-            "hi": "Prime Meridian"
-          }
-        },
-        {
-          "id": "D",
-          "text": {
-            "en": "Arctic Circle",
-            "hi": "Arctic Circle"
-          }
-        }
+        "Assam",
+        "Manipur",
+        "Meghalaya",
+        "Tripura"
       ],
-      "answer": {
-        "correctOptionIds": [
-          "B"
-        ]
-      },
-      "explanation": {
-        "en": "The Equator divides Earth into the Northern and Southern Hemispheres.",
-        "hi": "भूमध्य रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में बाँटती है।"
-      },
+      "answer": "B",
+      "explanation": "Keibul Lamjao National Park is in Manipur and is known for its floating vegetation.",
       "difficulty": "easy",
       "marks": 1,
       "language": "both",
@@ -1269,7 +1238,8 @@
         "lastReviewed": "2026-12-08",
         "verified": false
       },
-      "reviewStatus": "needs-review"
+      "reviewStatus": "needs-review",
+      "question": "Which Indian state is home to Keibul Lamjao National Park?"
     },
     {
       "id": "WW-G03-GK-0232",
@@ -3357,44 +3327,13 @@
         "hi": "स्कोरिंग में 'लव' शब्द किस खेल में प्रयोग होता है?"
       },
       "options": [
-        {
-          "id": "A",
-          "text": {
-            "en": "Tennis",
-            "hi": "Tennis"
-          }
-        },
-        {
-          "id": "B",
-          "text": {
-            "en": "Cricket",
-            "hi": "Cricket"
-          }
-        },
-        {
-          "id": "C",
-          "text": {
-            "en": "Hockey",
-            "hi": "Hockey"
-          }
-        },
-        {
-          "id": "D",
-          "text": {
-            "en": "Football",
-            "hi": "Football"
-          }
-        }
+        "Ice hockey",
+        "Basketball",
+        "Volleyball",
+        "Tennis"
       ],
-      "answer": {
-        "correctOptionIds": [
-          "A"
-        ]
-      },
-      "explanation": {
-        "en": "In tennis, love means a score of zero.",
-        "hi": "टेनिस में शून्य अंक को लव कहा जाता है।"
-      },
+      "answer": "A",
+      "explanation": "Ice hockey is played with a puck, which players move across the ice.",
       "difficulty": "easy",
       "marks": 1,
       "language": "both",
@@ -3404,7 +3343,8 @@
         "lastReviewed": "2026-12-08",
         "verified": false
       },
-      "reviewStatus": "needs-review"
+      "reviewStatus": "needs-review",
+      "question": "Which sport uses a puck instead of a ball?"
     },
     {
       "id": "WW-G03-GK-0267",

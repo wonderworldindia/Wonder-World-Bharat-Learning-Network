@@ -72,10 +72,12 @@ A. Oxygen / ऑक्सीजन B. Nitrogen / नाइट्रोजन C. M
 Answer: A. Oxygen / ऑक्सीजन
 Explanation: Oxygen is released during photosynthesis. / प्रकाश संश्लेषण के दौरान ऑक्सीजन निकलती है।
 
-Q364. Which material is attracted by a magnet? चुंबक किस पदार्थ को आकर्षित करता है?
-A. Iron / लोहा B. Wood / लकड़ी C. Rubber / रबर D. Paper / कागज
-Answer: A. Iron / लोहा
-Explanation: Iron is a magnetic material. / लोहा चुंबकीय पदार्थ है।
+Q364. Which material allows most light to pass through it clearly? कौन-सा पदार्थ अधिकांश प्रकाश को अपने आर-पार साफ़ गुजरने देता है?
+
+A. Clear glass / साफ़ काँच B. Wooden board / लकड़ी का तख्ता C. Brick / ईंट D. Cardboard / गत्ता
+
+Answer: A. Clear glass / साफ़ काँच
+Explanation: Clear glass is transparent, so light can pass through it. / साफ़ काँच पारदर्शी होता है, इसलिए प्रकाश इससे गुजर सकता है।
 
 Q365. What is the change of a solid into a liquid called? ठोस का द्रव में बदलना क्या कहलाता है?
 A. Melting / गलना B. Freezing / जमना C. Condensation / संघनन D. Evaporation / वाष्पीकरण

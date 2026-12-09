@@ -4,17 +4,19 @@
 
 ### Section A – Indian Geography and Heritage (Q451–460)
 
-Q451. Which Indian state is famous for the living root bridges of Cherrapunji? चेरापूंजी के जीवित जड़ पुलों के लिए कौन-सा भारतीय राज्य प्रसिद्ध है?
+Q451. Which Indian state is home to the famous Sun Temple at Konark? कोणार्क का प्रसिद्ध सूर्य मंदिर किस भारतीय राज्य में है?
 
-A. Meghalaya / मेघालय B. Rajasthan / राजस्थान C. Punjab / पंजाब D. Gujarat / गुजरात
+A. Odisha / ओडिशा B. Gujarat / गुजरात C. Punjab / पंजाब D. Kerala / केरल
 
-Answer: A. Meghalaya / मेघालय Explanation: Living root bridges are made by guiding the roots of rubber trees across streams. / रबर के पेड़ों की जड़ों को नदियों के ऊपर बढ़ाकर जीवित जड़ पुल बनाए जाते हैं।
+Answer: A. Odisha / ओडिशा
+Explanation: The Sun Temple at Konark is a famous heritage monument in Odisha. / कोणार्क का सूर्य मंदिर ओडिशा का प्रसिद्ध विरासत स्मारक है।
 
-Q452. Which Indian state is famous for the Valley of Flowers National Park? वैली ऑफ फ्लावर्स राष्ट्रीय उद्यान किस राज्य में है?
+Q452. Which Indian state is famous for the backwaters of Alleppey? अलप्पुझा के बैकवाटर्स किस भारतीय राज्य में प्रसिद्ध हैं?
 
-A. Uttarakhand / उत्तराखंड B. Haryana / हरियाणा C. Bihar / बिहार D. Goa / गोवा
+A. Kerala / केरल B. Rajasthan / राजस्थान C. Haryana / हरियाणा D. Sikkim / सिक्किम
 
-Answer: A. Uttarakhand / उत्तराखंड Explanation: The Valley of Flowers is a beautiful national park in Uttarakhand. / फूलों की घाटी उत्तराखंड का सुंदर राष्ट्रीय उद्यान है।
+Answer: A. Kerala / केरल
+Explanation: Alleppey, also called Alappuzha, is famous for its backwater canals and lagoons in Kerala. / अलप्पुझा केरल में अपनी बैकवाटर नहरों और लैगून के लिए प्रसिद्ध है।
 
 Q453. Which Indian state is famous for the famous hill station of Ooty? प्रसिद्ध पहाड़ी स्थल ऊटी किस राज्य में स्थित है?
 
@@ -22,11 +24,12 @@ A. Tamil Nadu / तमिलनाडु B. Kerala / केरल C. Assam / अ
 
 Answer: A. Tamil Nadu / तमिलनाडु Explanation: Ooty is a popular hill station in the Nilgiri Hills of Tamil Nadu. / ऊटी तमिलनाडु की नीलगिरि पहाड़ियों में स्थित लोकप्रिय पर्वतीय स्थल है।
 
-Q454. Which Indian state is famous for the Rann of Kutch? कच्छ का रण किस भारतीय राज्य में स्थित है?
+Q454. Which Indian state is home to the famous Sanchi Stupa? प्रसिद्ध साँची स्तूप किस भारतीय राज्य में स्थित है?
 
-A. Gujarat / गुजरात B. Maharashtra / महाराष्ट्र C. Odisha / ओडिशा D. Himachal Pradesh / हिमाचल प्रदेश
+A. Madhya Pradesh / मध्य प्रदेश B. Assam / असम C. Tamil Nadu / तमिलनाडु D. Punjab / पंजाब
 
-Answer: A. Gujarat / गुजरात Explanation: The Rann of Kutch is a vast salt marsh in Gujarat. / कच्छ का रण गुजरात में स्थित विशाल नमक का दलदली क्षेत्र है।
+Answer: A. Madhya Pradesh / मध्य प्रदेश
+Explanation: The historic Sanchi Stupa is located in Madhya Pradesh. / ऐतिहासिक साँची स्तूप मध्य प्रदेश में स्थित है।
 
 Q455. Which Indian state is home to the famous Loktak Lake? प्रसिद्ध लोकटक झील किस भारतीय राज्य में है?
 
@@ -182,11 +185,12 @@ A. Larynx / स्वरयंत्र B. Alveoli / वायुकोष C. Di
 
 Answer: A. Larynx / स्वरयंत्र Explanation: The larynx contains the vocal cords and helps produce sound. / स्वरयंत्र में स्वर तंत्रियाँ होती हैं जो आवाज़ उत्पन्न करने में मदद करती हैं।
 
-Q480. Which nutrient is the body's main source of energy? शरीर के लिए ऊर्जा का मुख्य स्रोत कौन-सा पोषक तत्व है?
+Q480. Which vitamin is produced in the skin when it is exposed to sunlight? धूप के संपर्क में आने पर त्वचा में कौन-सा विटामिन बनता है?
 
-A. Carbohydrates / कार्बोहाइड्रेट B. Vitamins / विटामिन C. Minerals / खनिज D. Water / पानी
+A. Vitamin D / विटामिन D B. Vitamin C / विटामिन C C. Vitamin B12 / विटामिन B12 D. Vitamin K / विटामिन K
 
-Answer: A. Carbohydrates / कार्बोहाइड्रेट Explanation: Carbohydrates provide energy for everyday activities. / कार्बोहाइड्रेट दैनिक गतिविधियों के लिए ऊर्जा प्रदान करते हैं।
+Answer: A. Vitamin D / विटामिन D
+Explanation: Sunlight helps the skin produce vitamin D. / सूर्य का प्रकाश त्वचा में विटामिन D बनने में मदद करता है।
 
 ### Section D – Mathematics, Logic and Everyday Knowledge (Q481–490)
 
@@ -208,11 +212,12 @@ A. 120 B. 150 C. 180 D. 200
 
 Answer: C. 180 Explanation: One hour has 60 minutes, so 3 × 60 = 180 minutes. / एक घंटे में 60 मिनट होते हैं, इसलिए 3 × 60 = 180 मिनट।
 
-Q484. What is the smallest prime number? सबसे छोटी अभाज्य संख्या कौन-सी है?
+Q484. What is the Roman numeral for 100? 100 का रोमन अंक क्या है?
 
-A. 0 B. 1 C. 2 D. 3
+A. C B. L C. X D. V
 
-Answer: C. 2 Explanation: Two is the smallest prime number and the only even prime number. / दो सबसे छोटी अभाज्य संख्या और एकमात्र सम अभाज्य संख्या है।
+Answer: A. C
+Explanation: The Roman numeral C represents one hundred. / रोमन अंक C का मान एक सौ होता है।
 
 Q485. How many degrees are there in a right angle? समकोण में कितने अंश होते हैं?
 

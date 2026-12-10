@@ -65,11 +65,11 @@ body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%
 .dark body { background: linear-gradient(180deg, #170f29 0%, #211238 55%, #170f29 100%); }
 .bg-blue-600 { background-color: var(--ww-coral) !important; }
 .bg-blue-500 { background-color: var(--ww-purple) !important; }
-.hover\\:bg-blue-700:hover { background-color: #ed4938 !important; }
+.hover\:bg-blue-700:hover { background-color: #ed4938 !important; }
 .text-blue-700, .text-blue-600 { color: var(--ww-purple-deep) !important; }
-.dark .dark\\:text-blue-400 { color: #c5a5ff !important; }
+.dark .dark\:text-blue-400 { color: #c5a5ff !important; }
 .border-blue-600, .border-blue-200 { border-color: #c7a9f1 !important; }
-.hover\\:border-blue-400:hover { border-color: var(--ww-purple) !important; }
+.hover\:border-blue-400:hover { border-color: var(--ww-purple) !important; }
 .from-blue-600 { --tw-gradient-from: #8b5bd6 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(139 91 214 / 0) var(--tw-gradient-to-position) !important; }
 .to-indigo-700 { --tw-gradient-to: #5b3299 var(--tw-gradient-to-position) !important; }
 .from-violet-600 { --tw-gradient-from: #a981e8 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(169 129 232 / 0) var(--tw-gradient-to-position) !important; }
@@ -85,8 +85,8 @@ body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%
 .border-slate-200 { border-color: #e5d8f7 !important; }
 .text-slate-600 { color: #625276 !important; }
 .text-slate-500 { color: #78688d !important; }
-.hover\\:bg-slate-100:hover { background-color: #f0e7ff !important; }
-.hover\\:border-blue-400:hover { border-color: #8b5bd6 !important; }
+.hover\:bg-slate-100:hover { background-color: #f0e7ff !important; }
+.hover\:border-blue-400:hover { border-color: #8b5bd6 !important; }
 
 
 /* Professional dark-mode surfaces: plum instead of generic charcoal. */
@@ -105,5 +105,5 @@ body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%
 .dark .text-slate-300 { color: #d8c9ea !important; }
 .dark .text-slate-500 { color: #b9a7d4 !important; }
 .dark .text-slate-600 { color: #c5b3df !important; }
-.dark .hover\\:bg-slate-800:hover { background-color: #49345f !important; }
-.dark .hover\\:bg-slate-700:hover { background-color: #594276 !important; }
+.dark .hover\:bg-slate-800:hover { background-color: #49345f !important; }
+.dark .hover\:bg-slate-700:hover { background-color: #594276 !important; }

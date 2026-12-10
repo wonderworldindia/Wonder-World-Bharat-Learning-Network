@@ -1,7 +1,7 @@
-// Cache v5: refresh deployed application shell after the Pages workflow fix.
+// Navodaya-only cache. Version bump clears previously cached app shell/assets.
 const APP_BASE = new URL('./', self.location.href);
 const CACHE_PREFIX = 'wonder-world-vocab-';
-const CACHE_NAME = 'wonder-world-vocab-v5';
+const CACHE_NAME = 'wonder-world-vocab-v6';
 const CORE_ASSETS = [
   new URL('./', APP_BASE).href,
   new URL('index.html', APP_BASE).href,
@@ -64,6 +64,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Hashed production bundles are safe to cache; unversioned HTML is network-first above.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;

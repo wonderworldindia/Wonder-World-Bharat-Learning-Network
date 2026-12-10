@@ -1,0 +1,6 @@
+{
+  "name": "WONDER WORLD – VOCABULARY MASTER",
+  "description": "Interactive bilingual (English + Hindi) Synonyms & Antonyms learning platform for Classes 3-10, JNVST Class 6 & 9, Sainik School, and CBSE students. Powered by Vishwa Tech Group, Guided by Vishwendra Sir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

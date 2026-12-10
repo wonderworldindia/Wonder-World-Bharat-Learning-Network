@@ -43,7 +43,7 @@ export default function App() {
   const [store, setStore] = useState<PersistedStore>(() => loadPersistedStore());
   const [showOnboarding, setShowOnboarding] = useState(() => {
     if (typeof window === 'undefined') return false;
-    return !window.localStorage.getItem('wonder_world_vocab_master_v1') && !window.localStorage.getItem('wonder_world_onboarding_complete_v1');
+    return !window.localStorage.getItem('wonder_world_onboarding_complete_v1');
   });
   const [activeView, setActiveView] = useState<ViewId>('dashboard');
   const [selectedWordId, setSelectedWordId] = useState<string>('JNV-001');

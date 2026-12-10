@@ -252,7 +252,8 @@ export type ViewId =
   | 'tutor'
   | 'video-lessons'
   | 'tools'
-  | 'teacher';
+  | 'teacher'
+  | 'parent';
 
 export type SmartMethodId =
   | 'learn-repeat'

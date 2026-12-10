@@ -87,7 +87,7 @@ export const AppShell: React.FC<AppShellProps> = ({
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-35 dark:opacity-12"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-50/75 via-slate-50/85 to-slate-50/95 dark:from-slate-950/88 dark:via-slate-950/92 dark:to-slate-950/96" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#f5edff]/80 via-[#f8f3ff]/88 to-[#eee5ff]/96 dark:from-slate-950/88 dark:via-slate-950/92 dark:to-slate-950/96" />
         </div>
         <main className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-6">{children}</main>
         <OfflineIndicator />
@@ -109,13 +109,13 @@ export const AppShell: React.FC<AppShellProps> = ({
       </div>
 
       {/* Desktop Top Navigation Bar — Strict 3-Zone Contract */}
-      <header className="no-print hidden md:block sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200/90 dark:border-slate-800">
+      <header className="no-print hidden md:block sticky top-0 z-30 bg-[#fffaff]/92 dark:bg-[#24153e]/94 backdrop-blur-md border-b border-slate-200/90 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-8">
           {/* Zone 1: Single-line Brand Wordmark */}
           <button
             type="button"
             onClick={() => onNavigate('dashboard')}
-            className="font-display text-lg font-extrabold tracking-tight text-blue-700 dark:text-blue-400 whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity"
+            className="font-display text-lg font-extrabold tracking-tight text-[#6d35c5] dark:text-[#c5a5ff] whitespace-nowrap shrink-0 hover:opacity-90 transition-opacity"
           >
             WONDER WORLD
           </button>
@@ -131,7 +131,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                   onClick={() => onNavigate(item.id)}
                   className={`py-1 whitespace-nowrap shrink-0 transition-colors border-b-2 ${
                     active
-                      ? 'text-blue-700 dark:text-blue-400 border-blue-600 font-semibold'
+                      ? 'text-[#6d35c5] dark:text-[#c5a5ff] border-[#8b5bd6] font-semibold'
                       : 'text-slate-600 dark:text-slate-300 border-transparent hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -146,7 +146,7 @@ export const AppShell: React.FC<AppShellProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('tutor')}
-              className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+              className="px-4 py-2 rounded-xl bg-[#ff5b46] hover:bg-[#ed4938] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
             >
               AI Tutor
             </button>
@@ -155,11 +155,11 @@ export const AppShell: React.FC<AppShellProps> = ({
       </header>
 
       {/* Mobile Compact Sticky Top App Bar (52px — keeps aggregate sticky <= 13% of mobile height) */}
-      <header className="no-print md:hidden sticky top-0 z-30 h-[52px] bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-4 flex items-center justify-between gap-3">
+      <header className="no-print md:hidden sticky top-0 z-30 h-[52px] bg-[#fffaff]/96 dark:bg-[#24153e]/96 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-4 flex items-center justify-between gap-3">
         <button
           type="button"
           onClick={() => onNavigate('dashboard')}
-          className="font-display text-base font-extrabold tracking-tight text-blue-700 dark:text-blue-400 whitespace-nowrap shrink-0"
+          className="font-display text-base font-extrabold tracking-tight text-[#6d35c5] dark:text-[#c5a5ff] whitespace-nowrap shrink-0"
         >
           WONDER WORLD
         </button>
@@ -185,7 +185,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       </header>
 
       {/* Workspace Secondary Toolbar (Desktop & Tablet — keeps Top Bar clean while exposing Practice, Tools, Worksheets, Teacher, Language, Voice & Dark Mode) */}
-      <div className="no-print relative z-20 hidden md:block bg-white/88 dark:bg-slate-900/75 backdrop-blur-sm border-b border-slate-200/80 dark:border-slate-800">
+      <div className="no-print relative z-20 hidden md:block bg-[#fffaff]/90 dark:bg-[#24153e]/82 backdrop-blur-sm border-b border-slate-200/80 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-6 py-2.5 flex items-center justify-between gap-4 flex-wrap">
           <div className="flex items-center gap-2">
             <button
@@ -193,7 +193,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={() => onNavigate('practice')}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 ${
                 activeView === 'practice'
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-[#ff5b46] text-white'
                   : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -205,7 +205,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={() => onNavigate('video-lessons')}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 ${
                 activeView === 'video-lessons'
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-[#ff5b46] text-white'
                   : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -229,7 +229,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={() => onNavigate('tools')}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 ${
                 activeView === 'tools'
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-[#ff5b46] text-white'
                   : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -241,7 +241,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={() => onNavigate('teacher')}
               className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap shrink-0 inline-flex items-center gap-1.5 ${
                 activeView === 'teacher'
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-[#ff5b46] text-white'
                   : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -270,7 +270,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                   onClick={() => onChangeLanguage(opt.id)}
                   className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
                     languageMode === opt.id
-                      ? 'bg-white dark:bg-slate-900 text-blue-700 dark:text-blue-400 shadow-xs'
+                      ? 'bg-white dark:bg-slate-900 text-[#6d35c5] dark:text-[#c5a5ff] shadow-xs'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -315,7 +315,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       <main className="relative z-10 flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8">{children}</main>
 
       {/* Official Academic Brand Footer on Every Main Screen */}
-      <footer className="no-print relative z-10 border-t border-slate-200/90 dark:border-slate-800 bg-white/92 dark:bg-slate-900/92 backdrop-blur-sm mt-auto">
+      <footer className="no-print relative z-10 border-t border-slate-200/90 dark:border-slate-800 bg-[#fffaff]/94 dark:bg-[#24153e]/94 backdrop-blur-sm mt-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
           <div className="flex items-center gap-3">
             <img
@@ -325,7 +325,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               className="w-9 h-9 rounded-xl object-cover border border-slate-200 dark:border-slate-700 shrink-0 hidden sm:block"
             />
             <div>
-              <div className="font-display text-sm font-bold text-blue-700 dark:text-blue-400 tracking-tight">
+              <div className="font-display text-sm font-bold text-[#6d35c5] dark:text-[#c5a5ff] tracking-tight">
                 WONDER WORLD – LEARNING HUB
               </div>
               <div className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
@@ -354,7 +354,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={() => onNavigate(tab.id)}
               className={`h-full flex flex-col items-center justify-center gap-0.5 transition-colors ${
                 active
-                  ? 'text-blue-600 dark:text-blue-400 font-semibold'
+                  ? 'text-blue-600 dark:text-[#c5a5ff] font-semibold'
                   : 'text-slate-500 dark:text-slate-400'
               }`}
             >
@@ -371,7 +371,7 @@ export const AppShell: React.FC<AppShellProps> = ({
           <div className="w-80 max-w-[85vw] bg-white dark:bg-slate-900 h-full overflow-y-auto p-5 flex flex-col gap-5 shadow-2xl">
             <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
               <div>
-                <div className="font-display font-bold text-blue-700 dark:text-blue-400">WONDER WORLD</div>
+                <div className="font-display font-bold text-[#6d35c5] dark:text-[#c5a5ff]">WONDER WORLD</div>
                 <div className="text-[11px] text-slate-500 dark:text-slate-400">Guided by Vishwendra Sir</div>
               </div>
               <button
@@ -399,7 +399,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                   onClick={() => navigateAndClose(item.id)}
                   className={`w-full min-h-[44px] px-3.5 py-2.5 rounded-xl flex items-center gap-3 text-sm font-semibold text-left ${
                     activeView === item.id
-                      ? 'bg-blue-600 text-white'
+                      ? 'bg-[#ff5b46] text-white'
                       : 'text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
                   }`}
                 >
@@ -436,7 +436,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                     onClick={() => onChangeLanguage(opt.id)}
                     className={`min-h-[40px] rounded-lg text-xs font-semibold border ${
                       languageMode === opt.id
-                        ? 'bg-blue-600 text-white border-blue-600'
+                        ? 'bg-[#ff5b46] text-white border-[#8b5bd6]'
                         : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300'
                     }`}
                   >

@@ -36,6 +36,7 @@ import { AiVideoLessonView } from './components/AiVideoLessonView';
 import { TeacherPanelView } from './components/TeacherPanelView';
 import { ToolsTab, ToolsView } from './components/ToolsView';
 import { VoiceStudioDrawer } from './components/VoiceStudioDrawer';
+import { ParentDashboardView } from './components/ParentDashboardView';
 
 export default function App() {
   const [store, setStore] = useState<PersistedStore>(() => loadPersistedStore());
@@ -596,6 +597,8 @@ export default function App() {
             }}
           />
         )}
+
+        {activeView === 'parent' && <ParentDashboardView profiles={store.profiles} />}
 
         {activeView === 'teacher' && (
           <TeacherPanelView

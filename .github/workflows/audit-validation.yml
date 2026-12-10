@@ -97,12 +97,14 @@ jobs:
               await page.goto('http://127.0.0.1:4173/',{waitUntil:'domcontentloaded'});
               await page.waitForSelector('#mainNav .nav-pill',{timeout:15000});
               check('Main portal renders at mobile width',await page.locator('#mainNav .nav-pill').count()>0,await page.title());
-              const rootTabs=page.locator('#mainNav .nav-pill');
-              const rootTabCount=await rootTabs.count();
-              for(let i=0;i<rootTabCount;i++){
-                const tab=rootTabs.nth(i),name=(await tab.innerText()).trim();
+              const rootTabNames=await page.locator('#mainNav .nav-pill').allInnerTexts();
+              for(const rawName of rootTabNames){
+                const name=rawName.trim();
+                const tab=page.locator('#mainNav .nav-pill').filter({hasText:name}).first();
                 await tab.click();
-                check('Main portal navigation: '+name,await tab.evaluate(e=>e.classList.contains('active')));
+                await page.waitForFunction((n)=>Array.from(document.querySelectorAll('#mainNav .nav-pill')).some(e=>e.textContent.trim()===n && e.classList.contains('active')),name);
+                const active=page.locator('#mainNav .nav-pill').filter({hasText:name}).first();
+                check('Main portal navigation: '+name,await active.evaluate(e=>e.classList.contains('active')));
               }
               await page.locator('#langToggleBtn').click();
               check('Main portal Hindi language toggle',await page.locator('#toastBox').innerText().then(t=>t.includes('हिंदी')));

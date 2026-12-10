@@ -1025,7 +1025,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               </div>
             )
           )}
-        </div>
+        </section>
       ) : null}
     </div>
   );

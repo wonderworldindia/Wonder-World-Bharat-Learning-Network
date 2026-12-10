@@ -911,28 +911,35 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           </div>
         </div>
       ) : currentQ ? (
-        <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 space-y-6">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
-            <span>
+        <section className="relative overflow-hidden rounded-[28px] border border-[#e5d8f7] dark:border-[#513b70] bg-white dark:bg-[#1b1230] p-5 sm:p-8 space-y-6 shadow-[0_12px_36px_rgba(76,29,149,0.08)] dark:shadow-[0_18px_55px_rgba(0,0,0,0.28)]">
+          <div className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#a981e8] via-[#8b5bd6] to-[#ff5b46]" />
+          <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <span className="inline-flex items-center rounded-full bg-[#f3eaff] dark:bg-[#302044] px-3.5 py-2 text-xs font-bold text-[#5b3299] dark:text-[#d9c4ff]">
               {sessionTitle} · Question {idx + 1} of {questions.length}
               {currentQ.classLevel ? ` · ${currentQ.classLevel}` : ''}
             </span>
             <button
               type="button"
               onClick={() => voiceController.speak(currentQ.targetWord, 'en')}
-              className="text-blue-600 dark:text-blue-400 font-semibold inline-flex items-center gap-1 hover:underline"
+              className="inline-flex min-h-[40px] items-center gap-2 rounded-full border border-[#d7c0ff] dark:border-[#594276] bg-white dark:bg-[#2b1d40] px-4 text-sm font-bold text-[#6d35c5] dark:text-[#d9c4ff] hover:bg-[#f8f3ff] dark:hover:bg-[#38264f] transition-colors"
             >
-              <Volume2 className="w-3.5 h-3.5" /> Pronounce
+              <Volume2 className="w-4 h-4" /> Pronounce
             </button>
           </div>
 
-          <div className="space-y-1.5">
-            <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug">
+          <div className="space-y-2">
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#211342] dark:text-[#fffaff] leading-snug">
               {currentQ.prompt}
             </h2>
             {languageMode !== 'en' && currentQ.promptHindi && (
-              <p className="font-hindi text-sm text-slate-500 dark:text-slate-400">{currentQ.promptHindi}</p>
+              <p className="font-hindi text-base leading-relaxed text-[#78688d] dark:text-[#c5b3df]">{currentQ.promptHindi}</p>
             )}
+          </div>
+
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.12em] text-[#78688d] dark:text-[#b9a7d4]">
+            <span className="h-px flex-1 bg-[#eadcff] dark:bg-[#49345f]" />
+            Select one answer
+            <span className="h-px flex-1 bg-[#eadcff] dark:bg-[#49345f]" />
           </div>
 
           <div className="grid grid-cols-1 gap-3">
@@ -941,19 +948,19 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               const isSelected = isExamStyle ? examAnswers[currentQ.id] === option : selectedOption === option;
               const isCorrect = option === currentQ.correctAnswer;
               let btnStyle =
-                'border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:border-blue-500 text-slate-900 dark:text-white';
+                'border-[#e5d8f7] dark:border-[#594276] bg-[#f8f3ff] dark:bg-[#302044] hover:border-[#8b5bd6] dark:hover:border-[#a981e8] text-[#211342] dark:text-[#fffaff] hover:shadow-md';
               if (isExamStyle) {
                 if (isSelected) {
-                  btnStyle = 'border-blue-600 bg-blue-50 dark:bg-blue-950/50 text-blue-900 dark:text-blue-200';
+                  btnStyle = 'border-[#8b5bd6] bg-[#eadcff] dark:bg-[#49316a] text-[#4c1d95] dark:text-[#f3eaff] ring-2 ring-[#d7c0ff] dark:ring-[#8b5bd6]';
                 }
               } else if (selectedOption !== null) {
                 if (isCorrect) {
                   btnStyle =
-                    'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200';
+                    'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200';
                 } else if (isSelected) {
-                  btnStyle = 'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200';
+                  btnStyle = 'border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-900 dark:text-rose-200';
                 } else {
-                  btnStyle = 'border-slate-200 dark:border-slate-800 opacity-60 text-slate-500';
+                  btnStyle = 'border-[#e5d8f7] dark:border-[#49345f] bg-[#f8f3ff] dark:bg-[#281a39] opacity-55 text-[#78688d] dark:text-[#b9a7d4]';
                 }
               }
 
@@ -963,17 +970,17 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   type="button"
                   disabled={!isExamStyle && selectedOption !== null}
                   onClick={() => handleSelectOption(option)}
-                  className={`w-full min-h-[52px] px-4 py-3 rounded-xl border text-left text-sm font-semibold font-hindi flex items-center justify-between gap-3 transition-colors ${btnStyle}`}
+                  className={`group w-full min-h-[62px] px-4 sm:px-5 py-3.5 rounded-2xl border-2 text-left text-base font-semibold font-hindi flex items-center justify-between gap-3 transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a981e8] focus-visible:ring-offset-2 dark:focus-visible:ring-offset-[#1b1230] ${btnStyle}`}
                 >
-                  <span>
-                    <strong className="mr-2.5 font-mono">{letter}.</strong>
-                    {option}
+                  <span className="flex items-center gap-3">
+                    <strong className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/80 dark:bg-[#211532] font-mono text-sm text-[#6d35c5] dark:text-[#d9c4ff] shadow-sm">{letter}</strong>
+                    <span>{option}</span>
                   </span>
                   {!isExamStyle && selectedOption !== null && isCorrect && (
-                    <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+                    <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                   )}
                   {!isExamStyle && selectedOption !== null && isSelected && !isCorrect && (
-                    <XCircle className="w-5 h-5 text-rose-600 shrink-0" />
+                    <XCircle className="w-5 h-5 text-rose-600 dark:text-rose-400 shrink-0" />
                   )}
                 </button>
               );

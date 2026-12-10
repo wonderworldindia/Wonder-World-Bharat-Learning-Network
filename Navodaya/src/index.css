@@ -7,83 +7,64 @@
     --font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
   }
-
-  body {
-    font-family: var(--font-sans);
-  }
-
-  h1, h2, h3, .font-display {
-    font-family: var(--font-display);
-  }
-
-  .font-hindi {
-    font-family: 'Noto Sans Devanagari', var(--font-sans);
-  }
-
-  .tabular-nums {
-    font-variant-numeric: tabular-nums;
-  }
+  body { font-family: var(--font-sans); }
+  h1, h2, h3, .font-display { font-family: var(--font-display); }
+  .font-hindi { font-family: 'Noto Sans Devanagari', var(--font-sans); }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
 }
+.perspective-1000 { perspective: 1000px; }
+.preserve-3d { transform-style: preserve-3d; }
+.backface-hidden { backface-visibility: hidden; }
+.rotate-y-180 { transform: rotateY(180deg); }
+:focus-visible { outline: 2px solid #ff5b46; outline-offset: 2px; }
 
-.perspective-1000 {
-  perspective: 1000px;
-}
-
-.preserve-3d {
-  transform-style: preserve-3d;
-}
-
-.backface-hidden {
-  backface-visibility: hidden;
-}
-
-.rotate-y-180 {
-  transform: rotateY(180deg);
-}
-
-/* Smooth focus visibility */
-:focus-visible {
-  outline: 2px solid #2563eb;
-  outline-offset: 2px;
-}
-
-/* Print Stylesheet for Worksheets, Answer Sheets & Certificates */
 @media print {
-  @page {
-    margin: 14mm;
-  }
-
-  body {
-    background: #ffffff !important;
-    color: #0f172a !important;
-  }
-
-  .no-print {
-    display: none !important;
-  }
-
-  .print-only {
-    display: block !important;
-  }
-
-  .print-break-inside-avoid {
-    break-inside: avoid;
-  }
+  @page { margin: 14mm; }
+  body { background: #ffffff !important; color: #0f172a !important; }
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  .print-break-inside-avoid { break-inside: avoid; }
 }
 
-
-/* Wonder World India shared lavender + coral visual system */
+/* WONDER WORLD INDIA — unified lavender / violet / coral design system */
 :root {
   --ww-purple: #8b5bd6;
-  --ww-purple-deep: #5b3299;
+  --ww-purple-deep: #4c1d95;
   --ww-lavender: #a981e8;
   --ww-coral: #ff5b46;
   --ww-ink: #211342;
   --ww-surface: #fffaff;
+  --color-blue-50: #f5efff;
+  --color-blue-100: #eadcff;
+  --color-blue-200: #d7c0ff;
+  --color-blue-300: #c3a1ff;
+  --color-blue-400: #a981e8;
+  --color-blue-500: #8b5bd6;
+  --color-blue-600: #7c3aed;
+  --color-blue-700: #6d28d9;
+  --color-blue-800: #5b21b6;
+  --color-blue-900: #4c1d95;
+  --color-indigo-50: #f5efff;
+  --color-indigo-100: #eadcff;
+  --color-indigo-200: #d7c0ff;
+  --color-indigo-300: #c3a1ff;
+  --color-indigo-400: #a981e8;
+  --color-indigo-500: #8b5bd6;
+  --color-indigo-600: #7c3aed;
+  --color-indigo-700: #6d28d9;
+  --color-indigo-800: #5b21b6;
+  --color-indigo-900: #4c1d95;
+  --color-violet-500: #8b5bd6;
+  --color-violet-600: #7c3aed;
+  --color-violet-700: #6d28d9;
+  --color-cyan-500: #a981e8;
+  --color-cyan-600: #8b5bd6;
+  --color-cyan-700: #6d35c5;
 }
 body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%); }
-/* Bring the existing Tailwind accent utilities into the onboarding palette. */
+.dark body { background: linear-gradient(180deg, #170f29 0%, #211238 55%, #170f29 100%); }
 .bg-blue-600 { background-color: var(--ww-coral) !important; }
+.bg-blue-500 { background-color: var(--ww-purple) !important; }
 .hover\\:bg-blue-700:hover { background-color: #ed4938 !important; }
 .text-blue-700, .text-blue-600 { color: var(--ww-purple-deep) !important; }
 .dark .dark\\:text-blue-400 { color: #c5a5ff !important; }
@@ -94,4 +75,6 @@ body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%
 .from-violet-600 { --tw-gradient-from: #a981e8 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(169 129 232 / 0) var(--tw-gradient-to-position) !important; }
 .to-purple-700 { --tw-gradient-to: #6d35c5 var(--tw-gradient-to-position) !important; }
 .focus-visible { outline-color: var(--ww-coral); }
-.dark body { background: #170f29; }
+[class~="from-slate-950"][class~="via-blue-950"][class~="to-indigo-900"] {
+  background-image: linear-gradient(135deg, #211238 0%, #4c1d95 56%, #6d35c5 100%) !important;
+}

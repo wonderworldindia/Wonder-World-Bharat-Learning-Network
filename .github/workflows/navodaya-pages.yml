@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -40,12 +41,35 @@ jobs:
         working-directory: Navodaya
         run: npm run build
 
-      - name: Assemble Pages site without removing repository content
+      - name: Verify production build
+        working-directory: Navodaya
         run: |
+          test -s dist/index.html
+          test -d dist/assets
+          grep -q '/Wonder-World-Bharat-Learning-Network/Navodaya/assets/' dist/index.html
+          echo "Production HTML and subpath asset references verified."
+
+      - name: Assemble Pages site without dependencies
+        run: |
+          set -e
           mkdir -p _site/Navodaya
-          rsync -a --exclude='.git' --exclude='_site' --exclude='Navodaya/dist' ./ _site/
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='_site' \
+            --exclude='node_modules' \
+            --exclude='**/node_modules' \
+            --exclude='Navodaya/dist' \
+            ./ _site/
           cp -a Navodaya/dist/. _site/Navodaya/
           touch _site/.nojekyll
+          test -s _site/Navodaya/index.html
+          test -d _site/Navodaya/assets
+          if find _site -type d -name node_modules | grep -q .; then
+            echo "Unexpected node_modules directory in Pages artifact"
+            exit 1
+          fi
+          du -sh _site
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

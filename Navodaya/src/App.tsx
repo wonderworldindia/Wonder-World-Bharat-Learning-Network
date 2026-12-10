@@ -37,9 +37,14 @@ import { TeacherPanelView } from './components/TeacherPanelView';
 import { ToolsTab, ToolsView } from './components/ToolsView';
 import { VoiceStudioDrawer } from './components/VoiceStudioDrawer';
 import { ParentDashboardView } from './components/ParentDashboardView';
+import { LearnerOnboarding } from './components/LearnerOnboarding';
 
 export default function App() {
   const [store, setStore] = useState<PersistedStore>(() => loadPersistedStore());
+  const [showOnboarding, setShowOnboarding] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    return !window.localStorage.getItem('wonder_world_vocab_master_v1') && !window.localStorage.getItem('wonder_world_onboarding_complete_v1');
+  });
   const [activeView, setActiveView] = useState<ViewId>('dashboard');
   const [selectedWordId, setSelectedWordId] = useState<string>('JNV-001');
   const [voiceOpen, setVoiceOpen] = useState(false);
@@ -424,6 +429,19 @@ export default function App() {
   };
 
   const openWorksheetsInMainApp = () => openToolsTab('worksheets');
+
+  const finishOnboarding = (name: string, studentClass: string) => {
+    const profile = createDefaultProfile(name, studentClass);
+    setStore((prev) => ({
+      ...prev,
+      profiles: [profile, ...prev.profiles.filter((p) => !(p.name === 'Aarav Sharma' && p.studentClass === 'JNVST Class 9'))],
+      activeProfileId: profile.id,
+    }));
+    window.localStorage.setItem('wonder_world_onboarding_complete_v1', 'true');
+    setShowOnboarding(false);
+  };
+
+  if (showOnboarding) return <LearnerOnboarding onComplete={finishOnboarding} />;
 
   return (
     <>

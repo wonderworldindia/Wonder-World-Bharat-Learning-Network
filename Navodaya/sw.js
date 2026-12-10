@@ -1,7 +1,7 @@
 // Navodaya-only cache. Version bump clears previously cached app shell/assets.
 const APP_BASE = new URL('./', self.location.href);
 const CACHE_PREFIX = 'wonder-world-vocab-';
-const CACHE_NAME = 'wonder-world-vocab-v5';
+const CACHE_NAME = 'wonder-world-vocab-v6';
 const CORE_ASSETS = [
   new URL('./', APP_BASE).href,
   new URL('index.html', APP_BASE).href,

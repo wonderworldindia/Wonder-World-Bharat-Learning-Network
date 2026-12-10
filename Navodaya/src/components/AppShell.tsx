@@ -82,7 +82,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       <div className="relative min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
         <div aria-hidden="true" className="no-print pointer-events-none fixed inset-0 -z-0 overflow-hidden">
           <img
-            src="/src/assets/images/bg_wonder_canvas_sky_1796905745023.jpg"
+            src={`${import.meta.env.BASE_URL}src/assets/images/bg_wonder_canvas_sky_1796905745023.jpg`}
             alt=""
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-35 dark:opacity-12"
@@ -100,7 +100,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       {/* Subtle Ambient Wonder World Scenic Sky Canvas */}
       <div aria-hidden="true" className="no-print pointer-events-none fixed inset-0 z-0 overflow-hidden">
         <img
-          src="/src/assets/images/bg_wonder_canvas_sky_1796905745023.jpg"
+          src={`${import.meta.env.BASE_URL}src/assets/images/bg_wonder_canvas_sky_1796905745023.jpg`}
           alt=""
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover opacity-45 dark:opacity-14"

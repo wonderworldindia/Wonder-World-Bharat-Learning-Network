@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowLeft, ArrowRight, GraduationCap, Sparkles, UserRound } from 'lucide-react';
 import wonderWorldLogo from '../assets/images/icon_wonder_world_1796902521772.jpg';
+const welcomeIllustration = `${import.meta.env.BASE_URL}wonder-world-welcome.svg`;
 
 const CLASS_OPTIONS = [
   'Nursery', 'LKG', 'UKG',
@@ -45,8 +46,8 @@ export const LearnerOnboarding: React.FC<Props> = ({ onComplete }) => {
 
         {step === 0 && (
           <section className="flex flex-1 flex-col items-center justify-center pb-8 text-center">
-            <div className="mb-9 flex h-64 w-64 max-w-[78vw] items-center justify-center sm:h-72 sm:w-72">
-              <img src={wonderWorldLogo} alt="Wonder World India logo" className="h-full w-full object-contain drop-shadow-xl" />
+            <div className="mb-5 flex w-full max-w-[min(78vw,340px)] items-center justify-center">
+              <img src={welcomeIllustration} alt="Wonder World India welcome illustration" className="h-auto w-full object-contain drop-shadow-xl" fetchPriority="high" />
             </div>
             <div className="inline-flex items-center gap-2 rounded-full bg-white/30 px-4 py-2 text-sm font-bold text-white">
               <Sparkles className="h-4 w-4" /> WELCOME TO

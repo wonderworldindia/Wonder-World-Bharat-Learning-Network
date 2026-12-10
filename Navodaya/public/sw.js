@@ -1,6 +1,7 @@
+// Cache v4: refresh deployed application shell after the Pages workflow fix.
 const APP_BASE = new URL('./', self.location.href);
 const CACHE_PREFIX = 'wonder-world-vocab-';
-const CACHE_NAME = 'wonder-world-vocab-v3';
+const CACHE_NAME = 'wonder-world-vocab-v4';
 const CORE_ASSETS = [
   new URL('./', APP_BASE).href,
   new URL('index.html', APP_BASE).href,
@@ -45,9 +46,8 @@ self.addEventListener('fetch', (event) => {
     url.pathname === appPath + 'index.html';
 
   if (isNavigation) {
-    // Always prefer the newest deployed HTML; use the cached shell only offline.
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: 'no-store' })
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
@@ -64,7 +64,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache static assets after the first successful network response.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;

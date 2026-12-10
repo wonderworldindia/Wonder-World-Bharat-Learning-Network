@@ -96,6 +96,32 @@ The repository tree contained 220 tracked files at review time, including 13 HTM
 2. `.github/workflows/audit-validation.yml` — added non-deploying validation workflow for PRs and audit branches.
 3. `AUDIT_REPORT_2026-12-11.md` — this report.
 
+
+## Expanded source scan and additional correction
+
+### Repository web-source inventory
+The recursive repository inventory identified 18 HTML/CSS/JavaScript source assets (including HTML pages, standalone service workers, and the Navodaya stylesheet). These were fetched and scanned for script tags, inline event handlers, HTML injection sinks, eval/new Function, browser storage, Speech Synthesis, viewport/language metadata, meta descriptions, and ARIA attributes. This is a static inventory/pattern scan, not a formal proof of absence of vulnerabilities.
+
+- No `eval()` or `new Function()` calls were found in the scanned source assets.
+- Multiple legacy pages use `innerHTML` and inline event handlers. These require contextual trust-boundary review; their presence alone does not prove exploitability.
+- Five scanned HTML pages did not contain a meta description tag: the JNVST Class 9 MCQ page, V1 original snapshot, WonderWorld V8 Science Studio, bilingual JNVST slide quiz, and `wonder_world_class10.html`.
+- The Hindi Vyakaran master HTML remains a tracked zero-byte file; no restoration was attempted.
+
+### P1/P2 — Tailwind variant selector escaping in Navodaya theme CSS
+- The seven custom selectors in `Navodaya/src/index.css` used a double backslash before the Tailwind variant colon (for example, the hover and dark-mode utility selectors).
+- The production build emitted Lightning CSS warnings interpreting those class fragments as invalid pseudo-classes. These warnings meant the intended theme overrides could be ignored by the CSS parser/minifier.
+- **Correction on audit branch:** changed the seven selectors to standard single-backslash CSS escaping.
+- **Verification pending:** the latest audit workflow must complete a clean production build and Chromium checks before the CSS fix is marked verified.
+
+### Performance — oversized Navodaya JavaScript bundle
+- The build log reported a 1,353.13 kB minified JavaScript bundle (378.50 kB gzip) and Vite's warning that the chunk exceeded 500 kB.
+- **Recommendation:** lazy-load lower-frequency views and split heavy tools/analytics/teacher modules. This is not yet changed because it requires careful runtime coverage and should not risk breaking the single-app learning flows.
+
+## Browser test expansion
+The audit branch now includes a Chromium Playwright smoke suite that assembles a local Pages preview without deploying it. It exercises the main portal navigation and language toggle, Navodaya desktop/mobile shell, Hindi/English selection, Voice Studio drawer controls, and initial rendering of Class 10 Science, JNVST Class 9 MCQ, and Dhanushree modules. It also records uncaught browser errors and same-origin request failures.
+
+The first attempt exposed a workflow working-directory mistake in the preview assembly step; that workflow path was corrected on the audit branch. A subsequent run must pass before browser checks can be considered verified. Browser smoke coverage is not equivalent to exhaustive testing of every control or every screen size.
+
 ## Explicitly not done
 
 - No changes to production branch `main`.

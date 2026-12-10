@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172554">
+<title>Wonder World | JNVST Class 6 V5 Audit Studio</title>
+<style>
+:root{--navy:#172554;--blue:#2563eb;--ink:#172033;--muted:#64748b;--line:#dbe3ef;--bg:#f4f7fb;--green:#15803d;--red:#b91c1c;--amber:#a16207}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.top{background:linear-gradient(120deg,#172554,#1d4ed8);color:#fff;padding:24px max(18px,calc((100% - 1120px)/2))}.top h1{margin:0;font-size:clamp(22px,4vw,32px)}.top p{margin:6px 0 0;color:#dbeafe}.wrap{max-width:1120px;margin:22px auto;padding:0 16px}.notice{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:14px;margin-bottom:16px;color:#7c2d12}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 2px 8px #1725540a}.metric{font-size:30px;font-weight:750;letter-spacing:-1px}.muted{color:var(--muted)}.panel{margin-top:16px}.panel h2{font-size:18px;margin:0 0 12px}.actions{display:flex;flex-wrap:wrap;gap:9px;align-items:center}.btn{border:0;border-radius:9px;padding:10px 14px;background:var(--blue);color:#fff;font-weight:650;cursor:pointer}.btn.secondary{background:#eaf0ff;color:#1e40af}.btn.dark{background:var(--navy)}.btn:disabled{opacity:.45;cursor:not-allowed}input[type=file]{max-width:100%}.drop{border:2px dashed #93a9ce;border-radius:12px;padding:22px;text-align:center;background:#f8fbff}.drop.drag{background:#eaf2ff;border-color:var(--blue)}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left}th{color:#475569;background:#f8fafc}.status{font-weight:700}.good{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--amber)}.log{max-height:300px;overflow:auto;background:#0f172a;color:#dbeafe;padding:12px;border-radius:10px;font:12px/1.5 ui-monospace,monospace;white-space:pre-wrap}.small{font-size:12px}.hidden{display:none}.tag{display:inline-block;padding:3px 8px;border-radius:99px;background:#eef2ff;color:#3730a3;font-size:12px;margin:2px}.footer{padding:24px;text-align:center;color:var(--muted)}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}table{font-size:12px}th,td{padding:8px}}@media(max-width:420px){.grid{grid-template-columns:1fr 1fr}.metric{font-size:25px}}
+</style></head>
+<body>
+<header class="top"><h1>WONDER WORLD · JNVST CLASS 6</h1><p>V5 Question Bank Audit Studio · Offline-first · Guided by Vishwendra Sir</p></header>
+<main class="wrap">
+<div class="notice"><b>Source integrity:</b> The 1,340-question bank itself has not yet been supplied in this repository. The figures below are transcribed from the audit screenshot and are not a live audit. Import the original JSON/CSV export to calculate actual results. No question is invented, silently changed, or deleted.</div>
+<section class="grid" aria-label="Reported audit baseline">
+<div class="card"><div class="metric">1,340</div><div class="muted">Reported total questions</div></div>
+<div class="card"><div class="metric bad">229</div><div class="muted">Reported duplicate matches · review only</div></div>
+<div class="card"><div class="metric warn">503</div><div class="muted">Reported missing explanations</div></div>
+<div class="card"><div class="metric good">0</div><div class="muted">Reported invalid answer indices</div></div>
+</section>
+<section class="panel"><h2>1. Import original question bank</h2>
+<div class="drop" id="drop"><b>Choose or drop a JSON / CSV file</b><p class="muted small">Expected JSON: an array of question records, or an object containing a <code>questions</code> array. CSV headers should match the field names.</p><input id="file" type="file" accept=".json,.csv,application/json,text/csv"></div>
+<p id="importStatus" class="muted small" aria-live="polite">No source loaded. The app works locally in this browser; files are not uploaded.</p>
+<div class="actions"><button class="btn secondary" id="template">Download JSON schema example</button><button class="btn secondary" id="clear" disabled>Clear loaded data</button></div></section>
+<section class="panel"><h2>2. Live audit results</h2><div class="grid">
+<div><div class="metric" id="total">—</div><div class="muted">Loaded records</div></div>
+<div><div class="metric" id="dupes">—</div><div class="muted">Exact duplicate groups</div></div>
+<div><div class="metric" id="missing">—</div><div class="muted">Missing explanations</div></div>
+<div><div class="metric" id="invalid">—</div><div class="muted">Invalid answer indices</div></div></div>
+<div style="overflow:auto;margin-top:12px"><table><thead><tr><th>Subject</th><th>Imported questions</th><th>Missing explanations</th><th>Duplicate records</th></tr></thead><tbody id="subjects"><tr><td colspan="4" class="muted">Import a question bank to begin.</td></tr></tbody></table></div>
+<p class="small muted">Duplicate matching uses normalized question text + normalized options + correct answer. It flags candidates only; it never deletes. If two genuinely different questions share wording, a teacher must review them.</p>
+<div class="actions"><button class="btn" id="export" disabled>Export audit report (JSON)</button><button class="btn secondary" id="dupeCsv" disabled>Export duplicate candidates (CSV)</button></div></section>
+<section class="panel"><h2>3. Review rules</h2><ul>
+<li>Preserve every original question ID, wording, option, and answer while auditing.</li>
+<li>Explanation completion must be reviewed by a subject teacher; generated text is not automatically marked verified.</li>
+<li>Answer-index validation checks whether the stored numeric index is within the options array. Confirm whether source data uses zero-based or one-based indexing before any conversion.</li>
+<li>Official NVS answer-key status stays <b>unverified</b> until the relevant official key and exam year are recorded.</li>
+<li>Keep JNVST Class 6 MAT, Arithmetic and Language distinct from Class 9 lateral entry and AISSEE.</li>
+</ul></section>
+<section class="panel"><h2>4. Audit log</h2><div class="log" id="log" aria-live="polite">Ready. Waiting for source question bank.</div></section>
+</main><footer class="footer">Wonder World · JNVST Class 6 V5 · Audit utility only · Local browser processing</footer>
+<script>
+(()=>{'use strict';
+let records=[],report=null;
+const $=id=>document.getElementById(id);
+const norm=s=>String(s??'').normalize('NFKC').toLocaleLowerCase().replace(/[\u200B-\u200D\uFEFF]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\s+/g,' ');
+const log=s=>{$('log').textContent+=('\n'+s);$('log').scrollTop=$('log').scrollHeight};
+function parseCSV(text){const rows=[];let row=[],cell='',q=false;for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'&&q&&text[i+1]==='"'){cell+='"';i++}else if(c==='"'){q=!q}else if(c===','&&!q){row.push(cell);cell=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x!==''))rows.push(row);row=[];cell=''}else cell+=c}row.push(cell);if(row.some(x=>x!==''))rows.push(row);const headers=(rows.shift()||[]).map(x=>x.trim());return rows.map(r=>Object.fromEntries(headers.map((h,i)=>[h,r[i]??'']))).map(o=>{for(const k of ['options'])if(typeof o[k]==='string'){try{o[k]=JSON.parse(o[k])}catch{o[k]=o[k].split('|')}}for(const k of ['correctOption','grade'])if(o[k]!==''&&o[k]!=null&&!isNaN(Number(o[k])))o[k]=Number(o[k]);return o})}
+function analyze(data){const buckets=new Map(),dupes=[];let missing=0,invalid=0;const subjects={};data.forEach((q,i)=>{const subject=String(q.subject||'Unspecified');subjects[subject]??={count:0,missing:0,dupes:0};subjects[subject].count++;const noExp=q.explanation==null||String(q.explanation).trim()==='';if(noExp){missing++;subjects[subject].missing++}
+const opts=Array.isArray(q.options)?q.options.map(norm):[];const idx=Number(q.correctOption);const valid=Array.isArray(q.options)&&Number.isInteger(idx)&&idx>=0&&idx<q.options.length;if(!valid)invalid++;
+const key=[norm(q.question),opts.join('|'),String(q.correctOption??'').trim()].join('::');if(norm(q.question)){if(buckets.has(key)){const first=buckets.get(key);dupes.push({firstIndex:first,index:i,firstId:data[first].id??'',id:q.id??'',subject,question:q.question??''});subjects[subject].dupes++}else buckets.set(key,i)}
+});
+return {generatedAt:new Date().toISOString(),total:data.length,duplicateRecords:dupes.length,duplicateGroups:new Set(dupes.map(d=>d.firstIndex)).size,missingExplanations:missing,invalidAnswerIndices:invalid,subjects,duplicateCandidates:dupes,notes:['Duplicate matches are candidates only; no records were deleted.','Index validation assumes zero-based correctOption. Confirm source convention before conversion.','Official answer key verification is not performed by this local tool.']}}
+function render(){report=analyze(records);$('total').textContent=report.total.toLocaleString();$('dupes').textContent=report.duplicateRecords.toLocaleString();$('missing').textContent=report.missingExplanations.toLocaleString();$('invalid').textContent=report.invalidAnswerIndices.toLocaleString();$('subjects').innerHTML=Object.entries(report.subjects).map(([s,v])=>'<tr><td>'+esc(s)+'</td><td>'+v.count+'</td><td>'+v.missing+'</td><td>'+v.dupes+'</td></tr>').join('')||'<tr><td colspan="4">No records</td></tr>';$('export').disabled=false;$('dupeCsv').disabled=report.duplicateRecords===0;$('clear').disabled=false;log('Audit completed: '+report.total+' records; '+report.duplicateRecords+' duplicate candidates; '+report.missingExplanations+' missing explanations; '+report.invalidAnswerIndices+' invalid answer indices.')}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function load(file){try{const txt=await file.text();let data;if(file.name.toLowerCase().endsWith('.csv'))data=parseCSV(txt);else{const obj=JSON.parse(txt);data=Array.isArray(obj)?obj:obj.questions}if(!Array.isArray(data))throw Error('Could not find a questions array.');if(!data.every(x=>x&&typeof x==='object'&&!Array.isArray(x)))throw Error('Question records must be JSON objects.');records=data;$('importStatus').textContent='Loaded '+file.name+' · '+records.length+' records · local processing only.';$('log').textContent='Source loaded: '+file.name;render()}catch(e){$('importStatus').textContent='Import failed: '+e.message;log('ERROR: '+e.message)}}
+$('file').addEventListener('change',e=>{if(e.target.files[0])load(e.target.files[0])});
+const drop=$('drop');['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('drag')}));['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('drag')}));drop.addEventListener('drop',e=>{const f=e.dataTransfer.files[0];if(f)load(f)});
+function download(name,txt,type){const a=document.createElement('a'),u=URL.createObjectURL(new Blob([txt],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$('template').onclick=()=>download('jnvst-class6-question-schema.json',JSON.stringify({questions:[{id:'M04-JNVST6-MAT-PATTERN-0001',examId:'ENT-JNVST-6',grade:5,subject:'mental-ability-test',topic:'pattern-completion',question:{en:'Question text',hi:'प्रश्न'},options:[{en:'A',hi:'अ'},{en:'B',hi:'ब'},{en:'C',hi:'स'},{en:'D',hi:'द'}],correctOption:0,explanation:{en:'Explanation',hi:'व्याख्या'},difficulty:'easy',language:'both',source:{type:'practice',reference:'Record exact source'},reviewStatus:'unverified'}]},null,2),'application/json'));
+$('export').onclick=()=>download('jnvst-v5-audit-report.json',JSON.stringify(report,null,2),'application/json');
+$('dupeCsv').onclick=()=>{const rows=[['firstIndex','index','firstId','id','subject','question'],...report.duplicateCandidates.map(x=>[x.firstIndex,x.index,x.firstId,x.id,x.subject,x.question])];download('jnvst-v5-duplicate-candidates.csv',rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n'),'text/csv')};
+$('clear').onclick=()=>{records=[];report=null;$('file').value='';$('importStatus').textContent='No source loaded.';['total','dupes','missing','invalid'].forEach(id=>$(id).textContent='—');$('subjects').innerHTML='<tr><td colspan="4" class="muted">Import a question bank to begin.</td></tr>';$('export').disabled=$('dupeCsv').disabled=$('clear').disabled=true;$('log').textContent='Data cleared from this browser session.'};
+})();
+</script></body></html>

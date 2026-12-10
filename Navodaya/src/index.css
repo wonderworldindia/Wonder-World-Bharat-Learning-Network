@@ -78,3 +78,12 @@ body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%
 [class~="from-slate-950"][class~="via-blue-950"][class~="to-indigo-900"] {
   background-image: linear-gradient(135deg, #211238 0%, #4c1d95 56%, #6d35c5 100%) !important;
 }
+
+/* Neutral surfaces and secondary accents follow the same lavender family. */
+.bg-slate-50 { background-color: #f8f3ff !important; }
+.bg-slate-100 { background-color: #f0e7ff !important; }
+.border-slate-200 { border-color: #e5d8f7 !important; }
+.text-slate-600 { color: #625276 !important; }
+.text-slate-500 { color: #78688d !important; }
+.hover\\:bg-slate-100:hover { background-color: #f0e7ff !important; }
+.hover\\:border-blue-400:hover { border-color: #8b5bd6 !important; }

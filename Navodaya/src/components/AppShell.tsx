@@ -16,6 +16,7 @@ import {
   Volume2,
   VolumeX,
   Wrench,
+  Users,
   X,
 } from 'lucide-react';
 import { LanguageMode, StudentProfile, ViewId } from '../types/vocab';
@@ -60,6 +61,7 @@ export const AppShell: React.FC<AppShellProps> = ({
     { id: 'explorer', label: 'Explorer' },
     { id: 'games', label: 'Games' },
     { id: 'exam', label: 'Exam' },
+    { id: 'parent', label: 'Parent' },
   ];
 
   const mobileTabs: { id: ViewId; label: string; icon: React.ReactNode }[] = [
@@ -324,7 +326,7 @@ export const AppShell: React.FC<AppShellProps> = ({
             />
             <div>
               <div className="font-display text-sm font-bold text-blue-700 dark:text-blue-400 tracking-tight">
-                WONDER WORLD – VOCABULARY MASTER
+                WONDER WORLD – LEARNING HUB
               </div>
               <div className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
                 POWERED BY VISHWA TECH GROUP · GUIDED BY VISHWENDRA SIR 6350248088
@@ -389,6 +391,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                 { id: 'tutor' as ViewId, label: 'AI Vocabulary Teacher', icon: <Sparkles className="w-4 h-4" /> },
                 { id: 'tools' as ViewId, label: 'Smart Tools & Worksheets', icon: <Wrench className="w-4 h-4" /> },
                 { id: 'teacher' as ViewId, label: 'Teacher Control Panel', icon: <Settings className="w-4 h-4" /> },
+                { id: 'parent' as ViewId, label: 'Parent Dashboard & Reports', icon: <Users className="w-4 h-4 text-indigo-600" /> },
               ].map((item) => (
                 <button
                   key={item.id}

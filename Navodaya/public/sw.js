@@ -1,7 +1,7 @@
-// Cache v4: refresh deployed application shell after the Pages workflow fix.
+// Cache v5: refresh deployed application shell after the Pages workflow fix.
 const APP_BASE = new URL('./', self.location.href);
 const CACHE_PREFIX = 'wonder-world-vocab-';
-const CACHE_NAME = 'wonder-world-vocab-v4';
+const CACHE_NAME = 'wonder-world-vocab-v5';
 const CORE_ASSETS = [
   new URL('./', APP_BASE).href,
   new URL('index.html', APP_BASE).href,

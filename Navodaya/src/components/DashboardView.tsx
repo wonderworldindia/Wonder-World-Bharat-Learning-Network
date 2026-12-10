@@ -67,7 +67,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       {/* Real WONDER WORLD Panoramic Hero Showcase */}
       <section className="relative rounded-3xl overflow-hidden border border-blue-200/80 dark:border-slate-800 shadow-sm bg-gradient-to-br from-slate-950 via-blue-950 to-indigo-900">
         <img
-          src="/src/assets/images/hero_wonder_world_real_1796905745461.jpg"
+          src={`${import.meta.env.BASE_URL}src/assets/images/hero_wonder_world_real_1796905745461.jpg`}
           alt="Wonder World educational academy floating islands and open golden encyclopedia"
           referrerPolicy="no-referrer"
           className="absolute inset-0 w-full h-full object-cover object-center"
@@ -81,7 +81,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <div className="space-y-3">
               <div className="flex items-center gap-3">
                 <img
-                  src="/src/assets/images/icon_wonder_world_1796902521772.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/icon_wonder_world_1796902521772.jpg`}
                   alt="Wonder World Academy Emblem"
                   referrerPolicy="no-referrer"
                   className="w-10 h-10 rounded-xl object-cover border border-white/30 shadow-xs shrink-0"

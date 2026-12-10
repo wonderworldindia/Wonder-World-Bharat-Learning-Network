@@ -97,6 +97,19 @@ The repository tree contained 220 tracked files at review time, including 13 HTM
 3. `AUDIT_REPORT_2026-12-11.md` — this report.
 
 
+
+### P1 — Parent Dashboard PIN is a local UI lock, not authentication
+- `Navodaya/src/components/ParentDashboardView.tsx` stores the 4–6 digit Parent PIN directly in browser LocalStorage under `wonder_world_parent_local_pin_v1`.
+- The component itself displays a warning that this is device-only and does not protect data from someone who can inspect browser storage.
+- **Impact:** this PIN must not be represented as secure account authentication or as protection for sensitive child records. Anyone with browser storage access can read or reset it.
+- **Recommendation:** keep the warning prominent; if parent data is to be private across devices, implement real Firebase Authentication with server-enforced authorization and Firestore rules before storing sensitive information.
+
+### P1 — Class 10 Science question-bank authenticity and answer-key quality are not certified
+- The repository's `README.txt` explicitly states that the 6,500 records are template-style prompts with placeholder answers, and that all 3,250 MCQ `answer_index` values are Option A.
+- The same README says answer scoring is intentionally disabled pending independent answer-key review and that these records are not certified authentic NCERT or verified UP Board previous-year questions.
+- **Impact:** do not market or use this particular dataset as verified authentic past-paper questions or as a scored examination bank until subject experts review and validate the full set.
+- **Preservation:** no question content or answer key was altered during this audit.
+
 ## Expanded source scan and additional correction
 
 ### Repository web-source inventory

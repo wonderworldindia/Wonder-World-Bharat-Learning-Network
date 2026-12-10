@@ -103,9 +103,9 @@ export const AppShell: React.FC<AppShellProps> = ({
           src={`${import.meta.env.BASE_URL}src/assets/images/bg_wonder_canvas_sky_1796905745023.jpg`}
           alt=""
           referrerPolicy="no-referrer"
-          className="w-full h-full object-cover opacity-45 dark:opacity-14"
+          className="w-full h-full object-cover opacity-20 dark:opacity-10"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-white/70 via-slate-50/82 to-slate-100/90 dark:from-slate-950/85 dark:via-slate-950/90 dark:to-slate-950/95" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#f5edff]/82 via-[#f1e7ff]/88 to-[#e9dcff]/94 dark:from-slate-950/85 dark:via-slate-950/90 dark:to-slate-950/95" />
       </div>
 
       {/* Desktop Top Navigation Bar — Strict 3-Zone Contract */}

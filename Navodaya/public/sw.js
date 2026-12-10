@@ -1,9 +1,10 @@
-const CACHE_NAME = 'wonder-world-vocab-v1';
+const APP_BASE = new URL('./', self.location.href);
+const CACHE_NAME = 'wonder-world-vocab-v2';
 const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/icon.svg',
+  new URL('./', APP_BASE).href,
+  new URL('index.html', APP_BASE).href,
+  new URL('manifest.webmanifest', APP_BASE).href,
+  new URL('icon.svg', APP_BASE).href,
 ];
 
 self.addEventListener('install', (event) => {
@@ -16,27 +17,28 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((key) => key.startsWith('wonder-world-vocab-') && key !== CACHE_NAME).map((key) => caches.delete(key)))
     )
   );
   self.clients.claim();
 });
 
 self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.pathname.startsWith('/api/')) return;
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin || !url.pathname.startsWith(new URL('./', APP_BASE).pathname)) return;
+  if (url.pathname.includes('/api/')) return;
 
   event.respondWith(
-    caches.match(req).then((cached) => {
-      const networkFetch = fetch(req)
-        .then((res) => {
-          if (res && res.status === 200 && res.type === 'basic') {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
+    caches.match(request).then((cached) => {
+      const networkFetch = fetch(request)
+        .then((response) => {
+          if (response && response.status === 200 && response.type === 'basic') {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy)).catch(() => {});
           }
-          return res;
+          return response;
         })
         .catch(() => cached);
       return cached || networkFetch;

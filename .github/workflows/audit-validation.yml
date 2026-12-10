@@ -49,6 +49,7 @@ jobs:
           grep -q '/Wonder-World-Bharat-Learning-Network/Navodaya/assets/' dist/index.html
 
       - name: Assemble Pages preview without deployment
+        working-directory: .
         run: |
           set -e
           mkdir -p _site/Navodaya
@@ -67,6 +68,7 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: Run responsive browser smoke and interaction audit
+        working-directory: .
         run: |
           cat > /tmp/ww-browser-audit/audit.cjs <<'EOF'
           const { chromium } = require('/tmp/ww-browser-audit/node_modules/playwright');

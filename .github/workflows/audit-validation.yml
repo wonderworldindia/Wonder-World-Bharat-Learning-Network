@@ -1,0 +1,51 @@
+name: Production audit validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches:
+      - 'production-audit-*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audit-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  navodaya-quality-gates:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Navodaya
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: Navodaya/package.json
+
+      - name: Install dependencies
+        run: npm install --no-package-lock
+
+      - name: TypeScript check
+        run: npm run lint
+
+      - name: Run unit and data-integrity tests
+        run: npm test
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Verify deployable app shell
+        run: |
+          test -s dist/index.html
+          test -d dist/assets
+          test -s dist/sw.js
+          grep -q '/Wonder-World-Bharat-Learning-Network/Navodaya/assets/' dist/index.html

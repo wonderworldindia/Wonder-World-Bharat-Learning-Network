@@ -87,3 +87,23 @@ body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%
 .text-slate-500 { color: #78688d !important; }
 .hover\\:bg-slate-100:hover { background-color: #f0e7ff !important; }
 .hover\\:border-blue-400:hover { border-color: #8b5bd6 !important; }
+
+
+/* Professional dark-mode surfaces: plum instead of generic charcoal. */
+.dark body {
+  background: linear-gradient(180deg, #211238 0%, #1a1229 48%, #160f24 100%);
+}
+.dark .bg-slate-950 { background-color: #170f29 !important; }
+.dark .bg-slate-900 { background-color: #211532 !important; }
+.dark .bg-slate-800 { background-color: #302044 !important; }
+.dark .bg-slate-50 { background-color: #302044 !important; }
+.dark .bg-slate-100 { background-color: #38264f !important; }
+.dark .border-slate-800 { border-color: #49345f !important; }
+.dark .border-slate-700 { border-color: #594276 !important; }
+.dark .border-slate-200 { border-color: #594276 !important; }
+.dark .text-slate-400 { color: #c5b3df !important; }
+.dark .text-slate-300 { color: #d8c9ea !important; }
+.dark .text-slate-500 { color: #b9a7d4 !important; }
+.dark .text-slate-600 { color: #c5b3df !important; }
+.dark .hover\\:bg-slate-800:hover { background-color: #49345f !important; }
+.dark .hover\\:bg-slate-700:hover { background-color: #594276 !important; }

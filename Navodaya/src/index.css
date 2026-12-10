@@ -70,3 +70,28 @@
     break-inside: avoid;
   }
 }
+
+
+/* Wonder World India shared lavender + coral visual system */
+:root {
+  --ww-purple: #8b5bd6;
+  --ww-purple-deep: #5b3299;
+  --ww-lavender: #a981e8;
+  --ww-coral: #ff5b46;
+  --ww-ink: #211342;
+  --ww-surface: #fffaff;
+}
+body { background: linear-gradient(180deg, #f4eaff 0%, #fbf8ff 52%, #eee7ff 100%); }
+/* Bring the existing Tailwind accent utilities into the onboarding palette. */
+.bg-blue-600 { background-color: var(--ww-coral) !important; }
+.hover\\:bg-blue-700:hover { background-color: #ed4938 !important; }
+.text-blue-700, .text-blue-600 { color: var(--ww-purple-deep) !important; }
+.dark .dark\\:text-blue-400 { color: #c5a5ff !important; }
+.border-blue-600, .border-blue-200 { border-color: #c7a9f1 !important; }
+.hover\\:border-blue-400:hover { border-color: var(--ww-purple) !important; }
+.from-blue-600 { --tw-gradient-from: #8b5bd6 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(139 91 214 / 0) var(--tw-gradient-to-position) !important; }
+.to-indigo-700 { --tw-gradient-to: #5b3299 var(--tw-gradient-to-position) !important; }
+.from-violet-600 { --tw-gradient-from: #a981e8 var(--tw-gradient-from-position) !important; --tw-gradient-to: rgb(169 129 232 / 0) var(--tw-gradient-to-position) !important; }
+.to-purple-700 { --tw-gradient-to: #6d35c5 var(--tw-gradient-to-position) !important; }
+.focus-visible { outline-color: var(--ww-coral); }
+.dark body { background: #170f29; }

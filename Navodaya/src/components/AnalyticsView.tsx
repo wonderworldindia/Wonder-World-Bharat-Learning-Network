@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import iconWonderWorld from '../assets/images/icon_wonder_world_1796902521772.jpg';
 import {
   AlertCircle,
   ArrowRight,
@@ -559,7 +560,7 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b-2 border-slate-900 pb-4">
           <div className="flex items-center gap-3">
             <img
-              src="/src/assets/images/icon_wonder_world_1796902521772.jpg"
+              src={iconWonderWorld}
               alt="Wonder World Emblem"
               referrerPolicy="no-referrer"
               className="w-11 h-11 rounded-xl object-cover border border-slate-300 shrink-0"

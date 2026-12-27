@@ -14,6 +14,19 @@ async function startServer() {
   const app = express();
   app.use(express.json({ limit: '1mb' }));
 
+  // Lightweight per-process abuse guard. Use a shared gateway limiter when
+  // deploying multiple server instances or serverless functions.
+  const tutorRateWindowMs = 10 * 60 * 1000;
+  const tutorRateLimit = 20;
+  const tutorRequests = new Map<string, { count: number; resetAt: number }>();
+
+  app.use((_req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('Cache-Control', 'no-store');
+    next();
+  });
+
   app.get('/api/health', (_req, res) => {
     res.json({
       status: 'ok',
@@ -22,6 +35,22 @@ async function startServer() {
   });
 
   app.post('/api/tutor', async (req, res) => {
+    const now = Date.now();
+    // Opportunistically discard expired buckets without background timers.
+    for (const [key, bucket] of tutorRequests) {
+      if (bucket.resetAt <= now) tutorRequests.delete(key);
+    }
+    const clientKey = req.ip || 'unknown';
+    const bucket = tutorRequests.get(clientKey);
+    if (!bucket || bucket.resetAt <= now) {
+      tutorRequests.set(clientKey, { count: 1, resetAt: now + tutorRateWindowMs });
+    } else if (bucket.count >= tutorRateLimit) {
+      res.setHeader('Retry-After', String(Math.ceil((bucket.resetAt - now) / 1000)));
+      return res.status(429).json({ error: 'Too many tutor requests. Please try again later.', code: 'RATE_LIMITED' });
+    } else {
+      bucket.count += 1;
+    }
+
     try {
       const { question, wordContext, languageMode } = req.body ?? {};
       if (typeof question !== 'string' || !question.trim()) {
@@ -29,6 +58,12 @@ async function startServer() {
       }
       if (question.length > 600) {
         return res.status(400).json({ error: 'Question is too long (maximum 600 characters).' });
+      }
+      if (languageMode !== undefined && !['hi', 'en', 'both'].includes(languageMode)) {
+        return res.status(400).json({ error: 'Please select a supported language mode.' });
+      }
+      if (wordContext !== undefined && (typeof wordContext !== 'object' || wordContext === null || Array.isArray(wordContext) || JSON.stringify(wordContext).length > 4000)) {
+        return res.status(400).json({ error: 'Invalid word context.' });
       }
 
       const apiKey = process.env.GEMINI_API_KEY;
@@ -84,8 +119,9 @@ async function startServer() {
 
       return res.json({ reply, source: 'ai' });
     } catch (err: unknown) {
-      const message = err instanceof Error ? err.message : 'Unable to reach AI Tutor right now.';
-      return res.status(500).json({ error: message, code: 'AI_ERROR' });
+      // Keep provider, key, and infrastructure details in server logs only.
+      console.error('AI Tutor request failed:', err instanceof Error ? err.message : 'Unknown error');
+      return res.status(500).json({ error: 'Unable to reach AI Tutor right now. Please try again.', code: 'AI_ERROR' });
     }
   });
 

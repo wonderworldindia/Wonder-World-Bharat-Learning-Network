@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import iconWonderWorld from '../assets/images/icon_wonder_world_1796902521772.jpg';
 import { CheckSquare, Download, FileSpreadsheet, Printer, RefreshCw, Square } from 'lucide-react';
 import {
   CLASS_LEVEL_META,
@@ -668,7 +669,7 @@ export const WorksheetGenerator: React.FC<WorksheetGeneratorProps> = ({
               <div className="border-b-2 border-slate-900 pb-4 text-center space-y-1">
                 <div className="inline-flex items-center justify-center gap-2">
                   <img
-                    src="/src/assets/images/icon_wonder_world_1796902521772.jpg"
+                    src={iconWonderWorld}
                     alt="Wonder World Emblem"
                     referrerPolicy="no-referrer"
                     className="w-7 h-7 rounded-lg object-cover border border-slate-300"

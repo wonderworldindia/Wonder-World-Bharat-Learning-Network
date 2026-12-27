@@ -118,15 +118,16 @@ jobs:
               check('Main portal English language toggle',await page.locator('#toastBox').innerText().then(t=>t.includes('English')));
               check('Main portal mobile viewport has no document overflow',await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'390px viewport');
 
-              await page.setViewportSize({width:1365,height:900});
-              await page.goto('http://127.0.0.1:4173'+pagesBase+'/Navodaya/',{waitUntil:'networkidle'});
-              await page.waitForSelector('nav[aria-label="Primary navigation"]',{timeout:15000});
-              check('Navodaya app renders on desktop',await page.locator('nav[aria-label="Primary navigation"]').isVisible(),await page.title());
+              await page.setViewportSize({width:390,height:844});
+              await page.goto('http://127.0.0.1:4173'+pagesBase+'/Navodaya/',{waitUntil:'domcontentloaded'});
+              await page.waitForSelector('nav[aria-label="Mobile navigation"]',{timeout:15000});
+              check('Navodaya app renders on mobile',await page.locator('nav[aria-label="Mobile navigation"]').isVisible(),await page.title());
+              await page.getByRole('button',{name:'Open more modules menu'}).click();
               await page.getByRole('button',{name:'हिंदी',exact:true}).click();
-              check('Navodaya Hindi language selection',await page.getByRole('button',{name:'हिंदी',exact:true}).getAttribute('class').then(c=>c.includes('bg-white')));
+              check('Navodaya Hindi language selection',await page.getByRole('button',{name:'हिंदी',exact:true}).getAttribute('class').then(c=>c.includes('bg-[#ff5b46]')));
               await page.getByRole('button',{name:'English',exact:true}).click();
-              check('Navodaya English language selection',await page.getByRole('button',{name:'English',exact:true}).getAttribute('class').then(c=>c.includes('bg-white')));
-              await page.getByRole('button',{name:'Voice Studio',exact:true}).click();
+              check('Navodaya English language selection',await page.getByRole('button',{name:'English',exact:true}).getAttribute('class').then(c=>c.includes('bg-[#ff5b46]')));
+              await page.getByRole('button',{name:/Voice Studio/}).click();
               check('Voice Studio drawer opens',await page.getByRole('dialog',{name:'Voice Studio'}).isVisible());
               check('Voice Studio playback controls render',await page.getByRole('button',{name:'Play',exact:true}).isVisible()&&await page.getByRole('button',{name:'Stop',exact:true}).isVisible());
               await page.getByRole('button',{name:'Close Voice Studio'}).click();

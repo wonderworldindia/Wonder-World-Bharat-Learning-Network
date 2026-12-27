@@ -1,4 +1,6 @@
 import React, { useMemo, useState } from 'react';
+import wonderStudioBackground from '../assets/images/bg_wonder_studio_1796905745319.jpg';
+import heroWonderWorld from '../assets/images/hero_wonder_world_real_1796905745461.jpg';
 import {
   AlertCircle,
   Bookmark,
@@ -413,7 +415,7 @@ export const WordStudioView: React.FC<WordStudioViewProps> = ({
           {/* Wonder World Scenic Header Banner */}
           <div className="relative overflow-hidden p-6 sm:p-8 bg-gradient-to-r from-slate-950 via-blue-900 to-indigo-800 text-white">
             <img
-              src="/src/assets/images/bg_wonder_studio_1796905745319.jpg"
+              src={wonderStudioBackground}
               alt=""
               aria-hidden="true"
               referrerPolicy="no-referrer"
@@ -538,7 +540,7 @@ export const WordStudioView: React.FC<WordStudioViewProps> = ({
                 <div className="rounded-2xl bg-gradient-to-br from-blue-50 via-indigo-50 to-cyan-50 dark:from-slate-800 dark:to-slate-800/60 border border-blue-200/70 dark:border-slate-700 p-5 flex flex-col sm:flex-row items-center gap-5">
                   <div className="relative w-28 h-24 rounded-2xl overflow-hidden bg-gradient-to-br from-blue-600 to-violet-600 text-white flex flex-col items-center justify-center shrink-0 shadow-sm">
                     <img
-                      src="/src/assets/images/hero_wonder_world_real_1796905745461.jpg"
+                      src={heroWonderWorld}
                       alt=""
                       aria-hidden="true"
                       referrerPolicy="no-referrer"

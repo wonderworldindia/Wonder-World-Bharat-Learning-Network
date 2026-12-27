@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import wonderCanvasSky from '../assets/images/bg_wonder_canvas_sky_1796905745023.jpg';
+import iconWonderWorld from '../assets/images/icon_wonder_world_1796902521772.jpg';
 import {
   BookOpen,
   Compass,
@@ -82,7 +84,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       <div className="relative min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
         <div aria-hidden="true" className="no-print pointer-events-none fixed inset-0 -z-0 overflow-hidden">
           <img
-            src={`${import.meta.env.BASE_URL}src/assets/images/bg_wonder_canvas_sky_1796905745023.jpg`}
+            src={wonderCanvasSky}
             alt=""
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-35 dark:opacity-12"
@@ -319,7 +321,7 @@ export const AppShell: React.FC<AppShellProps> = ({
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
           <div className="flex items-center gap-3">
             <img
-              src="/src/assets/images/icon_wonder_world_1796902521772.jpg"
+              src={iconWonderWorld}
               alt="Wonder World Emblem"
               referrerPolicy="no-referrer"
               className="w-9 h-9 rounded-xl object-cover border border-slate-200 dark:border-slate-700 shrink-0 hidden sm:block"

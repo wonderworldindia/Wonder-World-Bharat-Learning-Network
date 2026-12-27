@@ -97,6 +97,7 @@ jobs:
               const context=await browser.newContext({viewport:{width:390,height:844}});
               const page=await context.newPage();
               page.on('pageerror',e=>errors.push('PAGE '+e.message));
+              page.on('response',r=>{if(r.status()>=400)errors.push('HTTP '+r.status()+' '+r.url());});
               page.on('console',m=>{if(m.type()==='error')errors.push('CONSOLE '+m.text());});
               page.on('requestfailed',r=>{if(r.url().startsWith('http://127.0.0.1:4173/'))errors.push('REQUEST '+r.url()+' '+r.failure()?.errorText);});
               await page.goto('http://127.0.0.1:4173'+pagesBase+'/',{waitUntil:'domcontentloaded'});
@@ -157,6 +158,7 @@ jobs:
               ]){
                 const p=await context.newPage();
                 p.on('pageerror',e=>errors.push(label+' PAGE '+e.message));
+                p.on('response',r=>{if(r.status()>=400)errors.push(label+' HTTP '+r.status()+' '+r.url());});
                 p.on('console',m=>{if(m.type()==='error')errors.push(label+' CONSOLE '+m.text());});
                 await p.goto('http://127.0.0.1:4173'+pagesBase+route,{waitUntil:'domcontentloaded'});
                 await p.waitForSelector(selector,{timeout:15000});

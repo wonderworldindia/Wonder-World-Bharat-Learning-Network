@@ -120,7 +120,14 @@ jobs:
 
               await page.setViewportSize({width:390,height:844});
               await page.goto('http://127.0.0.1:4173'+pagesBase+'/Navodaya/',{waitUntil:'domcontentloaded'});
-              await page.waitForSelector('nav[aria-label="Mobile navigation"]',{timeout:15000});
+              // New browser contexts intentionally exercise first-run onboarding.
+              if (await page.getByRole('button',{name:'NEXT',exact:true}).count()) {
+                await page.getByRole('button',{name:'NEXT',exact:true}).click();
+                await page.locator('#learner-name').fill('Audit Learner');
+                await page.getByRole('button',{name:'NEXT',exact:true}).click();
+                await page.getByRole('button',{name:"LET'S START",exact:true}).click();
+              }
+              await page.waitForSelector('nav[aria-label="Mobile navigation"]',{state:'visible',timeout:15000});
               check('Navodaya app renders on mobile',await page.locator('nav[aria-label="Mobile navigation"]').isVisible(),await page.title());
               await page.getByRole('button',{name:'Open more modules menu'}).click();
               await page.getByRole('button',{name:'हिंदी',exact:true}).click();

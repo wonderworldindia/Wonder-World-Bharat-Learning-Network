@@ -132,7 +132,7 @@ jobs:
               check('Voice Studio playback controls render',await page.getByRole('button',{name:'Play',exact:true}).isVisible()&&await page.getByRole('button',{name:'Stop',exact:true}).isVisible());
               await page.getByRole('button',{name:'Close Voice Studio'}).click();
               check('Voice Studio drawer closes',await page.getByRole('dialog',{name:'Voice Studio'}).count()===0);
-              await page.getByRole('button',{name:'Word Studio',exact:true}).click();
+              await page.locator('nav[aria-label="Mobile navigation"]').getByRole('button',{name:'Studio',exact:true}).click();
               check('Navodaya Word Studio navigation',await page.getByRole('heading',{name:/Word Studio/i}).count()>0 || await page.locator('main').innerText().then(t=>t.length>40));
 
               await page.setViewportSize({width:390,height:844});
